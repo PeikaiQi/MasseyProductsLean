@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.gz binary
+*.lean -text
+*.json -text
+SHA256SUMS -text

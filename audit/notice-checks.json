@@ -1,0 +1,50 @@
+{
+  "Vanishing16": {
+    "before": [
+      "c1c59a494fde926de337a5f04c7eee8fa1ac77256ecdc42ecf7122aee5602d8d",
+      "760c8c33626ce0bd79aab58c6724b5acb6a6f81fe9e46d02487fdf560b9b61d9",
+      6.288
+    ],
+    "with_notice": [
+      "735816a556067c4bc220c3ec65269e75caa7813639e0c32858875d08f9782b9e",
+      "760c8c33626ce0bd79aab58c6724b5acb6a6f81fe9e46d02487fdf560b9b61d9",
+      7.471
+    ]
+  },
+  "Lift17": {
+    "before": [
+      "27e2b9e76c4fa4f4aa5656be03fe436c59abed0fcab6d793196d2f622d398a4a",
+      "9e5abcc018f72e0c44b16cce451791c69404869e746b3a5ff65b5fb2044df11a",
+      11.599
+    ],
+    "with_notice": [
+      "cf2a276852ebeebdc7eeaed0a6d70132e6da0c0dedf6c7f7f84c0bf1c0192b0d",
+      "9e5abcc018f72e0c44b16cce451791c69404869e746b3a5ff65b5fb2044df11a",
+      14.857
+    ]
+  },
+  "Exact17": {
+    "before": [
+      "08f603a285572966b6d369f7e85d009e36617c28924e8e32dc8871e9cca35547",
+      "77e27455d1dd734ece71247d68fb51fcc0a3bc83e8d59aa8d8d24119633ad692",
+      14.629
+    ],
+    "with_notice": [
+      "b86c03c3814fb3676c2f06684bb4833e09271e5cbcd0a1267e96f02c9d90b74e",
+      "77e27455d1dd734ece71247d68fb51fcc0a3bc83e8d59aa8d8d24119633ad692",
+      18.816
+    ]
+  },
+  "Local17": {
+    "before": [
+      "31f73b696124edc052b7a4ed929152c1ffab01c9cd6ab41004c95a7f5ea05a45",
+      "a1c0a96745147f82525c4439ea528e5d94a062c69592810a8c8048b6d70b1966",
+      231.875
+    ],
+    "with_notice": [
+      "5f8de2a7c3bcc9ce4f890a8a75d85527770cb861fde4806185258bf965ceddd3",
+      "a1c0a96745147f82525c4439ea528e5d94a062c69592810a8c8048b6d70b1966",
+      319.512
+    ]
+  }
+}

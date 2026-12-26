@@ -1,0 +1,7 @@
+{
+  "verified_sources": 822,
+  "upstream": "Verified 822 source hashes at 40e56bab026552e089d7afcfeff08d2defb9c005",
+  "source_route": "HTTPS upstream snapshot and independent local source checkout",
+  "equal_sources": true,
+  "equal_external_objects": true
+}

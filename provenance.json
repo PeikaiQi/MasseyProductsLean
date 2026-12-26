@@ -1,0 +1,1299 @@
+{
+  "project": {
+    "Actual18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "60f872d6a944ea049765dd1746c7091b73d5af914b6d4d1e845674097f2d9c65",
+      "origin": "phase18/Actual18.lean",
+      "earlier_sha256": "60f872d6a944ea049765dd1746c7091b73d5af914b6d4d1e845674097f2d9c65",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Applications17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "889d2b23cab0b9d23b345df9bae754cc8b90468fe792ab24677410e267cad2d2",
+      "origin": "phase17/Applications17.lean",
+      "earlier_sha256": "889d2b23cab0b9d23b345df9bae754cc8b90468fe792ab24677410e267cad2d2",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Applications18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "998122cac754410dee4a6f5ff3e7c47b392ad0ad829035b047cfdf0b057a7330",
+      "origin": "phase18/Applications18.lean",
+      "earlier_sha256": "998122cac754410dee4a6f5ff3e7c47b392ad0ad829035b047cfdf0b057a7330",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Approx20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "f3465e64e526bbb2027d8507d6bafd51b50e6a71ec5c139bda3ccbf9348d1616",
+      "origin": "phase20/Approx20.lean",
+      "earlier_sha256": "f3465e64e526bbb2027d8507d6bafd51b50e6a71ec5c139bda3ccbf9348d1616",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Arch18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "7e2c12805400d9dd59ddf95d0f381abc2e5651ec503f925e0a9be89c86049c89",
+      "origin": "phase18/Arch18.lean",
+      "earlier_sha256": "7e2c12805400d9dd59ddf95d0f381abc2e5651ec503f925e0a9be89c86049c89",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "ArithmeticAdjoints.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "d6a4c121645299e98941e9be54b1bc84c70782af31a4657f9433b44c97ec9567",
+      "origin": "phase13/rh/ArithmeticAdjoints.lean",
+      "earlier_sha256": "d6a4c121645299e98941e9be54b1bc84c70782af31a4657f9433b44c97ec9567",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "ArithmeticImages.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "1d264c5ff13ccb6964431fc95316fc132ea82d908adeaf70be75f3f65d35f569",
+      "origin": "phase13/rh/ArithmeticImages.lean",
+      "earlier_sha256": "1d264c5ff13ccb6964431fc95316fc132ea82d908adeaf70be75f3f65d35f569",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "ArithmeticSha.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "60759c5d19e7cfdce259c117a2d5393e23d34423bac69bacccab890af84f9f62",
+      "origin": "phase14/ArithmeticSha.lean",
+      "earlier_sha256": "60759c5d19e7cfdce259c117a2d5393e23d34423bac69bacccab890af84f9f62",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Assembly20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "5e558c3e77d79b9f9b2f0096e1467a6fd3a838bc242f4d3268f8d61707d3c3a7",
+      "origin": "phase20/Assembly20.lean",
+      "earlier_sha256": "5e558c3e77d79b9f9b2f0096e1467a6fd3a838bc242f4d3268f8d61707d3c3a7",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Blocks15.lean": {
+      "category": "Tau Ceti compatibility port",
+      "source_sha256": "deb645c9e4ce156856306c1c99e4f37671a92f8fb27681e904ff9e38b21e60c1",
+      "origin": "phase15/Blocks15.lean",
+      "earlier_sha256": "deb645c9e4ce156856306c1c99e4f37671a92f8fb27681e904ff9e38b21e60c1",
+      "tau_matches": [
+        "TauCeti/LinearAlgebra/Matrix/Triangular.lean",
+        "TauCeti/RepresentationTheory/Homological/ContCohomology/ShortExact.lean",
+        "TauCeti/RepresentationTheory/Homological/ContCohomology/Massey/DefiningSystem.lean"
+      ],
+      "ground_interface_matches": []
+    },
+    "Canonical21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "9827eaea152c59c6f422ed2d901efc9a96c7a3f4da522e62073fc1e611a50d93",
+      "origin": "phase21/Canonical21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Cartier18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "c9f67127b56d7e70d080454fed7e529e2fe454698a9826b6e2372d214b240547",
+      "origin": "phase18/Cartier18.lean",
+      "earlier_sha256": "c9f67127b56d7e70d080454fed7e529e2fe454698a9826b6e2372d214b240547",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Central20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "bbb094260fde88fb20d580f70418e3ec4cc1acab7aef6f460f77ebb7084d685d",
+      "origin": "phase20/Central20.lean",
+      "earlier_sha256": "bbb094260fde88fb20d580f70418e3ec4cc1acab7aef6f460f77ebb7084d685d",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Challenge.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "b31e8a6dd043bda259cdaf3945cc95e35a8fb0284b60ccc71769109f8c4ff631",
+      "origin": "phase21/Challenge.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Change14.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "08f2e5876ad14e86c851366e90c7ea81f9d449d5a591559045011cf3c805f473",
+      "origin": "phase14/Change14.lean",
+      "earlier_sha256": "08f2e5876ad14e86c851366e90c7ea81f9d449d5a591559045011cf3c805f473",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Change17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "65304c397b8853c3a082e4fb2d2e6848555ecdf3743121ea9fceb62677a22a28",
+      "origin": "phase17/Change17.lean",
+      "earlier_sha256": "65304c397b8853c3a082e4fb2d2e6848555ecdf3743121ea9fceb62677a22a28",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "CharGen18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "796d523f0aa94763eb2ebde4b6a76d3be2c6b32df1bc4903ea5ee69db3595fa5",
+      "origin": "phase18/CharGen18.lean",
+      "earlier_sha256": "796d523f0aa94763eb2ebde4b6a76d3be2c6b32df1bc4903ea5ee69db3595fa5",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Characters14.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "5147936545ef1ccbac21340aba47ce35bd7220c83fdbfd324cfe4eb0c11172ec",
+      "origin": "phase14/Characters14.lean",
+      "earlier_sha256": "5147936545ef1ccbac21340aba47ce35bd7220c83fdbfd324cfe4eb0c11172ec",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Chars18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "4765d5f201b0995d8241471590b87e24d25e180d58e7438b1d5cd2ebd3a44a08",
+      "origin": "phase18/Chars18.lean",
+      "earlier_sha256": "4765d5f201b0995d8241471590b87e24d25e180d58e7438b1d5cd2ebd3a44a08",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Classical16.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "09e37ff56b4528acec0e8f19425fef9c3ac26584e6a457b9e578854eac49ac24",
+      "origin": "phase16/Classical16.lean",
+      "earlier_sha256": "09e37ff56b4528acec0e8f19425fef9c3ac26584e6a457b9e578854eac49ac24",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Closure19.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "479dc5fc438cbbacc22c8c7c43a2826acc5aa3b6ac91ddc3102e21dbd843907a",
+      "origin": "phase19/Closure19.lean",
+      "earlier_sha256": "479dc5fc438cbbacc22c8c7c43a2826acc5aa3b6ac91ddc3102e21dbd843907a",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Cofinal20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "a7679e195afb0ff2ed1d25969e9dfc6a012bbbf762cbd31f79c2dae1cb975945",
+      "origin": "phase20/Cofinal20.lean",
+      "earlier_sha256": "a7679e195afb0ff2ed1d25969e9dfc6a012bbbf762cbd31f79c2dae1cb975945",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Cokernel17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "6a4ea808e0528665d15691537d39d6600508898458fe89a5ad1bbf8da55a1dce",
+      "origin": "phase17/Cokernel17.lean",
+      "earlier_sha256": "6a4ea808e0528665d15691537d39d6600508898458fe89a5ad1bbf8da55a1dce",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Column20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "a4347989757cc78f74e981b629a49a22987866e1abb2c3b7c6dd6e375b96369d",
+      "origin": "phase20/Column20.lean",
+      "earlier_sha256": "a4347989757cc78f74e981b629a49a22987866e1abb2c3b7c6dd6e375b96369d",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Columns16.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "9ed36a2b3a2b00d5d41a2154f355ae807892eab3e30001be79378d2246271ce6",
+      "origin": "phase16/Columns16.lean",
+      "earlier_sha256": "9ed36a2b3a2b00d5d41a2154f355ae807892eab3e30001be79378d2246271ce6",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Common17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "ae5f82b067aa5bdb56a600c5c51e293df232d9b6b2ce5c470067545d66eed2d4",
+      "origin": "phase17/Common17.lean",
+      "earlier_sha256": "ae5f82b067aa5bdb56a600c5c51e293df232d9b6b2ce5c470067545d66eed2d4",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Compare19.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "e711c072205661b369222f88ad8a86237bd52b4bca4385d5a5c961eff8bfda7c",
+      "origin": "phase19/Compare19.lean",
+      "earlier_sha256": "e711c072205661b369222f88ad8a86237bd52b4bca4385d5a5c961eff8bfda7c",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Consequences21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "a39aabfd914b09048812b22088515bd01fba46e0025eed47aecbb079d84e3294",
+      "origin": "phase21/Consequences21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Coord21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "666b18e8055e0de61b81f65cdabff3822adaafe45339094f8209c52c0ce5dc56",
+      "origin": "phase21/Coord21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Coords15.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "87bfc8b246ebceb5cfec639e1e54f7b727ff0cde2e72e1a3fd51008d56dbc45a",
+      "origin": "phase15/Coords15.lean",
+      "earlier_sha256": "87bfc8b246ebceb5cfec639e1e54f7b727ff0cde2e72e1a3fd51008d56dbc45a",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Copy19.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "bc61060caaca944c6fed683be3500f8bde5b48cc17b9df5ef5d91248b7b05a9c",
+      "origin": "phase19/Copy19.lean",
+      "earlier_sha256": "bc61060caaca944c6fed683be3500f8bde5b48cc17b9df5ef5d91248b7b05a9c",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Cup16.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "3b3565880cc2215c46723930094e5f1b1384b3a28356b235c9f451b79e391816",
+      "origin": "phase16/Cup16.lean",
+      "earlier_sha256": "3b3565880cc2215c46723930094e5f1b1384b3a28356b235c9f451b79e391816",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Cycle20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "b6f6e52266629e54aa8026e3ef65fe51f5ef2afdf73d37ccdc827e59a9e8f488",
+      "origin": "phase20/Cycle20.lean",
+      "earlier_sha256": "b6f6e52266629e54aa8026e3ef65fe51f5ef2afdf73d37ccdc827e59a9e8f488",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Cycles16.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "1a78c5ce9cab26c53cbf5ab4e16ef772d6dd1fc6dbc864449ad3c64881616ec3",
+      "origin": "phase16/Cycles16.lean",
+      "earlier_sha256": "1a78c5ce9cab26c53cbf5ab4e16ef772d6dd1fc6dbc864449ad3c64881616ec3",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Cyclic21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "b9f4f4ac79d7885a5de44a29b27fb459704eeef4e8b27f2f7341c2200a825482",
+      "origin": "phase21/Cyclic21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Cyclo20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "35521825bb9cf26e41e1e3fe300c6617108b89fff90c7c073473500c89edf61a",
+      "origin": "phase20/Cyclo20.lean",
+      "earlier_sha256": "35521825bb9cf26e41e1e3fe300c6617108b89fff90c7c073473500c89edf61a",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Degree21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "6c7d59c003bcd985ee02732d1c0c6e41dc030651a4cdd49a30f9a001131d493a",
+      "origin": "phase21/Degree21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Density17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "c81d8673b9bb0e2d4d17c5f7c1fd2bc6c864462c4f1f8ab1ebf0ace74abdf794",
+      "origin": "phase17/Density17.lean",
+      "earlier_sha256": "c81d8673b9bb0e2d4d17c5f7c1fd2bc6c864462c4f1f8ab1ebf0ace74abdf794",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Descent17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "852324240fac3d2480ec011be792ad8f120b66e4fe457234d095a542f8ca7a86",
+      "origin": "phase17/Descent17.lean",
+      "earlier_sha256": "852324240fac3d2480ec011be792ad8f120b66e4fe457234d095a542f8ca7a86",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Detect16.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "1ffc9112a225a7cd0c9e02293ee9339a4062d681194700838c7de8e2706dc118",
+      "origin": "phase16/Detect16.lean",
+      "earlier_sha256": "1ffc9112a225a7cd0c9e02293ee9339a4062d681194700838c7de8e2706dc118",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Detect20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "abc630783ba999651188b7cd31b51102601f116a09aaec38e3a3359669a3216d",
+      "origin": "phase20/Detect20.lean",
+      "earlier_sha256": "abc630783ba999651188b7cd31b51102601f116a09aaec38e3a3359669a3216d",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Dual15.lean": {
+      "category": "Tau Ceti compatibility port",
+      "source_sha256": "adfaebbedc3ffec5f5b3a9705457694d43acd8505c19a9420752d27a84d56361",
+      "origin": "phase15/Dual15.lean",
+      "earlier_sha256": "adfaebbedc3ffec5f5b3a9705457694d43acd8505c19a9420752d27a84d56361",
+      "tau_matches": [
+        "TauCeti/Topology/Algebra/GroupAction/InternalHom/Basic.lean"
+      ],
+      "ground_interface_matches": []
+    },
+    "DualSide18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "67403830ac3feada860565804a2725bb26b054c9400032e83453e71029e6a07c",
+      "origin": "phase18/DualSide18.lean",
+      "earlier_sha256": "67403830ac3feada860565804a2725bb26b054c9400032e83453e71029e6a07c",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "End15.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "6386d9dff2532c19ef9c64355bccc938f413a2cb369886af108dd67ab4a3dce5",
+      "origin": "phase15/End15.lean",
+      "earlier_sha256": "6386d9dff2532c19ef9c64355bccc938f413a2cb369886af108dd67ab4a3dce5",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "EvenPair18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "f001fbafaefbe0645197004d85966320348151ddc939589568fe9a570fbd118a",
+      "origin": "phase18/EvenPair18.lean",
+      "earlier_sha256": "f001fbafaefbe0645197004d85966320348151ddc939589568fe9a570fbd118a",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Eventual20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "01724e9414d828063971a72c70807ba7f89745da1bd7ad1eed0f813a19351e94",
+      "origin": "phase20/Eventual20.lean",
+      "earlier_sha256": "01724e9414d828063971a72c70807ba7f89745da1bd7ad1eed0f813a19351e94",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Exact17.lean": {
+      "category": "Tau Ceti compatibility port",
+      "source_sha256": "b86c03c3814fb3676c2f06684bb4833e09271e5cbcd0a1267e96f02c9d90b74e",
+      "origin": "phase17/Exact17.lean",
+      "earlier_sha256": "08f603a285572966b6d369f7e85d009e36617c28924e8e32dc8871e9cca35547",
+      "tau_matches": [
+        "TauCeti/Topology/Discrete.lean",
+        "TauCeti/Topology/Algebra/GroupAction/InternalHom/Basic.lean",
+        "TauCeti/Algebra/Module/ZMod/Extend.lean",
+        "TauCeti/RepresentationTheory/Homological/ContCohomology/DeltaNaturality.lean",
+        "TauCeti/RepresentationTheory/Homological/ContCohomology/ShortExact.lean",
+        "TauCeti/RepresentationTheory/Homological/ContCohomology/LongExact.lean",
+        "TauCeti/RepresentationTheory/Homological/ContCohomology/LowDegree.lean"
+      ],
+      "ground_interface_matches": []
+    },
+    "Field16.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "6a0830eb7a6bf3219c5f7528560a54e883a0f14aa0226485ecf7f40db19eb40e",
+      "origin": "phase16/Field16.lean",
+      "earlier_sha256": "6a0830eb7a6bf3219c5f7528560a54e883a0f14aa0226485ecf7f40db19eb40e",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Fields21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "21072a98508229f0b325a4e3aea2c431bf3a2b4949747bd9ca0079c7f0d9e2db",
+      "origin": "phase21/Fields21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Final20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "bc25933b7ab1b5fe805837509ac38c027ef5883b3b949bea3d15c006960d2f6e",
+      "origin": "phase20/Final20.lean",
+      "earlier_sha256": "bc25933b7ab1b5fe805837509ac38c027ef5883b3b949bea3d15c006960d2f6e",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Finite19.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "d7ab3a1870c3e2b605e1fc0b4f9ace02f92ad06c283aab13204abf5eb2d86ede",
+      "origin": "phase19/Finite19.lean",
+      "earlier_sha256": "d7ab3a1870c3e2b605e1fc0b4f9ace02f92ad06c283aab13204abf5eb2d86ede",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Fixed21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "a877d0a9b1e28028e566d5c3a59774dec5f338c3bc831ae25e79c25295187f17",
+      "origin": "phase21/Fixed21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Frobenius17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "dace891c9c574160d581a164f49c4f6d5168eb2f216e29624806fa1565899e25",
+      "origin": "phase17/Frobenius17.lean",
+      "earlier_sha256": "dace891c9c574160d581a164f49c4f6d5168eb2f216e29624806fa1565899e25",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Full17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "15b750aaac7e688f42a0c199ede3444c5de44221359fa0a8b75ed46152cc7148",
+      "origin": "phase17/Full17.lean",
+      "earlier_sha256": "15b750aaac7e688f42a0c199ede3444c5de44221359fa0a8b75ed46152cc7148",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "GSComparison.lean": {
+      "category": "project interface reconstructed from mathematical requirements",
+      "source_sha256": "468a3cd25b1fa533a7e45119af7bdec464645a6a6dee914732c6377c5631299c",
+      "origin": "phase22/GSComparison.lean",
+      "earlier_sha256": "bc3ca290cc2cea5329e7d50b0355a5daa5a1ade6bd4780906544cb8198edba5b",
+      "tau_matches": [],
+      "prior_interface_comparisons": [
+        "GroundTheory/ProfiniteCohomology/PoitouTate/General.lean"
+      ],
+      "ground_interface_matches": []
+    },
+    "Hits21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "64043ac3e019e55b75c873de078b65078f6df55ceee024368e72677b05489b6b",
+      "origin": "phase21/Hits21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Idele17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "7523d8b6bde105bc01c957dfc22aca225cf7cb92534fc52884172b45cd2875aa",
+      "origin": "phase17/Idele17.lean",
+      "earlier_sha256": "7523d8b6bde105bc01c957dfc22aca225cf7cb92534fc52884172b45cd2875aa",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Inertia20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "3dd5f594fa8b0f366dba190b814335739cd37377f1d5b248efd523a15a67c48f",
+      "origin": "phase20/Inertia20.lean",
+      "earlier_sha256": "3dd5f594fa8b0f366dba190b814335739cd37377f1d5b248efd523a15a67c48f",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Infinity15.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "423629b76449986bb639227942fe4cde034c5ed691347acd982ec2fa62464a8f",
+      "origin": "phase15/Infinity15.lean",
+      "earlier_sha256": "423629b76449986bb639227942fe4cde034c5ed691347acd982ec2fa62464a8f",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Interface18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "d8a3478f543c330d19d9892146971be0d058aa786b9aeb1403a5d15cee77efc6",
+      "origin": "phase18/Interface18.lean",
+      "earlier_sha256": "d8a3478f543c330d19d9892146971be0d058aa786b9aeb1403a5d15cee77efc6",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Interfaces19.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "a374287b930967de8a2caace71e5597ddd7d14e115cb2fb58d2098a763a42838",
+      "origin": "phase19/Interfaces19.lean",
+      "earlier_sha256": "a374287b930967de8a2caace71e5597ddd7d14e115cb2fb58d2098a763a42838",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Lift17.lean": {
+      "category": "Tau Ceti compatibility port",
+      "source_sha256": "cf2a276852ebeebdc7eeaed0a6d70132e6da0c0dedf6c7f7f84c0bf1c0192b0d",
+      "origin": "phase17/Lift17.lean",
+      "earlier_sha256": "27e2b9e76c4fa4f4aa5656be03fe436c59abed0fcab6d793196d2f622d398a4a",
+      "tau_matches": [
+        "TauCeti/Topology/Algebra/GroupAction/InternalHom/Basic.lean",
+        "TauCeti/RepresentationTheory/Homological/ContCohomology/DeltaNaturality.lean",
+        "TauCeti/RepresentationTheory/Homological/ContCohomology/LongExact.lean"
+      ],
+      "ground_interface_matches": []
+    },
+    "Lines21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "f1613289c5639ad338c7d97860cf174f1d0e6bbea5a84542786e64e37b22de04",
+      "origin": "phase21/Lines21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Local17.lean": {
+      "category": "project with short Tau Ceti overlap",
+      "source_sha256": "5f8de2a7c3bcc9ce4f890a8a75d85527770cb861fde4806185258bf965ceddd3",
+      "origin": "phase17/Local17.lean",
+      "earlier_sha256": "31f73b696124edc052b7a4ed929152c1ffab01c9cd6ab41004c95a7f5ea05a45",
+      "tau_matches": [
+        "TauCeti/NumberTheory/NumberField/RestrictedRamification/Inertia.lean"
+      ],
+      "ground_interface_matches": []
+    },
+    "Local19.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "36c403e8092ece75f00d5d60483a9908b16d6a1ede347ed4b071fc5ddc738407",
+      "origin": "phase19/Local19.lean",
+      "earlier_sha256": "36c403e8092ece75f00d5d60483a9908b16d6a1ede347ed4b071fc5ddc738407",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Low15.lean": {
+      "category": "Tau Ceti compatibility port",
+      "source_sha256": "1a1c17ad166883a7e09127302419c17ce08c1bad85045de7d36233edadf81f0a",
+      "origin": "phase15/Low15.lean",
+      "earlier_sha256": "1a1c17ad166883a7e09127302419c17ce08c1bad85045de7d36233edadf81f0a",
+      "tau_matches": [
+        "TauCeti/Algebra/GroupAction/Equiv.lean",
+        "TauCeti/RepresentationTheory/Homological/ContCohomology/ExplicitFunctoriality.lean",
+        "TauCeti/RepresentationTheory/Homological/ContCohomology/LowDegree.lean"
+      ],
+      "ground_interface_matches": []
+    },
+    "Main18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "b49e807621718150e2150d98ee362cce13bb52e5a074372e242bf0df61db9042",
+      "origin": "phase18/Main18.lean",
+      "earlier_sha256": "b49e807621718150e2150d98ee362cce13bb52e5a074372e242bf0df61db9042",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Maps15.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "ed3014a33e9643a5004b9b03c02a8d090093afd47e2a6e4a130fa79e12889e8e",
+      "origin": "phase15/Maps15.lean",
+      "earlier_sha256": "ed3014a33e9643a5004b9b03c02a8d090093afd47e2a6e4a130fa79e12889e8e",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Mixed18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "dfe476931f4cbb650e7c8f21b8868f78739bb7ad7e2dc75053d98058bb489210",
+      "origin": "phase18/Mixed18.lean",
+      "earlier_sha256": "dfe476931f4cbb650e7c8f21b8868f78739bb7ad7e2dc75053d98058bb489210",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Mixed20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "14413571df1c454aec74bba9b507ba05a9d45333cb3b8a866cc51217546b5d2b",
+      "origin": "phase20/Mixed20.lean",
+      "earlier_sha256": "14413571df1c454aec74bba9b507ba05a9d45333cb3b8a866cc51217546b5d2b",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Modified15.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "147baa5a26fc2c576ac97c7d595630b9d79b2917e1b8c008d436b8e1f67647c5",
+      "origin": "phase15/Modified15.lean",
+      "earlier_sha256": "147baa5a26fc2c576ac97c7d595630b9d79b2917e1b8c008d436b8e1f67647c5",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Norm17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "1d1e87c80652e47c69de675dbab03efeaa3684576f6826bbf84f7201d47a32ef",
+      "origin": "phase17/Norm17.lean",
+      "earlier_sha256": "1d1e87c80652e47c69de675dbab03efeaa3684576f6826bbf84f7201d47a32ef",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Ordinary17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "5d86205ebf1a5e0f644a1f2e204e99eff3429b5835e662f2ab38cbc14156ec06",
+      "origin": "phase17/Ordinary17.lean",
+      "earlier_sha256": "5d86205ebf1a5e0f644a1f2e204e99eff3429b5835e662f2ab38cbc14156ec06",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "OrdinaryCharacters.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "a14f0f9d09b33faa846972531cbe69ea5a25589b1ace0ee40d10cbffbd312969",
+      "origin": "phase14/OrdinaryCharacters.lean",
+      "earlier_sha256": "a14f0f9d09b33faa846972531cbe69ea5a25589b1ace0ee40d10cbffbd312969",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Orth18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "1f637b7470abc0a30e8c126f695ee20b9f193060bff7ae161b85649edb1f905e",
+      "origin": "phase18/Orth18.lean",
+      "earlier_sha256": "1f637b7470abc0a30e8c126f695ee20b9f193060bff7ae161b85649edb1f905e",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Orthogonality.lean": {
+      "category": "project interface reconstructed from mathematical requirements",
+      "source_sha256": "bd609cdbc834cec2de0ea5ee750b641e2073ca0d9df5c3697277f0fe6b0c5e82",
+      "origin": "phase22/Orthogonality.lean",
+      "earlier_sha256": "f25b9e4bb99728e989bac0072a96b92afe0993f1f6e76f399a6e3873eec69917",
+      "tau_matches": [],
+      "prior_interface_comparisons": [
+        "GroundTheory/ProfiniteCohomology/PoitouTate/Abstract.lean"
+      ],
+      "ground_interface_matches": []
+    },
+    "Orthogonality14.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "24e33841fc9d5771cce6897eca6db39aae988511320b55bdb3f149f0bc5d1846",
+      "origin": "phase14/Orthogonality14.lean",
+      "earlier_sha256": "24e33841fc9d5771cce6897eca6db39aae988511320b55bdb3f149f0bc5d1846",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Pair15.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "32074b52a5177a59d7655d5863b1524871b9120348312de423751868ec1a86c3",
+      "origin": "phase15/Pair15.lean",
+      "earlier_sha256": "32074b52a5177a59d7655d5863b1524871b9120348312de423751868ec1a86c3",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Pair20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "27df85b7055b33bfb1337de449adb3bf7204084f2cef4c725edeb9cd6b9ae5f0",
+      "origin": "phase20/Pair20.lean",
+      "earlier_sha256": "27df85b7055b33bfb1337de449adb3bf7204084f2cef4c725edeb9cd6b9ae5f0",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Power20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "7f56254de3a47403f5ee7726da846217905162f148d21093de1b9d896f7f71bb",
+      "origin": "phase20/Power20.lean",
+      "earlier_sha256": "7f56254de3a47403f5ee7726da846217905162f148d21093de1b9d896f7f71bb",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Prefix15.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "cc0aa094a163e410ee331507047d1c126f88db692f63d8292f10dd7b5ffac6e5",
+      "origin": "phase15/Prefix15.lean",
+      "earlier_sha256": "cc0aa094a163e410ee331507047d1c126f88db692f63d8292f10dd7b5ffac6e5",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Prepare17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "670e6ee7cdc402ccf59d91669266835a936f365edccaf7b63cb15515b1261929",
+      "origin": "phase17/Prepare17.lean",
+      "earlier_sha256": "670e6ee7cdc402ccf59d91669266835a936f365edccaf7b63cb15515b1261929",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Prepare18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "fe8c6d1c54aa6b3881172a372a7d31229c59040aeb6c714212bf465551fdaa7a",
+      "origin": "phase18/Prepare18.lean",
+      "earlier_sha256": "fe8c6d1c54aa6b3881172a372a7d31229c59040aeb6c714212bf465551fdaa7a",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Projection21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "8fa7d97bdfe286f971f19e21440b71a9ff488aff3c7bcbc1e04b813dcfb1e009",
+      "origin": "phase21/Projection21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Property21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "77187c99924f07387f7bebc35fea7d44808fd716b5638a202f4f61b56a021e61",
+      "origin": "phase21/Property21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Pull15.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "2283b8a4b25e421ca6fca6a9c003494d3dc8080840253d689ceff5b4ed07365e",
+      "origin": "phase15/Pull15.lean",
+      "earlier_sha256": "2283b8a4b25e421ca6fca6a9c003494d3dc8080840253d689ceff5b4ed07365e",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Quantitative17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "fe4177e6e13b6c06f4501e78d33370a34752d194dcf4b1455d49cb8c64c51174",
+      "origin": "phase17/Quantitative17.lean",
+      "earlier_sha256": "fe4177e6e13b6c06f4501e78d33370a34752d194dcf4b1455d49cb8c64c51174",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Quot20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "9838d77d1bffd09dfdbb6be9924146814540269cc8ac619744670e8200f929f5",
+      "origin": "phase20/Quot20.lean",
+      "earlier_sha256": "9838d77d1bffd09dfdbb6be9924146814540269cc8ac619744670e8200f929f5",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Rank17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "13cb0a7612030e631a0887d6dfd7df5556c3f8257e46a6c51e8361d86ba5f88f",
+      "origin": "phase17/Rank17.lean",
+      "earlier_sha256": "13cb0a7612030e631a0887d6dfd7df5556c3f8257e46a6c51e8361d86ba5f88f",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Rank21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "8d0550318cd36d7e6882a354eb52b6f3d1d4dc8da409ebf798f3fdc68791a465",
+      "origin": "phase21/Rank21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Real15.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "a6d49f611be6d444fd0f75ea6cba7c3d5a18f887f14939a0b1507609943a78a3",
+      "origin": "phase15/Real15.lean",
+      "earlier_sha256": "a6d49f611be6d444fd0f75ea6cba7c3d5a18f887f14939a0b1507609943a78a3",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "RealAdjoint.lean": {
+      "category": "project interface reconstructed from mathematical requirements",
+      "source_sha256": "ff60726f7e3b5437e622c9c626a215b5fe6aaa11143fa2229c29849d55593ccd",
+      "origin": "phase22/RealAdjoint.lean",
+      "earlier_sha256": "c2404d139694621aa85d0a68dc43d2a2dc04bb9d2375a665f0499933e08b2730",
+      "tau_matches": [],
+      "prior_interface_comparisons": [
+        "GroundTheory/ProfiniteCohomology/PoitouTate/RealDefs.lean",
+        "GroundTheory/ProfiniteCohomology/PoitouTate/RealEvenFree.lean",
+        "GroundTheory/ProfiniteCohomology/PoitouTate/RealAbstract.lean"
+      ],
+      "ground_interface_matches": []
+    },
+    "RealComparison.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "879c82c65f281dced7df182251f387ff8a0a4be128c8f590d19c620bc7bf191d",
+      "origin": "phase12/rh/RealComparison.lean",
+      "earlier_sha256": "879c82c65f281dced7df182251f387ff8a0a4be128c8f590d19c620bc7bf191d",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "RealPerfect.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "2b8717082cd149f0bd2e35f0473d5970f123e682e0caa2990059066ff2f6cb0f",
+      "origin": "phase13/rh/RealPerfect.lean",
+      "earlier_sha256": "2b8717082cd149f0bd2e35f0473d5970f123e682e0caa2990059066ff2f6cb0f",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Restrict20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "9deab969d21c1d6bed2904dfd6653bf70ab797f860e066b72c0c77dfeb81a559",
+      "origin": "phase20/Restrict20.lean",
+      "earlier_sha256": "9deab969d21c1d6bed2904dfd6653bf70ab797f860e066b72c0c77dfeb81a559",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Results21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "33f4e195975272cff604fae9bd1858575a957289142b7feef9f1693aab6ff643",
+      "origin": "phase21/Results21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Retag15.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "5c68a05e15d1e25763b8d3294082735782ab17f5b25a01deda4ea9be49502351",
+      "origin": "phase15/Retag15.lean",
+      "earlier_sha256": "5c68a05e15d1e25763b8d3294082735782ab17f5b25a01deda4ea9be49502351",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "ReverseStage.lean": {
+      "category": "Tau Ceti compatibility port",
+      "source_sha256": "6dec7eefe5f97f339289fc254823cc8cb265db05f0593ac018bbb2c124e35c82",
+      "origin": "phase14/ReverseStage.lean",
+      "earlier_sha256": "6dec7eefe5f97f339289fc254823cc8cb265db05f0593ac018bbb2c124e35c82",
+      "tau_matches": [
+        "TauCeti/RingTheory/Unramified/AlgEquiv.lean",
+        "TauCeti/NumberTheory/NumberField/RestrictedRamification/Inertia.lean",
+        "TauCeti/NumberTheory/NumberField/RestrictedRamification/Basic.lean"
+      ],
+      "ground_interface_matches": []
+    },
+    "Root20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "7463fbd8240473904c287482c7874f0ba565aaf7de7571eef09955c0bb5e46c3",
+      "origin": "phase20/Root20.lean",
+      "earlier_sha256": "7463fbd8240473904c287482c7874f0ba565aaf7de7571eef09955c0bb5e46c3",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "RootCoeff19.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "61c220f08b4fdef87bf29ecc4c4cfbc1369a24358300615cbcd630a16d3e6643",
+      "origin": "phase19/RootCoeff19.lean",
+      "earlier_sha256": "61c220f08b4fdef87bf29ecc4c4cfbc1369a24358300615cbcd630a16d3e6643",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "RootImage18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "edaa0477d8382536640114f2a4214b822567a6689e06eb8cb14207e8b76b2a41",
+      "origin": "phase18/RootImage18.lean",
+      "earlier_sha256": "edaa0477d8382536640114f2a4214b822567a6689e06eb8cb14207e8b76b2a41",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Roots19.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "d06a6fce67bcec3613122e4a1d3dc48431ed9cbcd62cf33050eb5033a54d0c64",
+      "origin": "phase19/Roots19.lean",
+      "earlier_sha256": "d06a6fce67bcec3613122e4a1d3dc48431ed9cbcd62cf33050eb5033a54d0c64",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Row17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "fdd5e7bfcb56da54b5ae0bf8447860d4b2f469b7a4f001cdba0fd17ebaae0632",
+      "origin": "phase17/Row17.lean",
+      "earlier_sha256": "fdd5e7bfcb56da54b5ae0bf8447860d4b2f469b7a4f001cdba0fd17ebaae0632",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Scalar15.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "7db0d50fc37ef53115390a86a602f7c2f1032ec1728d6376db20788bddef15fd",
+      "origin": "phase15/Scalar15.lean",
+      "earlier_sha256": "7db0d50fc37ef53115390a86a602f7c2f1032ec1728d6376db20788bddef15fd",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Scalar20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "81da172e165bcafeafd58cf1981bb1c761f97cf8c8902564872c70e0251f2b5e",
+      "origin": "phase20/Scalar20.lean",
+      "earlier_sha256": "81da172e165bcafeafd58cf1981bb1c761f97cf8c8902564872c70e0251f2b5e",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Scale17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "0edb4145653b38d59f40e5f77cd926ec62b69980fa9c70e7da021996d7b6a720",
+      "origin": "phase17/Scale17.lean",
+      "earlier_sha256": "0edb4145653b38d59f40e5f77cd926ec62b69980fa9c70e7da021996d7b6a720",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Selected14.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "1b24bb5ebdfe2b20b0ae4acdcc0f457396d22060908aa78da2563e5963d01d58",
+      "origin": "phase14/Selected14.lean",
+      "earlier_sha256": "1b24bb5ebdfe2b20b0ae4acdcc0f457396d22060908aa78da2563e5963d01d58",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Selected18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "14244fe707d36ab12ccf0021ce0617f02becffb6b94e2b1251df3517de5c5949",
+      "origin": "phase18/Selected18.lean",
+      "earlier_sha256": "14244fe707d36ab12ccf0021ce0617f02becffb6b94e2b1251df3517de5c5949",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Sha20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "7a23ee188b56fdef9faaa3b5d52e39a15fb855537dd7484151fd4d32964a1c9b",
+      "origin": "phase20/Sha20.lean",
+      "earlier_sha256": "7a23ee188b56fdef9faaa3b5d52e39a15fb855537dd7484151fd4d32964a1c9b",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "ShaAdjoint.lean": {
+      "category": "project interface reconstructed from mathematical requirements",
+      "source_sha256": "149c5a25cadb506b3cb7d3d1c8ef1f0fffaebdd647ed1b1dfcfca22db61a220d",
+      "origin": "phase22/ShaAdjoint.lean",
+      "earlier_sha256": "3f74fb76d2812d72453ccdf450419443e648aa93939514741deb87495cf3f419",
+      "tau_matches": [],
+      "prior_interface_comparisons": [
+        "GroundTheory/ProfiniteCohomology/PoitouTate/Abstract.lean"
+      ],
+      "ground_interface_matches": []
+    },
+    "Solution.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "70767a96b0fe48351fbc3d6a5499c8a21c1a29d091b6a88176cb7f29de08ef8d",
+      "origin": "phase21/Solution.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Sparse17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "1a1f7c9994af2278a4e010783a12f2b108efbf439d1ffda22ab84f3eb6776669",
+      "origin": "phase17/Sparse17.lean",
+      "earlier_sha256": "1a1f7c9994af2278a4e010783a12f2b108efbf439d1ffda22ab84f3eb6776669",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Sparse21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "46e27ac8619b7086c1d9906db90454d6ae15322f15611775e1ac5eed14aedef9",
+      "origin": "phase21/Sparse21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Split17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "9008a21d9cc6c034dd5bf72176f897674af7a5e1b2ec203d583c0da5c00849d3",
+      "origin": "phase17/Split17.lean",
+      "earlier_sha256": "9008a21d9cc6c034dd5bf72176f897674af7a5e1b2ec203d583c0da5c00849d3",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Split19.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "86a5f0c1de3cc877ca21189b7a2832b3c2288f3f214279d23376697f69fc807d",
+      "origin": "phase19/Split19.lean",
+      "earlier_sha256": "86a5f0c1de3cc877ca21189b7a2832b3c2288f3f214279d23376697f69fc807d",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Split20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "8a90098d3ab0812e0ed1ae904d9a7c2b53a9a9b2f857ee402ad56da63f3c0b3d",
+      "origin": "phase20/Split20.lean",
+      "earlier_sha256": "8a90098d3ab0812e0ed1ae904d9a7c2b53a9a9b2f857ee402ad56da63f3c0b3d",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Splitting21.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "de84ba151196efc957372f717174b3d08deff67121e3a1e15d2b34dd20787e40",
+      "origin": "phase21/Splitting21.lean",
+      "earlier_sha256": null,
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Stable20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "2f257c0d65f56e3d55fea372292669f669b52442ff477e3a2a741a14132ad6b2",
+      "origin": "phase20/Stable20.lean",
+      "earlier_sha256": "2f257c0d65f56e3d55fea372292669f669b52442ff477e3a2a741a14132ad6b2",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Stage15.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "c3ea8530a1d11eb5799d1f0d7475cdf42051cfd937cef23b68d301268294e54a",
+      "origin": "phase15/Stage15.lean",
+      "earlier_sha256": "c3ea8530a1d11eb5799d1f0d7475cdf42051cfd937cef23b68d301268294e54a",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Stage17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "cda22d1f6e47d4b1ae641827b5bfa3f4e1f1c4607ee355ffedc3a9945103cb56",
+      "origin": "phase17/Stage17.lean",
+      "earlier_sha256": "cda22d1f6e47d4b1ae641827b5bfa3f4e1f1c4607ee355ffedc3a9945103cb56",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Stage20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "fd22616b8395668320b7d3f5f5b66f4dd7cbb19a4d5e2cb91d3d2b98f966ff5e",
+      "origin": "phase20/Stage20.lean",
+      "earlier_sha256": "fd22616b8395668320b7d3f5f5b66f4dd7cbb19a4d5e2cb91d3d2b98f966ff5e",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Stages18.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "59341f68a5b5e17118a9aeca7d38ffd0c7a629c57e820deaad7c92aba6ace427",
+      "origin": "phase18/Stages18.lean",
+      "earlier_sha256": "59341f68a5b5e17118a9aeca7d38ffd0c7a629c57e820deaad7c92aba6ace427",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "System20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "ce482845f5b09acaaadce2421af7a6253e25c8e7877bca49016eea6310194f72",
+      "origin": "phase20/System20.lean",
+      "earlier_sha256": "ce482845f5b09acaaadce2421af7a6253e25c8e7877bca49016eea6310194f72",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Tame17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "ebae1992ac2b9c6b0218b1f92611be88a87ad1ae14ee542ceee2f3f1bc891cc1",
+      "origin": "phase17/Tame17.lean",
+      "earlier_sha256": "ebae1992ac2b9c6b0218b1f92611be88a87ad1ae14ee542ceee2f3f1bc891cc1",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Tower17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "29efde2c6a053f1cdc6387d435a7539aae6685361327f3ab049d6fe4547deb5f",
+      "origin": "phase17/Tower17.lean",
+      "earlier_sha256": "29efde2c6a053f1cdc6387d435a7539aae6685361327f3ab049d6fe4547deb5f",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Tower20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "d788c7889388ccf85ba6f7b41509cc36cacfd9d68ddcb5f3ddfa6590a4edc0bd",
+      "origin": "phase20/Tower20.lean",
+      "earlier_sha256": "d788c7889388ccf85ba6f7b41509cc36cacfd9d68ddcb5f3ddfa6590a4edc0bd",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Transport17.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "1d16dc732eff2e1a9b582449edb04676c776727e243097783f7967c827354613",
+      "origin": "phase17/Transport17.lean",
+      "earlier_sha256": "1d16dc732eff2e1a9b582449edb04676c776727e243097783f7967c827354613",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Transport19.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "ccd404c388d783792c2aefc633f80cebca34c153a6cf4189bf09e265b78ff59b",
+      "origin": "phase19/Transport19.lean",
+      "earlier_sha256": "ccd404c388d783792c2aefc633f80cebca34c153a6cf4189bf09e265b78ff59b",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Twist19.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "b38dbc1cd87331311e75aa3a2a7373692c14819588929acd51144ec834adf53f",
+      "origin": "phase19/Twist19.lean",
+      "earlier_sha256": "b38dbc1cd87331311e75aa3a2a7373692c14819588929acd51144ec834adf53f",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Uniform16.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "19d5a5264932beb56fd4a19547c49e6315a6497f9825714be20d0ff9e336b945",
+      "origin": "phase16/Uniform16.lean",
+      "earlier_sha256": "19d5a5264932beb56fd4a19547c49e6315a6497f9825714be20d0ff9e336b945",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Vanishing16.lean": {
+      "category": "project with short Tau Ceti overlap",
+      "source_sha256": "735816a556067c4bc220c3ec65269e75caa7813639e0c32858875d08f9782b9e",
+      "origin": "phase16/Vanishing16.lean",
+      "earlier_sha256": "c1c59a494fde926de337a5f04c7eee8fa1ac77256ecdc42ecf7122aee5602d8d",
+      "tau_matches": [
+        "TauCeti/RepresentationTheory/Homological/ContCohomology/Massey/DefiningSystem.lean"
+      ],
+      "ground_interface_matches": []
+    },
+    "Visible16.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "d57e3781e88acfecdca8ead0a7b0fdb1e9af4d363087da49f14336174a1f90fe",
+      "origin": "phase16/Visible16.lean",
+      "earlier_sha256": "d57e3781e88acfecdca8ead0a7b0fdb1e9af4d363087da49f14336174a1f90fe",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Witness20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "0221e8c30b63522d8ca948ac638e280a96acec845c4441a578541343ab0d8822",
+      "origin": "phase20/Witness20.lean",
+      "earlier_sha256": "0221e8c30b63522d8ca948ac638e280a96acec845c4441a578541343ab0d8822",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    },
+    "Zero20.lean": {
+      "category": "project proof or interface",
+      "source_sha256": "62f9d5ac3fb75dc088f7f18f48be0ab4d669afd2d6c2e62f362bcae57b3bacea",
+      "origin": "phase20/Zero20.lean",
+      "earlier_sha256": "62f9d5ac3fb75dc088f7f18f48be0ab4d669afd2d6c2e62f362bcae57b3bacea",
+      "tau_matches": [],
+      "ground_interface_matches": []
+    }
+  },
+  "direct": {
+    "TauCeti": {
+      "revision": "de90b9f049eeed48e9df3e674da3180b10db207b",
+      "url": "https://api.github.com/repos/TauCetiProject/TauCeti/git/trees/de90b9f049eeed48e9df3e674da3180b10db207b",
+      "license_files": {
+        "LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+      }
+    },
+    "NYLL": {
+      "revision": "62bbd45d58434d117905b0afd54fd487db8dd101",
+      "url": "https://api.github.com/repos/n-yamaguchi-0729/NYLL/git/trees/62bbd45d58434d117905b0afd54fd487db8dd101",
+      "license_files": {
+        "LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+        "NOTICE": "c4c28e1d7292a0fc6a944307cde5f4ca659442d7985a48411d642f6e2d26b1e2"
+      }
+    },
+    "GroundTheory": {
+      "revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+      "url": "https://api.github.com/repos/leanprover-community/riemann-hypothesis/git/trees/40e56bab026552e089d7afcfeff08d2defb9c005",
+      "license_files": {},
+      "root_paths": [
+        "lake-manifest.json",
+        "lakefile.toml",
+        "lean-toolchain",
+        "src"
+      ]
+    },
+    "Lean": {
+      "revision": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "url": "https://github.com/leanprover/lean4",
+      "license_files": {
+        "LICENSE": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
+        "LICENSES": "00cce2ac071f63d470a287438a7c6bbc4334706be244384e9af4fc9ead11cdce"
+      }
+    }
+  },
+  "packages": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "license": "Apache-2.0",
+      "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "revision": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "license": "Apache-2.0",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "revision": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "license": "Apache-2.0",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "revision": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "license": "Apache-2.0",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "revision": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "license": "Apache-2.0",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "revision": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "license": "Apache-2.0",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "revision": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "license": "Apache-2.0",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "revision": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "license": "Apache-2.0",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "revision": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "license": "MIT",
+      "license_sha256": "f7e95706807e931782b6efd9a9d2789508a52423ad67b56ee7e5e324362d4aac"
+    }
+  ],
+  "tau_reference_sources": {
+    "LICENSE": {
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "git_blob": "8dada3edaf50dbc082c9a125058f25def75e625a",
+      "method": "tree"
+    },
+    "TauCeti/Algebra/GroupAction/Equiv.lean": {
+      "sha256": "164cc8cf34f939f20d603116d037d50a554a3349ed0748289294486aba6abb08",
+      "git_blob": "cd9ac025ac8db3e34c647cba1416281a7ad6f7ab",
+      "method": "tree"
+    },
+    "TauCeti/Algebra/Module/ZMod/Extend.lean": {
+      "sha256": "24f7817dda6b9a2053ef29de47b63b6c7ca8342e81d57e2f78b8a2a509f77bb0",
+      "git_blob": "a925189af2935624ca46959d4419a6f4021b5d6f",
+      "method": "tree"
+    },
+    "TauCeti/LinearAlgebra/Matrix/Triangular.lean": {
+      "sha256": "9047b462bc4c6a15f77e8e2f4b4c999090ec9eec3ebcc8e62d87bfa3032a6545",
+      "git_blob": "f95aefb1398af2dbd35acccd3cea9ed535bb0e90",
+      "method": "tree"
+    },
+    "TauCeti/NumberTheory/NumberField/RestrictedRamification/Basic.lean": {
+      "sha256": "47e572acef098ce9bcaaf61510382ae08e3070a67187b4c22a0e69787a831fdb",
+      "git_blob": "0383892c1807bc5054425a95880dde79c5dfa10c",
+      "method": "tree"
+    },
+    "TauCeti/NumberTheory/NumberField/RestrictedRamification/Inertia.lean": {
+      "sha256": "f056e454ecf3408ea61112a41db71c3a81376993bfb0f2a001ca089720d85588",
+      "git_blob": "478e3e55571f4c31c8cf3f657c886e2c50d5827a",
+      "method": "tree"
+    },
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/DeltaNaturality.lean": {
+      "sha256": "fc536281d009ec5f7c76e15a03a6b429382f46927bf8dfab37d653d6f0b27685",
+      "git_blob": "bb939e0a7f50d18ffd7cbfc0d05d20682bb7ede2",
+      "method": "raw"
+    },
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/ExplicitFunctoriality.lean": {
+      "sha256": "3eae09f133383e6bda4b3e18834c14532884413460d9550afa934c2c5dc3941f",
+      "git_blob": "55d44bac00826e3f7fd174208f20375215c6e86d",
+      "method": "raw"
+    },
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/LongExact.lean": {
+      "sha256": "64a17bb0b0cfbb1bad7ecfc2e9373a9e47d1270eba67fc9a111302df2e2a6e23",
+      "git_blob": "66aea2d6107986bbe894a9a7d5f0c1c56671f1ac",
+      "method": "raw"
+    },
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/LowDegree.lean": {
+      "sha256": "6563030b536254841b1cd87f1f922d66b0ede9bc1e22374764d05f11ec05587a",
+      "git_blob": "667fb73bd90c3f12b75c5dfe1187a24db8b9a7cd",
+      "method": "raw"
+    },
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/Massey/DefiningSystem.lean": {
+      "sha256": "32c62ca123fd24b5520bc9e65f30f17ad798f7ddc75d01521c6aeabf930fc5ea",
+      "git_blob": "ad34ea5ba00302a3a1713865cf3b990d8c478f40",
+      "method": "raw"
+    },
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/ShortExact.lean": {
+      "sha256": "86f1484f97fcd4a2c86d901a8feab5b38eb242e9cabb77270ec8a2e951f4f566",
+      "git_blob": "657f979f8a236415aa7b75a801f6c3fa76bb6202",
+      "method": "raw"
+    },
+    "TauCeti/RingTheory/Unramified/AlgEquiv.lean": {
+      "sha256": "dbcfc222ef090d5a01daeefba9f69d6b4f9a0ab701f114d968913e2b09d2c451",
+      "git_blob": "4a426b3fb22b5eb63008e38c1542044cf32603c1",
+      "method": "raw"
+    },
+    "TauCeti/Topology/Algebra/GroupAction/InternalHom/Basic.lean": {
+      "sha256": "b93c9f5daf5a888952086eebb8009dd9e3832583b0f0560e7f5d193576508cca",
+      "git_blob": "54e7f3097491e113eb013981bfadd7e421400cb8",
+      "method": "raw"
+    },
+    "TauCeti/Topology/Discrete.lean": {
+      "sha256": "a9d8bd538499c162996c5452a4c5d96015cae67416da289c316df2b21b768f44",
+      "git_blob": "69d4bf7f3f23c09227994c832f9ea112fe558168",
+      "method": "raw"
+    }
+  },
+  "unchanged_external_source_files_in_archive": []
+}

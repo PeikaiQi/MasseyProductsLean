@@ -1,0 +1,34 @@
+MasseyProductsLean
+Formalization of “Massey products with
+restricted ramification over number fields” by Peikai Qi.
+
+Tau Ceti
+Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.
+Selected material is licensed under Apache License 2.0.
+See LICENSES/TauCeti-Apache-2.0.txt and provenance.json.
+
+Modified source and compatibility work for Lean 4.33.1
+  ReverseStage   restriction maps and unramifiedness
+  Low15          low-degree continuous cohomology and functoriality
+  Dual15         internal Hom
+  Blocks15       defining systems, exact sequences and matrix operations
+  Exact17        topology, module and continuous cohomology fragments
+  Lift17         internal Hom and connecting maps
+
+Vanishing16 and Local17 also contain short matching passages. They are
+marked conservatively. The project uses local imports, namespaces and
+proof adaptations. No license on a third-party component grants a license
+to the remainder of the project.
+
+Historical GroundTheory and Development
+Levent Alpöge, with Claude. Historical source is obtained separately
+from the pinned leanprover-community/riemann-hypothesis archive. No
+license to that implementation is granted here. See INTERFACES.md.
+
+Original contributions
+Original project contributions are licensed under the Apache License,
+Version 2.0. See LICENSE. This grant does not extend to external
+dependencies.
+The formalization was prepared with AI assistance. The paper is by
+Peikai Qi. The absolute theorem is due to Harpaz and Wittenberg.
+See DEPENDENCIES.md for Lean, Mathlib, Tau Ceti and related credits.

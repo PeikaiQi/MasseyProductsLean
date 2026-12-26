@@ -1,0 +1,1120 @@
+[
+  {
+    "lines": "122–150",
+    "item": "Theorem A",
+    "assessment": "Alternative",
+    "local": [
+      [
+        "Main18.lean",
+        63,
+        "theoremA"
+      ],
+      [
+        "Solution.lean",
+        12,
+        "theoremA"
+      ],
+      [
+        "Main18.lean",
+        55,
+        "theorem94"
+      ],
+      [
+        "Main18.lean",
+        13,
+        "bounds"
+      ],
+      [
+        "Uniform16.lean",
+        66,
+        "uniformConclusion"
+      ],
+      [
+        "Common17.lean",
+        35,
+        "fixedBound"
+      ],
+      [
+        "Common17.lean",
+        44,
+        "boundedCommon"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "151–162",
+    "item": "Remark intro",
+    "assessment": "Equivalent",
+    "local": [
+      [
+        "Main18.lean",
+        63,
+        "theoremA"
+      ],
+      [
+        "Solution.lean",
+        12,
+        "theoremA"
+      ],
+      [
+        "Common17.lean",
+        55,
+        "projectiveCommon"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "166–181",
+    "item": "Theorem B",
+    "assessment": "Alternative",
+    "local": [
+      [
+        "Interface18.lean",
+        18,
+        "theoremB"
+      ],
+      [
+        "Solution.lean",
+        21,
+        "theoremB"
+      ],
+      [
+        "Applications18.lean",
+        13,
+        "manuscriptDensity"
+      ],
+      [
+        "Applications18.lean",
+        19,
+        "sparseVanishing"
+      ],
+      [
+        "Consequences21.lean",
+        27,
+        "corollary10_3"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "198–206",
+    "item": "Theorem 1.1",
+    "assessment": "Alternative",
+    "local": [
+      [
+        "Final20.lean",
+        20,
+        "theorem_1_1"
+      ],
+      [
+        "Solution.lean",
+        8,
+        "unrestricted"
+      ],
+      [
+        "Final20.lean",
+        11,
+        "absoluteNoRoots"
+      ],
+      [
+        "Main18.lean",
+        76,
+        "absoluteWithRoots"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "717–723",
+    "item": "Property 1.3",
+    "assessment": "Equivalent",
+    "local": [
+      [
+        "Fields21.lean",
+        21,
+        "property13"
+      ],
+      [
+        "Property21.lean",
+        69,
+        "property13_iff"
+      ],
+      [
+        "Rank21.lean",
+        17,
+        "ranks"
+      ],
+      [
+        "Rank21.lean",
+        38,
+        "binary"
+      ],
+      [
+        "Property21.lean",
+        24,
+        "pairField"
+      ],
+      [
+        "Canonical21.lean",
+        44,
+        "canonicalValue"
+      ],
+      [
+        "Coord21.lean",
+        18,
+        "lineTest"
+      ],
+      [
+        "Fields21.lean",
+        59,
+        "fieldHit"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "727–732",
+    "item": "Theorem 1.4",
+    "assessment": "Alternative",
+    "local": [
+      [
+        "Main18.lean",
+        69,
+        "theorem14"
+      ],
+      [
+        "Solution.lean",
+        14,
+        "theorem1_4"
+      ],
+      [
+        "Results21.lean",
+        43,
+        "propertyVanishing"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "745–752",
+    "item": "Theorem 1.5",
+    "assessment": "Alternative",
+    "local": [
+      [
+        "Consequences21.lean",
+        19,
+        "theorem1_5"
+      ],
+      [
+        "Applications18.lean",
+        13,
+        "manuscriptDensity"
+      ],
+      [
+        "Density17.lean",
+        134,
+        "densityRank"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "760–762",
+    "item": "Corollary 1.6",
+    "assessment": "Alternative",
+    "local": [
+      [
+        "Consequences21.lean",
+        27,
+        "corollary10_3"
+      ],
+      [
+        "Applications18.lean",
+        19,
+        "sparseVanishing"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "1003–1005",
+    "item": "Lemma 2.1",
+    "assessment": "Exact",
+    "local": [
+      [
+        "Vanishing16.lean",
+        72,
+        "zeroEntryVanishing"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "1046–1049",
+    "item": "Lemma 2.2",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Scalar20.lean",
+        11,
+        "scalarHasse"
+      ]
+    ],
+    "earlier": [
+      "absoluteScalarHasse",
+      "eventualPrimeSha"
+    ]
+  },
+  {
+    "lines": "1085–1107",
+    "item": "Lemma 2.3",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Columns16.lean",
+        48,
+        "preparedSeparation"
+      ]
+    ],
+    "earlier": [
+      "surjectivePairing_intersection",
+      "relativePairFromNatural"
+    ]
+  },
+  {
+    "lines": "1166–1170",
+    "item": "Lemma 2.4",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Restrict20.lean",
+        14,
+        "vanishOver"
+      ]
+    ],
+    "earlier": [
+      "finiteSplittingFieldShaInjection",
+      "shaCyclicEmbedding",
+      "chebotarevDecomposition"
+    ]
+  },
+  {
+    "lines": "1179–1184",
+    "item": "Lemma 2.5",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Zero20.lean",
+        45,
+        "cofinalZero"
+      ],
+      [
+        "DualSide18.lean",
+        72,
+        "selectedTwistedPairing"
+      ],
+      [
+        "Cofinal20.lean",
+        92,
+        "cofinalSeparation"
+      ],
+      [
+        "Sha20.lean",
+        34,
+        "cyclotomicShaOneZero"
+      ],
+      [
+        "Zero20.lean",
+        45,
+        "cofinalZero"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "1260–1266",
+    "item": "Proposition 3.1",
+    "assessment": "Partial",
+    "local": [],
+    "earlier": [
+      "properizeRepresentation",
+      "properizeSystem"
+    ]
+  },
+  {
+    "lines": "1334–1349",
+    "item": "Theorem 4.1",
+    "assessment": "Separate · Equivalent",
+    "local": [],
+    "earlier": [
+      "theoremFourOne_two",
+      "theoremFourOne",
+      "naturalClassification_iff"
+    ]
+  },
+  {
+    "lines": "1363–1369",
+    "item": "Proposition 4.2",
+    "assessment": "Separate · Equivalent",
+    "local": [],
+    "earlier": [
+      "descentToD_injective",
+      "descentToD_inflates"
+    ]
+  },
+  {
+    "lines": "1375–1400",
+    "item": "Lemma 4.3",
+    "assessment": "Partial",
+    "local": [],
+    "earlier": [
+      "modifiedSparse_matrix",
+      "coordinateSpanning"
+    ]
+  },
+  {
+    "lines": "1403–1408",
+    "item": "Lemma 4.4",
+    "assessment": "Partial",
+    "local": [],
+    "earlier": [
+      "invariantHOneEquiv",
+      "planeExpansion"
+    ]
+  },
+  {
+    "lines": "1493–1518",
+    "item": "Remark 4.5",
+    "assessment": "Open",
+    "local": [],
+    "earlier": []
+  },
+  {
+    "lines": "1528–1555",
+    "item": "Proposition 4.6",
+    "assessment": "Partial",
+    "local": [],
+    "earlier": [
+      "structureOverD",
+      "classifyPlane"
+    ]
+  },
+  {
+    "lines": "1684–1710",
+    "item": "Remark 4.7",
+    "assessment": "Partial",
+    "local": [],
+    "earlier": [
+      "classifyPlane"
+    ]
+  },
+  {
+    "lines": "2001–2003",
+    "item": "Lemma 4.8",
+    "assessment": "Partial",
+    "local": [],
+    "earlier": [
+      "formFactors"
+    ]
+  },
+  {
+    "lines": "2034–2047",
+    "item": "Corollary 4.9",
+    "assessment": "Separate · Equivalent",
+    "local": [],
+    "earlier": [
+      "corollaryFourNine_two",
+      "corollaryFourNine_vanishing",
+      "corollaryFourNine_dimension",
+      "dualClassification_iff"
+    ]
+  },
+  {
+    "lines": "2331–2337",
+    "item": "Proposition 5.1",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Eventual20.lean",
+        87,
+        "eventualBlock"
+      ]
+    ],
+    "earlier": [
+      "arithmeticSeparation",
+      "cofinalPrefix"
+    ]
+  },
+  {
+    "lines": "2338–2344",
+    "item": "Remark 5.2",
+    "assessment": "Partial",
+    "local": [],
+    "earlier": [
+      "arithmeticSeparation"
+    ]
+  },
+  {
+    "lines": "2547–2568",
+    "item": "Lemma 5.3",
+    "assessment": "Separate · Exact",
+    "local": [],
+    "earlier": [
+      "fullPrefixImage"
+    ]
+  },
+  {
+    "lines": "2624–2635",
+    "item": "Lemma 5.4",
+    "assessment": "Partial",
+    "local": [],
+    "earlier": [
+      "exceptionalTwist",
+      "exceptionalTwistImage"
+    ]
+  },
+  {
+    "lines": "2696–2708",
+    "item": "Lemma 6.1",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Approx20.lean",
+        73,
+        "manuscriptApproximation"
+      ],
+      [
+        "RootImage18.lean",
+        29,
+        "mixedRootImage"
+      ],
+      [
+        "Approx20.lean",
+        73,
+        "manuscriptApproximation"
+      ]
+    ],
+    "earlier": [
+      "rootApproximation"
+    ]
+  },
+  {
+    "lines": "2874–2909",
+    "item": "Remark 6.2",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Mixed20.lean",
+        139,
+        "mixedApprox"
+      ],
+      [
+        "Mixed20.lean",
+        36,
+        "mixedDetectedEnlargement"
+      ],
+      [
+        "Mixed20.lean",
+        114,
+        "mixedApproximation"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "2911–2914",
+    "item": "Remark 6.3",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Mixed20.lean",
+        16,
+        "mixedSelect"
+      ],
+      [
+        "Mixed20.lean",
+        16,
+        "mixedSelect"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "2919–2930",
+    "item": "Lemma 6.4",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Root20.lean",
+        18,
+        "rootPrimeDetection"
+      ],
+      [
+        "Root20.lean",
+        18,
+        "rootPrimeDetection"
+      ]
+    ],
+    "earlier": [
+      "mixedPrimeDetection",
+      "chosenFieldChebotarev"
+    ]
+  },
+  {
+    "lines": "2982–2985",
+    "item": "Lemma 6.5",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Columns16.lean",
+        64,
+        "lastColumnSolution"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "3013–3021",
+    "item": "Lemma 6.6",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Columns16.lean",
+        120,
+        "cornerImageVanishing"
+      ]
+    ],
+    "earlier": [
+      "manuscriptBetaTwist",
+      "manuscriptBetaCorner"
+    ]
+  },
+  {
+    "lines": "3102–3108",
+    "item": "Lemma 6.7",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Visible16.lean",
+        75,
+        "localCupKillsScalar"
+      ],
+      [
+        "Visible16.lean",
+        61,
+        "localFirstCupPrimitive"
+      ],
+      [
+        "Classical16.lean",
+        57,
+        "allCup"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "3174–3180",
+    "item": "Lemma 6.8",
+    "assessment": "Partial",
+    "local": [],
+    "earlier": [
+      "outsideTwo",
+      "outsideColumn"
+    ]
+  },
+  {
+    "lines": "3198–3201",
+    "item": "Proposition 6.9",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Column20.lean",
+        15,
+        "correctedStage"
+      ]
+    ],
+    "earlier": [
+      "manuscriptCorrection",
+      "absoluteCorrectionFromApproximation"
+    ]
+  },
+  {
+    "lines": "3394–3402",
+    "item": "Lemma 7.1",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Inertia20.lean",
+        116,
+        "descendArithmeticSha"
+      ],
+      [
+        "Inertia20.lean",
+        69,
+        "ramInflation_injective"
+      ],
+      [
+        "Stable20.lean",
+        187,
+        "realizationOne"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "3431–3451",
+    "item": "Definition 7.2",
+    "assessment": "Equivalent",
+    "local": [
+      [
+        "Quantitative17.lean",
+        12,
+        "rankTwoConditions"
+      ],
+      [
+        "Frobenius17.lean",
+        53,
+        "conditionDOne"
+      ],
+      [
+        "Frobenius17.lean",
+        57,
+        "conditionDTwo"
+      ],
+      [
+        "Results21.lean",
+        18,
+        "fullFrob"
+      ],
+      [
+        "Canonical21.lean",
+        18,
+        "canonicalClass"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "3457–3460",
+    "item": "Lemma 7.3",
+    "assessment": "Equivalent",
+    "local": [
+      [
+        "Results21.lean",
+        21,
+        "fullProperty"
+      ],
+      [
+        "Property21.lean",
+        55,
+        "tests"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "3486–3502",
+    "item": "Lemma 7.4",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Density17.lean",
+        53,
+        "densityWitness"
+      ]
+    ],
+    "earlier": [
+      "rankOnePrimeDensity",
+      "rankTwoPrimeDensities"
+    ]
+  },
+  {
+    "lines": "3534–3543",
+    "item": "Lemma 7.5",
+    "assessment": "Alternative",
+    "local": [
+      [
+        "Interface18.lean",
+        26,
+        "finiteAndReal"
+      ],
+      [
+        "Local17.lean",
+        363,
+        "approximationAtDetection"
+      ],
+      [
+        "Stages18.lean",
+        14,
+        "allStages"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "3591–3608",
+    "item": "Lemma 7.6",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Stage17.lean",
+        42,
+        "fixedDetectionSets"
+      ],
+      [
+        "Local17.lean",
+        427,
+        "arithmeticScalarShaZero"
+      ],
+      [
+        "Scalar15.lean",
+        140,
+        "scalarDualHasse"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "3690–3692",
+    "item": "Lemma 8.1",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Columns16.lean",
+        64,
+        "lastColumnSolution"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "3698–3701",
+    "item": "Lemma 8.2",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Columns16.lean",
+        120,
+        "cornerImageVanishing"
+      ]
+    ],
+    "earlier": [
+      "manuscriptBetaCorner"
+    ]
+  },
+  {
+    "lines": "3745–3763",
+    "item": "Lemma 8.3",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Interface18.lean",
+        31,
+        "prefixAll"
+      ],
+      [
+        "Stages18.lean",
+        24,
+        "allInputs"
+      ],
+      [
+        "Columns16.lean",
+        48,
+        "preparedSeparation"
+      ],
+      [
+        "Mixed18.lean",
+        81,
+        "mixedSquareOne"
+      ],
+      [
+        "Mixed18.lean",
+        103,
+        "mixedSquareTwo"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "3836–3848",
+    "item": "Lemma 8.4",
+    "assessment": "Equivalent",
+    "local": [
+      [
+        "Cokernel17.lean",
+        55,
+        "obstructionCokernel"
+      ],
+      [
+        "Cokernel17.lean",
+        21,
+        "boundaryKernel"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "3904–3907",
+    "item": "Lemma 8.5",
+    "assessment": "Exact",
+    "local": [
+      [
+        "Prepare17.lean",
+        116,
+        "arithmeticNormalize"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "3923–3931",
+    "item": "Lemma 8.6",
+    "assessment": "Partial",
+    "local": [
+      [
+        "Prepare17.lean",
+        234,
+        "obstructingPrefixClass"
+      ],
+      [
+        "Prepare17.lean",
+        335,
+        "decreaseArithmeticRank"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "3961–3968",
+    "item": "Lemma 8.7",
+    "assessment": "Exact",
+    "local": [
+      [
+        "Row17.lean",
+        240,
+        "actualGammaDifference"
+      ],
+      [
+        "Prepare17.lean",
+        82,
+        "arithmeticFirstRow"
+      ],
+      [
+        "Row17.lean",
+        49,
+        "firstRowRealization"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "4075–4084",
+    "item": "Proposition 8.8",
+    "assessment": "Exact",
+    "local": [
+      [
+        "Prepare17.lean",
+        400,
+        "terminateByObstructionRank"
+      ],
+      [
+        "Prepare17.lean",
+        418,
+        "preparedPrefixByRank"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "4111–4120",
+    "item": "Lemma 9.1",
+    "assessment": "Partial",
+    "local": [],
+    "earlier": [
+      "arithmeticPersistence",
+      "dualPersistence"
+    ]
+  },
+  {
+    "lines": "4173–4176",
+    "item": "Lemma 9.2",
+    "assessment": "Exact",
+    "local": [
+      [
+        "Local17.lean",
+        386,
+        "allPlaceCorrection"
+      ],
+      [
+        "Prepare18.lean",
+        36,
+        "buildSelectedPreparation"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "4231–4235",
+    "item": "Corollary 9.3",
+    "assessment": "Alternative",
+    "local": [
+      [
+        "Results21.lean",
+        37,
+        "corollary9_3"
+      ],
+      [
+        "Results21.lean",
+        18,
+        "fullFrob"
+      ],
+      [
+        "Results21.lean",
+        21,
+        "fullProperty"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "4249–4254",
+    "item": "Theorem 9.4",
+    "assessment": "Alternative",
+    "local": [
+      [
+        "Main18.lean",
+        55,
+        "theorem94"
+      ],
+      [
+        "Solution.lean",
+        16,
+        "theorem9_4_and_remark9_5"
+      ],
+      [
+        "Quantitative17.lean",
+        16,
+        "quantitativeStatement"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "4283–4306",
+    "item": "Remark 9.5",
+    "assessment": "Equivalent",
+    "local": [
+      [
+        "Main18.lean",
+        13,
+        "bounds"
+      ],
+      [
+        "Solution.lean",
+        16,
+        "theorem9_4_and_remark9_5"
+      ],
+      [
+        "Common17.lean",
+        44,
+        "boundedCommon"
+      ],
+      [
+        "Common17.lean",
+        40,
+        "lineBound"
+      ],
+      [
+        "Common17.lean",
+        55,
+        "projectiveCommon"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "4319–4332",
+    "item": "Proposition 10.1",
+    "assessment": "Alternative",
+    "local": [
+      [
+        "Splitting21.lean",
+        54,
+        "proposition10_1"
+      ],
+      [
+        "Consequences21.lean",
+        38,
+        "primeToP"
+      ],
+      [
+        "Splitting21.lean",
+        21,
+        "splitFull"
+      ],
+      [
+        "Canonical21.lean",
+        18,
+        "canonicalClass"
+      ],
+      [
+        "Applications17.lean",
+        44,
+        "coprimeMaximalPIntersection"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "4362–4367",
+    "item": "Proposition 10.2",
+    "assessment": "Alternative",
+    "local": [
+      [
+        "Sparse21.lean",
+        35,
+        "sparseFull"
+      ],
+      [
+        "Sparse17.lean",
+        14,
+        "sparsePrimeSelection"
+      ],
+      [
+        "Sparse17.lean",
+        73,
+        "sparseDensityZero"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "4409–4413",
+    "item": "Corollary 10.3",
+    "assessment": "Alternative",
+    "local": [
+      [
+        "Consequences21.lean",
+        27,
+        "corollary10_3"
+      ],
+      [
+        "Sparse21.lean",
+        35,
+        "sparseFull"
+      ]
+    ],
+    "earlier": []
+  },
+  {
+    "lines": "4419–4423",
+    "item": "Remark 10.4",
+    "assessment": "Separate",
+    "local": [],
+    "earlier": [
+      "arbitraryGrowth"
+    ]
+  }
+]

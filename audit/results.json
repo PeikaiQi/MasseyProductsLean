@@ -1,0 +1,379 @@
+{
+  "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "policy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": 134,
+  "signatures": "a038c5ac2439fc80c989e5b2e257399152b6cdb15a05b361e6ebb8f7f64f70af",
+  "axioms": {
+    "PhaseEighteen.theoremA": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseEighteen.theorem94": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseEighteen.bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseEighteen.theorem14": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseEighteen.absoluteWithRoots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseEighteen.manuscriptDensity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseEighteen.splittingVanishing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseEighteen.primeToPSplitting": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseEighteen.sparseVanishing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseEighteen.theoremB": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseTwenty.absoluteNoRoots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseTwenty.theorem_1_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.rankLE": [
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.exponent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.lineCard": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.generates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.coordinateLine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.frobB": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.lineTest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.allLines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.frobAbs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.atPrime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.property13": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.supportIff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.fieldRestriction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.fieldHit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.sameZero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.pairField": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.prescribed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.tests": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.property13_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.fullFrob": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.fullProperty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.corollary9_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.propertyVanishing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.splitProperty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.splitConjunction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.abCharSpec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.abCharContinuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.continuousIdele": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.uniformizerComparison": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.cyclicHits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.liftFix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.arbitraryRestriction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.intermediateCyclic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.towerDegree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.localProjection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.underSplit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.hitsInTower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.splitFull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.proposition10_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.ranks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.stagesCountable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.sparseFull": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.theorem1_5": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.corollary10_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.primeToP": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Challenge.Absolute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Challenge.Restricted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Challenge.Uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Challenge.Quantitative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Solution.unrestricted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Solution.theoremA": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Solution.theorem1_4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Solution.theorem9_4_and_remark9_5": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Solution.theoremB": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.canonicalClass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MasseyProducts.canonicalValue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "replay_seconds": {
+    "Main18": 3.425,
+    "Applications18": 3.307,
+    "Interface18": 3.214,
+    "Final20": 3.371,
+    "Lines21": 3.777,
+    "Coord21": 3.251,
+    "Fields21": 3.185,
+    "Property21": 3.416,
+    "Results21": 3.306,
+    "Cyclic21": 3.898,
+    "Fixed21": 3.274,
+    "Degree21": 3.381,
+    "Projection21": 3.245,
+    "Hits21": 3.115,
+    "Splitting21": 3.346,
+    "Rank21": 3.187,
+    "Sparse21": 3.166,
+    "Consequences21": 3.435,
+    "Challenge": 3.127,
+    "Solution": 3.278,
+    "Canonical21": 3.162
+  }
+}

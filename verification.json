@@ -1,0 +1,154 @@
+{
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "modules": {
+    "Main18": [
+      "PhaseEighteen.theoremA",
+      "PhaseEighteen.theorem94",
+      "PhaseEighteen.bounds",
+      "PhaseEighteen.theorem14",
+      "PhaseEighteen.absoluteWithRoots"
+    ],
+    "Applications18": [
+      "PhaseEighteen.manuscriptDensity",
+      "PhaseEighteen.splittingVanishing",
+      "PhaseEighteen.primeToPSplitting",
+      "PhaseEighteen.sparseVanishing"
+    ],
+    "Interface18": [
+      "PhaseEighteen.theoremB"
+    ],
+    "Final20": [
+      "PhaseTwenty.absoluteNoRoots",
+      "PhaseTwenty.theorem_1_1"
+    ],
+    "Lines21": [
+      "MasseyProducts.rankLE",
+      "MasseyProducts.exponent",
+      "MasseyProducts.lineCard",
+      "MasseyProducts.generates",
+      "MasseyProducts.coordinateLine"
+    ],
+    "Coord21": [
+      "MasseyProducts.frobB",
+      "MasseyProducts.lineTest",
+      "MasseyProducts.allLines"
+    ],
+    "Fields21": [
+      "MasseyProducts.frobAbs",
+      "MasseyProducts.atPrime",
+      "MasseyProducts.property13",
+      "MasseyProducts.supportIff",
+      "MasseyProducts.fieldRestriction",
+      "MasseyProducts.fieldHit"
+    ],
+    "Property21": [
+      "MasseyProducts.sameZero",
+      "MasseyProducts.pairField",
+      "MasseyProducts.prescribed",
+      "MasseyProducts.tests",
+      "MasseyProducts.property13_iff"
+    ],
+    "Results21": [
+      "MasseyProducts.fullFrob",
+      "MasseyProducts.fullProperty",
+      "MasseyProducts.corollary9_3",
+      "MasseyProducts.propertyVanishing",
+      "MasseyProducts.splitProperty",
+      "MasseyProducts.splitConjunction"
+    ],
+    "Cyclic21": [
+      "MasseyProducts.abCharSpec",
+      "MasseyProducts.abCharContinuous",
+      "MasseyProducts.continuousIdele",
+      "MasseyProducts.uniformizerComparison",
+      "MasseyProducts.cyclicHits"
+    ],
+    "Fixed21": [
+      "MasseyProducts.liftFix",
+      "MasseyProducts.arbitraryRestriction",
+      "MasseyProducts.intermediateCyclic"
+    ],
+    "Degree21": [
+      "MasseyProducts.towerDegree"
+    ],
+    "Projection21": [
+      "MasseyProducts.localProjection",
+      "MasseyProducts.underSplit"
+    ],
+    "Hits21": [
+      "MasseyProducts.hitsInTower"
+    ],
+    "Splitting21": [
+      "MasseyProducts.splitFull",
+      "MasseyProducts.proposition10_1"
+    ],
+    "Rank21": [
+      "MasseyProducts.ranks",
+      "MasseyProducts.binary"
+    ],
+    "Sparse21": [
+      "MasseyProducts.stagesCountable",
+      "MasseyProducts.sparseFull"
+    ],
+    "Consequences21": [
+      "MasseyProducts.theorem1_5",
+      "MasseyProducts.corollary10_3",
+      "MasseyProducts.primeToP"
+    ],
+    "Challenge": [
+      "Challenge.Absolute",
+      "Challenge.Restricted",
+      "Challenge.Uniform",
+      "Challenge.Quantitative"
+    ],
+    "Solution": [
+      "Solution.unrestricted",
+      "Solution.theoremA",
+      "Solution.theorem1_4",
+      "Solution.theorem9_4_and_remark9_5",
+      "Solution.theoremB"
+    ],
+    "Canonical21": [
+      "MasseyProducts.canonicalClass",
+      "MasseyProducts.canonicalValue"
+    ]
+  },
+  "definitions": [
+    "Challenge.Vanishes",
+    "Challenge.Absolute",
+    "Challenge.Restricted",
+    "Challenge.Uniform",
+    "Challenge.Quantitative",
+    "TauCeti.ContCohomology.DefiningSystem",
+    "TauCeti.ContCohomology.DefiningSystem.value",
+    "TauCeti.ContCohomology.MasseyDefined",
+    "TauCeti.ContCohomology.MasseyContainsZero",
+    "TauCeti.AbsoluteGaloisGroup",
+    "MasseyResearch.GalS",
+    "MasseyResearch.globalChars",
+    "MasseyResearch.frobeniusValue",
+    "MasseyResearch.conditionDOne",
+    "MasseyResearch.conditionDTwo",
+    "MasseyResearch.rankTwoConditions",
+    "MasseyResearch.dimChars",
+    "MasseyResearch.stagesWork",
+    "MasseyResearch.uniformConclusion",
+    "PhaseSixteen.fixedBound",
+    "PhaseSixteen.boundedCommon",
+    "PhaseSixteen.lineBound",
+    "MasseyResearch.quantitativeStatement",
+    "MasseyProducts.rankLE",
+    "MasseyProducts.frobAbs",
+    "MasseyProducts.atPrime",
+    "MasseyProducts.property13",
+    "MasseyProducts.fullFrob",
+    "PhaseSeventeen.maximalPExtension",
+    "MasseyResearch.hasRoots",
+    "MasseyResearch.primesOverP",
+    "MasseyResearch.scalarChars"
+  ]
+}

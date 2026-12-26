@@ -1,0 +1,3290 @@
+{
+  "GroundTheory.ProfiniteCohomology.PoitouTate.Abstract": [
+    "92a2c4ec939c0f296aa8859b4756a4c80058d050e72b0e39c557f2b2e5b9b31a",
+    "9c4255092e9bcab60c2398107e34dbd8984d2d2fd799ce405d9f586ff27f7306"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.PtCompactDualMapEqZeroOfPtCompactToGlobalEqZero": [
+    "746cb82e1c2e4a99bb4d026fab38d8aca2485091b724fabd8093e0092eb73e8e",
+    "b4990f3fa0981c4fea799ac895992ebefe88c717b42f62d7a90b1eb4be1ee3ea"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincarePairs": [
+    "099a503cd67c69df20aa5ca1847e1f98a6812f80580754cc40b9f538acb95274",
+    "56a4e2d12da42c16d97ae451a435d9b406497f8c37a07b0c1cd76afcb2d27a5c"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincarePairs.Devissage": [
+    "7f20f6eef88a4bc6808592bf88571142a8091c071f71d8ea1c4014654684ab78",
+    "b038f1cecb468c8e6eea2c1fa9f017360d6ec927bf0ea6b410ec11dacfceb004"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincarePairs.Natural": [
+    "e6628a363823d7dbe8507f6147357942fd1399268d1645b8db6f885e4e8435ba",
+    "50d0167ae1160ced9446a92d1e9e02c92139b5b8fbcaf3d703125365cc90efea"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincarePairs.IsDiscreteRepResHomCoindRes": [
+    "5d03c823e4cb007a5f5f5ee303a485c67a161185e9d28f8bba5f527c02e4531e",
+    "a4fc6163660329ae6e7a71b4ceddbbe209275921a945369e71f0ae0036a2a1c9"
+  ],
+  "GroundTheory.ProfiniteCohomology.CompactSupportCohomology.CompactCupEqCompactCupRight": [
+    "9191f87280c88089a0fd84c8bc19616ce187c792ab3be2e20fb2e752e98a7102",
+    "a4176373b6e07955db886913fafc01805e8ce2f1930a33fdc9c31d5f633a2c3b"
+  ],
+  "GroundTheory.ProfiniteCohomology.CompactSupportCohomology.CupLeibniz": [
+    "f9b9c1831d5079c0305f555a0a603c6a3fb60eeaa508dbd2a5697370953fd582",
+    "db07fd24b4f6bcff7ce6a2e3b62bd0a2b903627caf823f37eb2ba1e3701e5bf7"
+  ],
+  "GroundTheory.ProfiniteCohomology.CompactSupportCohomology.Pairing": [
+    "3f60daaad7fee1d93d5fa55039743d72f27d8f932dd16566cd5231f22cf80216",
+    "ef16eab861b8fe3fbb121d0dbceafa37566e8946dec4cf5c181125d94e32ccf4"
+  ],
+  "GroundTheory.ProfiniteCohomology.CompactSupportCohomology.HomApplyHomApplyEqOfCompEq": [
+    "dfd3f26debdb5067c1a6600122896233f3ff6506b7987feb3560cc59d9b9fac6",
+    "a1fc50b937f6c6dbfa5abce37db27b8629585aa6d13f5a211fc67237564b18ad"
+  ],
+  "GroundTheory.ProfiniteCohomology.CohomologyFunctoriality": [
+    "40336394fdfebd9b082e235380f64f0e59a3edd06cffb5eaa99a41cb62e40073",
+    "3c296b38d425ace2255a6a1e3b5f0fde9829271ca25bcc3ad8176149e0a4807b"
+  ],
+  "GroundTheory.ProfiniteCohomology.ContinuousCochains": [
+    "fbc2d67b52f9c4baef4cf3ece18dd504bb491e0e1bcdc5fe507e12e147ba36e9",
+    "fdb8ba7bc8a147920b7383d4633e80d95dbab191af0700f4e1f223fce18f672c"
+  ],
+  "GroundTheory.ProfiniteCohomology.DiscreteModules.IsDiscreteRepIffForallExistsOpenNormalSubgroup": [
+    "f9538b4fc1a47da506d9ff66c0cb355e4499cb427ff41fdeb873706342fd1c0f",
+    "b7ceb5ad3fa4be1cbd612f88136991036ee4078e06f76a5642ad1d8f343bc4fb"
+  ],
+  "GroundTheory.ProfiniteCohomology.DiscreteModules": [
+    "98f45ffc65e003a0f8cb52c99ab11c63d566fe93c881af5a9f76368f1ce7b424",
+    "842fe2a5499fe714c010711a5a042d6a24b04859dbf83677fd3eda00efbc371b"
+  ],
+  "GroundTheory.ProfiniteCohomology.FilteredHomology": [
+    "75e9f2ce27c4dd4cfb0f42472bba47a5e116baae837a9f7e737760398f4fa000",
+    "3b3481111f608952587fc843b50520981fea495f2cc0bce681ddc88149d6b108"
+  ],
+  "GroundTheory.ProfiniteCohomology.CompactSupportCohomology.HomologyMapPiLiftPiHomologyIsoHom": [
+    "a5cc66232e4d8d3cbf9ec800d03db72392141f1e1be1c83650e0fa22025d7265",
+    "17d2677f23b59cb07e8b93e4592a19b115069780e219b0101cb3bea3e123a717"
+  ],
+  "GroundTheory.ProfiniteCohomology.CupProducts.Pairing": [
+    "54885e0598a23fc0bb99728cde575ee28db0a868b2b16c377ac1b99bede769be",
+    "3733bf442c89f63566488196ebc092af8a5155104882cc0738e00e417c191841"
+  ],
+  "GroundTheory.ProfiniteCohomology.CupProducts.Functoriality": [
+    "347f375d3c10687ae9f6d0e34b374e34f4208ccaef99b9a59fd0ad2dd777734c",
+    "d21848b26f354cd82ba4b254c735c7f74409d20027ca236e4759f6be19a4bcfc"
+  ],
+  "GroundTheory.ProfiniteCohomology.CupProducts.Cocycles": [
+    "fe0bb72bf313fec86752da7e12b1b6719f5156365e07baa73b322ec924c20d8d",
+    "fa0b7a3527ac47b5c9653c1c609a7a0a8aab9adf8e646d8bba641b47b782f162"
+  ],
+  "GroundTheory.ProfiniteCohomology.CupProducts": [
+    "691a3efcc539cddbc5c15f10807c2887589adb49516271939197bc88a7fa9806",
+    "2a4c37b80779b633adc35d8230dbf5a2805872dddb554d737b3136139a7533bb"
+  ],
+  "GroundTheory.TateCohomology.CupCochains": [
+    "6912d3bcaf988805e84201e2fc1b46de9b49324df578ac853c2b5e9e92983189",
+    "2d793ba53f80361be2905b5c46c1ad1ec4a7d3ce53d869cc62b416530b8a0a29"
+  ],
+  "GroundTheory.ProfiniteCohomology.Bridge": [
+    "5638fa99df78227e0bea32853bc76f74135aad460f0c55b0dc4ac7bc7db0bf19",
+    "de655c8414745e00b2f355492dd8458b7a7b7317d89217c62a9b0bf1daa09e6f"
+  ],
+  "GroundTheory.ProfiniteCohomology.BridgeDefs": [
+    "f4bc914e566116f6a91db77a96726c3e235eeebacc5ce9419c4e9d3afde52890",
+    "8b4831247627286adf4f3d2b1c3a6efd650f39c2beaf5638a2b522b2856d9b48"
+  ],
+  "GroundTheory.ProfiniteCohomology.BridgeNested": [
+    "70f93098029a7f443cf4cf64f60810dcdd6a36621224af91661f50241ad990b0",
+    "274905afa9fcd7d1649ca88decdb6939122cb58f05bb5abd56eafba97052c7ac"
+  ],
+  "GroundTheory.ProfiniteCohomology.CohomologyFunctoriality.Naturality": [
+    "3cccb9a4cabe442f192d4e276bb80b19ce39639679c55a2c4d1890ddac991997",
+    "4d5b8e50f0e8f996fbc9ee8df28b6d6159430af5576785567fefbfabb4cb994d"
+  ],
+  "GroundTheory.ProfiniteCohomology.ContinuousCochains.Functoriality": [
+    "a1de5a32d0d7ab5f8883de104fca60c6db37047e6566f006e78b9e936416e4d8",
+    "d0213ec6838634cb8bcc93c7611d6ecdd90e8cf342ca4b653e35ccec3ef1418b"
+  ],
+  "GroundTheory.ProfiniteCohomology.CompactSupportCohomology.ConeSymmetry": [
+    "a0b35bbf109766a9be189625cabfd09809c77d49992eac0d561b70a29a5afe33",
+    "87a0dccbcb6579135ea403fe694490569aa50cd378f5da0ed10e1c3c442fc6c6"
+  ],
+  "GroundTheory.ProfiniteCohomology.CompactSupportCohomology.ConePairing": [
+    "71b5f96bc973dceea760a56a0119695d080b578b45898631ccae82faa591c09b",
+    "c072624704273874ba47d0a12c0ed966765330bd3b1d57b9e57e4c1ca3e11ed2"
+  ],
+  "GroundTheory.ProfiniteCohomology.CompactSupportCohomology.ShiftNegOneHomologyIsoSymmHom": [
+    "f0b662abbbacc87b279e81ced64b61cd306dc4f765b8f526e270241d06792bf9",
+    "a8e30b1a5c3473fa8459ca0676f57fc79a9fb34323e7a20e32050ce37c83835a"
+  ],
+  "GroundTheory.ProfiniteCohomology.CompactSupportCohomology": [
+    "afb439f189ceb7dde39b622a0881f7374a5a35b8998c6894855afeba5679ec91",
+    "80afe74b19087850f491837d591cd675c0edbb47fd13fb457d0fa6fb2a42f2e0"
+  ],
+  "GroundTheory.ProfiniteCohomology.CompactSupportCohomology.ConeMap": [
+    "2d709bdd44f9273886a2147c593856e286f4a4dd1e5365ec9d9ce7da951461d1",
+    "d1de18fd36d625d695257831e800e2b0ee56905dc89c8b42688151217a7d969b"
+  ],
+  "GroundTheory.ProfiniteCohomology.ContinuousCochains.LongExactSequence": [
+    "b018a97bb90c5687fc76a6b9adf570a049add0c4afb6e4a7bcb9c83ad7d2dc6a",
+    "505cec3a87d233215968b55354784e403803b93e70eaa4b0232b4e453fa34977"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincareDuality.DeltaPairing": [
+    "507f1c58b817c2d77b21715ac8b2e362ab792416c1f9a47234ddc9df388ee80c",
+    "fb7d0039016447d784c1b1a6135d27d28ea610165af0e9b2d9a98aebb2235cdf"
+  ],
+  "GroundTheory.ProfiniteCohomology.CupProducts.ExistsCocycleMapFEqD": [
+    "8b9ecac8d18a39018b558fa0b0433e6f7b828afdf6bf097e4e70899be799a4f8",
+    "736dad10cf0caca19dfe4d40d09976b7cff8622bec6de34eb054f7703e6d2ad4"
+  ],
+  "GroundTheory.ProfiniteCohomology.MackeyFormula.CompactSupport": [
+    "41e20d5b30ed65093efedabeaa17bc77bbcee014b915ce15a8852461250e223b",
+    "7b2f5bd98e60967836ac8f75e82554bf5a3e979e0bc1c4fcd549622f38d93f7f"
+  ],
+  "GroundTheory.ProfiniteCohomology.MackeyFormula.Homotopy": [
+    "2475843f2d547caf50a9eb879cc7a189d66bb0c6a5a3017671b6f8a80740f50b",
+    "3644f024f525dad11b45dfcee3cbf3646455814c7e722ff9f29dee8fe797e8c4"
+  ],
+  "GroundTheory.ProfiniteCohomology.MackeyFormula.Cohomology": [
+    "a7b7d2b578cea9e06cc4155e5edc552d4ed2feb01e008197a518fa803cee51a0",
+    "9d565019e07f762d579926a674d8d8f529b63d7a57cf322804a25616abd306d3"
+  ],
+  "GroundTheory.ProfiniteCohomology.MackeyFormula": [
+    "ff57b5056c67cf2b92925e27363a397cd5a46017f760e9dac13aac952441ff4c",
+    "05e4990b0c47ac02ba0e2fd9065bd87a7129e4a4b0231ef3317bb68e7cbfd679"
+  ],
+  "GroundTheory.ProfiniteCohomology.MackeyDefs": [
+    "b4183c817b3cd83a6c6c3aa23cbc80f3d6442d8dee42f875dcd35c0ffd1804ca",
+    "f0f7864374adfa4eea01c21fcb5493c0e4ba983145c672d59b65d01a0550449c"
+  ],
+  "GroundTheory.ProfiniteCohomology.ShapiroDefs": [
+    "55b659d56de2d94a28c744da622556e47c1229dfaf1128f23d319ecb7d03734b",
+    "7ec4924f43c018a1db5ce673e0f8e38ee6c907b9505f59276b11282859ee4603"
+  ],
+  "GroundTheory.ProfiniteCohomology.CoinducedModules": [
+    "9845adb711a0418191eebf3090360315d7fd66f4792253cfc230d8bf204da8c8",
+    "ffc778e6b0d85d0269313d5fe62f39dc0655818c1a1738bacf809cd4408d9a2b"
+  ],
+  "GroundTheory.ProfiniteCohomology.Shapiro": [
+    "d247c64b1f5f84784adc6549f745e1903556fc9d184e522aac3094d9e6edd833",
+    "9ab9c1528dfbe59cbd089f7d78e70aa693f9f8b53ac9998990ea083ace76ee7f"
+  ],
+  "GroundTheory.ProfiniteCohomology.CoinducedModules.CohomologyCoindCokernelIsoHom": [
+    "ec613ec906f86afc17b77aefb3bd2e5170176fa870f69107c940598c6d422af5",
+    "1ee05714f589fea1954a77039342fba5f86407288ef176c82fd0970dcce071e8"
+  ],
+  "GroundTheory.ProfiniteCohomology.CoinducedModules.Acyclic": [
+    "2a7519084ee0486a1d39977fda1c0bb280d69625cbd8000192041d986d155db9",
+    "b2a8dc5189db71c69b5ef440cbd6acc742aea060285bfa59b85312ceaf928fb9"
+  ],
+  "GroundTheory.ProfiniteCohomology.CohomologyFunctoriality.QuotientToInvariantsFunctorPreservesZeroMorphism": [
+    "eb6579ad2e0216fa36e96721b784ccb7675d82789f8126f9aee6cc4a9214b9b5",
+    "030bf69a932de97a63f03295b4c49386fa5f547806d29200c8672e5017aae659"
+  ],
+  "GroundTheory.ProfiniteCohomology.InflationRestriction.Coinduced": [
+    "53fe37a8b98a8a8fec757b3e48c780322e67a379e428509668de2113f66f134f",
+    "fece8542259ee0a90699b7cba890bf63acf08b0b9ff40e9bc72b549f305342a2"
+  ],
+  "GroundTheory.ProfiniteCohomology.InflationRestriction.Section": [
+    "eded719b169c05c343096ab4d8b67622dbc0433555f0f26a88963bcd2dd4f1e7",
+    "c6a2be0e210c1fa5ff7e841a551760832f731cd62495be8e3258da2649912752"
+  ],
+  "GroundTheory.ProfiniteCohomology.OpenNormal": [
+    "116d2611967e167fea754d303e9e21565f192b2d03af9bd4d22c4e01466a9d32",
+    "6f5f9c66924960f085c4f022516994e691e5c57a9df25ab472fdc74cafc3d98c"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalEulerCharacteristic.InnerConj": [
+    "d739bd5c6099fb663904862278d7df5ae7e23674aa66e9223bf871583d2ea148",
+    "c1dadeda8762a362cbf65334ef8392fa9c93ecc11369aee39100709dbe1227c7"
+  ],
+  "GroundTheory.ProfiniteCohomology.InflationRestriction.CohomologyResMemCohomologyConjInvariants": [
+    "f3dc8ab9c2e4b235405fa6e8adbc69b395dbd6fd7a20cf0c4e88c75ab4a4ad8e",
+    "7e0bc85e2212a67e5c125d2cdf63b4c62d64bd4be0cd8d73da3945e4ec99cb0d"
+  ],
+  "GroundTheory.TateCohomology.ConjAction": [
+    "f6f06e1399946a5751fe1210c82ca6a948262b54ffda6e27fce8a3509582ba56",
+    "08071d1c310078c0108af638d0525295e1428d14b18e7361a14303a810b9c65f"
+  ],
+  "GroundTheory.ProfiniteCohomology.InflationRestriction.DegreeOne": [
+    "645f1b6f5748ee835067724e71e1a05f31d3e9b47c854188148f736aa2675158",
+    "b124bfc4b20c65315ae2e03c6bcfdc8bf23e439f0065aea176740d36e3ae2c9e"
+  ],
+  "GroundTheory.ProfiniteCohomology.ClassFormations.IsIsoCohomologyMapAlongResSubgroupOfHom": [
+    "ee3ff8882b4055c9a0ea8c8db9cfe6774465c773099b4344b20898a2abcc1363",
+    "390b849225e57c85bacbc7ce8683a7c32edd8b47959e8002e76a2f2518cd9d18"
+  ],
+  "GroundTheory.ProfiniteCohomology.ClassFormationDefs": [
+    "5bca6095526c0ec126d4f9b19f51c66ba92c2b1caad511bf557a778d706f7fca",
+    "2445f8851a0a7e545a2f3dd69aa45f31b5ee647ef8c1fe45416f96d3b8ebfb05"
+  ],
+  "GroundTheory.ProfiniteCohomology.TorsionDualDefs": [
+    "e5bf07814e391f16cf91325d738df6b132080a967dba5d50bf2168fbc8db1dc1",
+    "a4b30780b2b9fbe985cb5de89e6c1f3dfa02d403b3d401918f1445768c30d450"
+  ],
+  "GroundTheory.ProfiniteCohomology.MackeyFormula.ConjHomotopy": [
+    "8775a91cc5b650226db1241444104bbda4fab5eda3297061ef1f0bf85345e987",
+    "e00eb6b46e0b8b9cef01a6aacf8427b8c4d3a196ad9da54488af893b4da026bf"
+  ],
+  "GroundTheory.ProfiniteCohomology.MackeyFormula.ConeHomotopy": [
+    "03a798c69494ed76035c797898f94b2ef03b97a89349d4c3a15c0d631c6fc28f",
+    "7e519488b0c7738a389cf5dbe08adbaa9a1244704b97836eeb3bae77dc374806"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincareDuality.NsmulEqZeroOfNonemptyAddEquiv": [
+    "bf59442100fff675a6ce2797cf83eafcca895ff25a62f3f5c87dc4c163675073",
+    "e23e70bb7a7484f35e2466fd4330710cecf5bc781467af147296200bfd4a195e"
+  ],
+  "GroundTheory.ProfiniteCohomology.CartierDual": [
+    "86dbfe4d162adf10a8b2d9eeb630df5d0552084b45dc79b1d4bc77ffb0a2b2cb",
+    "e37ae8fc8603d4ee1ee64b10e75ce78196dcb0f9eda0561b1f194c47c78e5961"
+  ],
+  "GroundTheory.ProfiniteCohomology.CartierDualDefs": [
+    "f2dbf9ffaeb84c32000a8db14ebf32a3a13a37a850069bff86ac348a3417077a",
+    "38d3d027774a16f499f7ae3219b535449e37bc1349ca33c95c7c897c42859852"
+  ],
+  "GroundTheory.ProfiniteCohomology.GaloisCohomology.UnitsInflationCochainsFHomApply": [
+    "4fabe54a2b96694b238561f901a819bc6ba966f881bc4f3904dea275aab2426a",
+    "d9f45bd970cc08a4b5575109093ac0233f656b30cdd1be7737464c94c0db503b"
+  ],
+  "GroundTheory.ProfiniteCohomology.GaloisModules.Discrete": [
+    "9d233d4c9fe432bf6aafdeada52e64c4bbfb85f28e9f4c18b2634d8bf6af2285",
+    "10d4a7659257621bdb9cdd6796c8439b0accce8ac656b124e1403f3455367bb4"
+  ],
+  "GroundTheory.ProfiniteCohomology.GaloisModules.CoeGalRootsOfUnityHomApply": [
+    "0b3f1c64dedae249c13175d0fe4168343d9a208781856ab83feaeb673f8b694c",
+    "f311a404a57fa2f93b66442538b024f825720aba29b24d57bcdbffed9d305304"
+  ],
+  "GroundTheory.ProfiniteCohomology.GaloisModules.FixedField": [
+    "624e33e996e60b1936c75cca950ce0b951065447c93c483e376973d58436b8f1",
+    "e1f98099178cb48da40e97249613b055b809b8ca15e01aa7d50a0dd502ff1a5e"
+  ],
+  "GroundTheory.ProfiniteCohomology.ClassFormations.CorestrictionDefs": [
+    "b2c1087c9ed8eb0afb233d26a420cef4051b672bda17b6d9177eadf40e2caa46",
+    "7b33b1ffd78a839a10b1d685233baed10a6008129eef7874cff44b8fc82404c1"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincareDuality.Devissage": [
+    "0200629cd6dd9437ddae671b52fa83c37b8dffc91f77c831ac9f81bcee3e7c18",
+    "ea6eb28697c302ea0a68455347f7285c10710a9c3877e5e2d8042709a519595c"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincareDuality.Torsion": [
+    "687cea0a03a073b2621f28a53e607042128a77812c6ee6efedfe24e6c707075a",
+    "70c40f99a438a0264dcf0b36e52446b35bf124cd7c2ecbae174b0f096e7ce952"
+  ],
+  "GroundTheory.ProfiniteCohomology.TorsionDualFinite": [
+    "e9f1fd278ef614cc92ae6e045af1c469cbc1fcd66a8a75017c15be379d17d0a7",
+    "0a72d26b91d8520c55240574038ee77c29d53ae03e94fc05cdd2f714c8159735"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincareDuality.TensorHomZmodDualIsoZmodMulPairing": [
+    "192e37351aa05bbb5784f6a9c4d6c27ad46d82355d95eff8b9612fa2a68d3592",
+    "bf40a0eb87c059c484fe995fd1e13219220d0eb52ee9387e67b0e83414597cd3"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincareDuality.Induced": [
+    "2de8d2731d371540f5c9b717a98e36e7666b5586b4f78c0efa96c3e50592c6ee",
+    "679f954d6ca5c5369203e172ca7885d05e2fe16953ec4bfb158d7742a4da6d1a"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincareDuality.InducedDual": [
+    "02e9f4dddab1061a22a02ec82b9125012d0a3cf135987d27fd05dd8407df81cf",
+    "bdb62559d131c0ea6c41ed4654c8a30c2ed71f8039799b21cd586108d4ae7260"
+  ],
+  "GroundTheory.ProfiniteCohomology.CupProducts.Projection": [
+    "2c317fb2cec6c6e78632f86a65243ce9df5eacd7aa1e3e1cf0b0273a239b6354",
+    "ff5b6507eb3f5ecce8cd1616ae48133789c9409a91c1e8d44c32bb3abd4bd6b3"
+  ],
+  "GroundTheory.ProfiniteCohomology.CupProducts.CohomologyMapRightUnitorCupUnitClass": [
+    "4fac04828bd27f17ddd12940fc10046141b814c5a3f670bee9e916378e96c62f",
+    "e0e2a68fa3caa8d4cacdd85273654586f00d45ce7ea46b87746a2ef66ea32876"
+  ],
+  "GroundTheory.ProfiniteCohomology.Characters": [
+    "730a52d343c2ee9f6eab817d13019fa2d9d44500dd01b82839f0eafc3f692f46",
+    "6e7a4be58dad3cf3f86774abef98dfa30a7140b6e39974a0e73f7c18bb4edece"
+  ],
+  "GroundTheory.ProfiniteCohomology.CharactersDefs": [
+    "b7f6ab41a05072118cf56214ebd4881e94a9d991596ac53bb4ccf0491b9d839a",
+    "d29d9d7d7f77be485555857f16157523b3bb272695a798a595dc51da5bdfbde8"
+  ],
+  "GroundTheory.ProfiniteCohomology.Colimit": [
+    "7d369649d71cc7a8fdc6d49e7a3a32aac9201a27cedc07e6a773b25fbb231767",
+    "dcb645f4a34a5285ebbf2e331fbd907a627b6b8bb024618f70f1c7886173ce5b"
+  ],
+  "GroundTheory.ProfiniteCohomology.ColimitDefs": [
+    "0012d4772c5308fcfd6f2af1c85b76a28fc9c82d105c419a3244babef10a2dae",
+    "faa816f1d7af874d168dd1c703051e0837322230d2b2790cf318e3a87d65af79"
+  ],
+  "GroundTheory.ProfiniteCohomology.Factor": [
+    "f7eea3062bba903dab90e6499e36c01ea80d5458cdddd95c618ac2b49c52847b",
+    "356c5cd65bf60d3925184a2116589218deb00c947fa2e69417b876b1cf4eeab6"
+  ],
+  "GroundTheory.TateCohomology.Annihilation": [
+    "38159a0db962eed010617217a6d0e79fe7ea4002cee6422cdcabcbb5e097d9c7",
+    "75e1091f1d86b0c14640dab937e9b672b0a630c86489733006bf07838bb809d6"
+  ],
+  "GroundTheory.TateCohomology.DimensionShift": [
+    "f552cf7fc482c06c41685c2dea2ef703cc67ddf61117de7da30deaa93bae98c4",
+    "47d8189e34df3a683d04705e144687f45e113a56c7f5a9eed063366ddc34baee"
+  ],
+  "GroundTheory.TateCohomology.Induced": [
+    "b1fbf79223c0ec54f04ae8c986e45dc64b16f9325b599ec7da4c8dfee276701a",
+    "d4b75cd6dab6755533698b21dbfc01944e3091dc117243f10bc02ae89601681e"
+  ],
+  "GroundTheory.TateCohomology.InducedNorm": [
+    "57a6a552b68c90fa89de63ca3a2013d1118cee846d7d567127c99a11376126da",
+    "172c0ac4543dcbccfe3310c24282895d042f954c41009494a98ee7bed0897c69"
+  ],
+  "GroundTheory.TateCohomology.TateLow": [
+    "d296c02ea50fb107c8677bb7b627530f84c2f78e760901365938dcd60829ee6d",
+    "a52e6b23a145b21f1570602dc98533abeecba44071b243a5cfee43b211866171"
+  ],
+  "GroundTheory.TateCohomology.ModuleHomologyData": [
+    "50557cf4ffbd37c1e01d5371ab2f0c7a768fcc796cd971f91bf54545afc009d8",
+    "03eead8a02cef4d69517bcf6a1fe0b1bd071bd521077e3eda7a8ea8be0876ee8"
+  ],
+  "GroundTheory.TateCohomology.Characters": [
+    "9e721c514f48e8cbe93e9fb654d41286e7a3bcab9ccc2f3e5c38fe89cdeb1891",
+    "027eeef9e401f99be94e08550f25d84f50c9223a9b35cd923d8d5f016132fbac"
+  ],
+  "GroundTheory.TateCohomology.UniquelyDivisible": [
+    "394c4a66c89a4feb5d69eec0b7440fcfe5f44a40e13988dd7cff5498b85d92f8",
+    "3ea6e1f5eec098acf94534ec85e825291e510d7a3ed09434be14705091d7dc46"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincareDuality.CupPairingEvalPairingCohomologyMap": [
+    "8b26159167cf97e05d8ab10710e1236679c8240aaf41dcf3e850f1506dc9df40",
+    "7de5e20f8e3f58eccd8355a4e9c525c0e4cf940a7f8300bd62ccd6a09fcd45e9"
+  ],
+  "GroundTheory.ProfiniteCohomology.CohomologicalDimension.SubsingletonCohomologyOfPrimaryOfFinite": [
+    "d8fd18370545eeed494fe0ee2c00380f236dbf8a31b7ef84b3088ae8adf7fd0c",
+    "c8d827ba711f4712f91038f880cb6b21240315f4983b835cb9441249b71ea2fb"
+  ],
+  "GroundTheory.ProfiniteCohomology.CohomologicalDimension.PrimaryComponentCohomologyEqBotOfScdpLt": [
+    "b6b24706c07b2d6c08185743dc3c1f85f33e619b50448677a411b16e74d8fb61",
+    "80e1fa011620552ad3aa98cf4cfef9403797f88e664c0658d79b021f9ce10e52"
+  ],
+  "GroundTheory.ProfiniteCohomology.ColimitUnion": [
+    "15346e3fa55fdffea098935408dc63cdf84988779f7620d849e3bf8dd561cedb",
+    "59caf2368670d93f311d227e49de7eac5ae6b2007ddec51d932d90364858bb99"
+  ],
+  "GroundTheory.ProfiniteCohomology.GaloisCohomology.Kummer": [
+    "20ff48ebf6d933a78767b0879a4b882c0c7c82c4de99dbe816f857bfb910f632",
+    "4d71a977ff2fa0df91b9d24b90fb5c6010772f507b6b5ec796aa4f9c23913f74"
+  ],
+  "GroundTheory.ProfiniteCohomology.KummerBasic": [
+    "103ed7576c356dbdde82147ddf6fd3aed5a792f713b24ac2cb96a930eb20de03",
+    "ab071c9f51a4b05670a2ee7dad0fef9a32c2a5e898616f5a1f77b0953dd22539"
+  ],
+  "GroundTheory.ProfiniteCohomology.GaloisCohomology.IsZeroGroupCohomologyQuotientToInvariantsGalAdd": [
+    "3a0553c4fed8dd302ff6c4421950b75219012046ec2d6275207187925f755145",
+    "8f12b98d43652e7c73e19bba5ad598edb5bbeae5e08fca877d65126b9c0c7dd5"
+  ],
+  "GroundTheory.ProfiniteCohomology.AdditiveHilbert": [
+    "0423045b8ba6b603105d927022785b4204c0a9280f725ab890fb770cf1903375",
+    "31e4113c257b25fe1e017828fd8f96890e7538c4c5ef5a234929d6284cfaa4f7"
+  ],
+  "GroundTheory.ProfiniteCohomology.CupProducts.Graded": [
+    "da5d7c32a0a4c1021bd2e0c364cd5d6ef42cd64b88fe64d381a8f628644aee3d",
+    "6d184c6daf293f09213393ab2add6b53717706cd5c4b662794e7194cb7f5faee"
+  ],
+  "GroundTheory.ProfiniteCohomology.CupProducts.GroupCohomology": [
+    "a77ac5693cc73414579930e6844ca760bc28c599cd423ab136e33e2ce6e66709",
+    "9bc54fa5bbc6b2b984ce236f1f07307554360f2545342784af17baf6021d9bf2"
+  ],
+  "GroundTheory.TateCohomology.CupProduct": [
+    "aa00de10e74c0d12a0ff8722ab8cbaf5bfa16ff2d554600b150218f09ec1b606",
+    "b80093370178025fb9cdbe418ec7208848f779204721a9e0e5524dd21bea8f9a"
+  ],
+  "GroundTheory.TateCohomology.CupGraded": [
+    "547e58bbf8eefa198df25a01c3a47a23a04f4d53a23cc78651d38ff27f07745e",
+    "feedefd507024d57527b5839ca729c2ebf2b0b322ee9f236bb1492af1fa9e16e"
+  ],
+  "GroundTheory.TateCohomology.CochainReverse": [
+    "8aee024b47965c5bf5421d9db7cf5b23baa078c2af12436397a6783e72dac5f0",
+    "eae77cbbb12967fd2be0bb4bb3db40aa567c472615344d531ee180d40143f097"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincarePairs.MackeyCup": [
+    "03d559d659f973a28f315b5a5640dbce28c3e932228d99a21493e5bb268df2b9",
+    "ad6eadedc9e5e4d7a6cd7f43fb1ed8260768b1f12f184937e6d9993531c206bf"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincarePairs.ConeProduct": [
+    "9b4c1d11eb1f970d79647c893a1f2a5f3c1b3ecc6e807392c6ae762548bb4827",
+    "7fd4bdff8be30ca86df5b8af8d1dd67ac51626448ef9e3b53cf1c95ed2be9650"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincarePairs.ConjHomotopyFunCupCochainZeroRight": [
+    "e0d3d35a15b13cba7906d5bbac8e7c517f4465ab1ccaf2b688dd22c1155d61b1",
+    "1ee8dcf6ced2f2321d00bf61512a704b8e5247dd620459eb9582bcffcc274b36"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.PoitouTateNineTermGs": [
+    "33f1f1e9233cd3d869236df8237d7a3c365a773ce9c367d4f744303bdc5f3593",
+    "17d102dba20e59e9778bf3435bee9828cd865e288e62141e74674704be67cd2a"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.Deduction": [
+    "d2a3d0f77654545f06a13a011c87f6664726b974a3ca0849a02399e212f99782",
+    "6b3f98c602d2073136be01f9ac9c2063b7488252d1cd00936994d3b39d23ef4f"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.ZmodToQZCompactCohomologyResMapOfLocalInv": [
+    "c8e148b86810cff781f4e6f2fb6c598b2619eabec74cb3a187a9fdc8f4669047",
+    "b5f3ac801f93626a37d194fc4123b9319497957714d4426c54689beee5b3de0f"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.General": [
+    "ba66c1fe0cb425af2275e15f9113c8469a9d73a0868f64846309313bfedd551c",
+    "37e1f4a8e6fc04fbd574fc7eecbfcfb96c52ba1232380daa541d960ff274f2ab"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.Primary": [
+    "8ec3a4598d9897453fee7cb180ed8061e941c940935fd4bcceeb994ab6f21c81",
+    "bf25ff39452968c68437ab14d814b4ac13098a63265d91d9512d9422b755d408"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.BrauerInvZOfIsSepClosureCohomologyULiftIntAddEqu": [
+    "c3a4fd601f24b50827c63ffcda267a363cff4af3d102dbf1fbf995e445eef47e",
+    "61052645366753c78e63e5818c058234a95ee77abd3301fc76d27c3133975f03"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseDefs": [
+    "ad475b8cdf666bde36ba052272c81a63872a11639da83d07bfc3f358a178a73a",
+    "d01242f384c9fe57bd380c06a3158db61e91f62963f1747b3b59a7c5f6c8c403"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.Brauer": [
+    "78813ac532f2cfe1821fc7f0d6c5fb087ad40f545723056766859dbd5406e37e",
+    "81f181c64ef0da806f6f11dd12e5809b819d33305374742a956af724dd697d23"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BrauerSplit": [
+    "bf59a4daaece2cb33a89b890f391acdfb6f3b10b10bd14a923cebfd1fd00833c",
+    "a2ba30fa05d3bf6a1d4b3a1c2b49e6b05b81ffba9b01dba12058a855e33c2773"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BrauerLocalDefs": [
+    "f09a4f5d52490141b5f5d838e807c4d7fb7599b103edb8e7d43bec87a468cf4f",
+    "5e5ea6e49cdae4f2b833f71441b469182074cff60f15b467c94db8893b650512"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BrauerDefs": [
+    "a5d29d1d394172ca9d40e45494cfd3c5761b88e33fb2bffcee4f59ce0488efd8",
+    "17ddcd6063ba8be6ff606122f6bb2df4b626a59acc7741d770adfecc4b305808"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.SInvariantToInvariantsEqZeroIff": [
+    "bfbb6f67a0533cff320a3d07c31de02146110211e412f778c6a7ccce2e73c85a",
+    "4247d638f73622af4e3c3f115aa32939e22a4ffb9533702492a78afe420831c5"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.SDivisor": [
+    "d9bc3445236b211fa00e85513cd80462a98ff147675b199b3b2d80b16d4e4a22",
+    "d82bf09b57d922aecbe34125739b44676dd1aeeda11034d5a24d2f6dfcfb7ead"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.SUnits": [
+    "c6bc3e4f439257661db34cadb677cae29f7047ea8f4e4a948d63d92256b308fd",
+    "05978b4ff9107fbc48934a254916925009d7a115415e5bcb231e77c3f46916d4"
+  ],
+  "GroundTheory.GlobalFields.SUnits": [
+    "9a827b75b8349e2742f158f394ad0b8367a7662f425a0407c77158edfcc608f2",
+    "c4cee6556bbee96a3bdd480c532dd264ac9094f9152ddc75723f9ae0717ced29"
+  ],
+  "GroundTheory.GlobalFields.SUnitsKernel": [
+    "4164471d62cd02e8424c05b34d031b4938e8f395418fdddcf06e6291858c7af0",
+    "f9f84512a3b5c7b4de1e9adad7bde080659399997f4bf97a447e838ce4f5e74c"
+  ],
+  "GroundTheory.GlobalFields.KummerTheory.Unramified": [
+    "a1c01357b2abd17a87c1f3de4babeb470437a44e2b076b4a31fe3ec65ccaf5e5",
+    "1228bc689b727b084281228f8e625028b18e73d76f40f47c96fbe33e9dd95383"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.IsUnramifiedOutsideIffLeMaxUnramifiedOutside": [
+    "fc35fbd5ad9da8830d6263ea9a871325276e699c5ed7fe3814b4f34302d522e3",
+    "f79b88b7d4e03a28c8a1af01be17c3f06c763c30363f160d8e3f7a0bc80dac5b"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.Unramified": [
+    "5f60b14b8ec583900c68dbf7b9dad9f983f91e88a22bf8de73db45e3fefe0d80",
+    "8b72e4ad479588867694cee6e12d2f24441ca9b5098d243f33b4e7f4276d31c1"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.MaxUnramifiedOutside": [
+    "c39b8d761eda925de02d15943de021414ac58eddf54e2cec6b2496cbf1700d7d",
+    "aad3c420f4c76a1ac74338aaddce0cdb41966ad6e11bc04b6109b906ff48b9f9"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.Ramification": [
+    "34ab27c4f4fce457461c1fb5f980d2478ee076cf8ca5485a7f47e3f1353c2a37",
+    "6c287bce584fbebabf9b5510a55b019ff0ed26850ac47546572f076e0b1d43dd"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.SUnitsDefs": [
+    "3e6d6422fb0ff7ea6447392267b5c85a72c1b2dc8fa7fed688c81990fc4034fd",
+    "cddb525f11260a31e9a48461f9b366734ba81165310174e1ae6bdb38313d99f9"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.SPicDefs": [
+    "97915ef316a16761c56c7100422df0249d18040d33425c47b8302d267182f331",
+    "7e24b3d514e3196bbd197631526cce2beb836d3488012e507fc249dc01947478"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.ValuationTransport": [
+    "b817fd34e00539452d2cb3654071522be53c447183f718eeb925b34a340290e7",
+    "a1676f342efdd8e110ef663f6e9730614d4020f79af9f4ecaba5b19f7212f3e2"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.EqZeroOfBrauerLocalApplyEqZero": [
+    "558ee26957fa8a52dd019f96ad24027d782bec39136515ad2712cebf83cbfb0c",
+    "557a8a38f33d6846f0f770c81827c1fc90a9dad2eb707146f530a2a6a4ef73b5"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.ClassLevels": [
+    "d90b495168eaeeaca0d337f6aa72f37c73af6e9fd1686fb515f898579bf83f5e",
+    "87357313ba5dd5d1192273510028d7a620cda03519994d6abcb0a35a968231b9"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.ClassLimitDefs": [
+    "1e208a3ea34b0d5f4607910f2c06f4827efd6d10f69c7c25b216edf9ce2cb2ce",
+    "6b33499593638ae932d5a7656e2f2f7e6183bb747822a3e8533595e2f47a4d42"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits.Sequence": [
+    "fd7b968475ae90c99517eeec0d59e464033f1bb8c3ad3f5ac613392aca9eb404",
+    "f83f4797fc061f8e86e1fbe5204f4a49e4ea853fc969aa261b558300449da79a"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits.SmulOfEqOfMemFixingSubgroup": [
+    "92375060dc3403bebb32aa8b346ac2129000baddb49d7836a6a777ae7f411f5d",
+    "e7997bbaa9af1d1e7981e6bd12ac9ce1493023ba8fd4df211da3b621aee42222"
+  ],
+  "GroundTheory.GlobalFields.IdeleClassGroup.IdeleClassEquivIdeleClassMapOfComm": [
+    "e8513c32b54c0a95ec35d467c0995b21275e8a2a9804bf19b263b96aa0eba3cb",
+    "3c811e4aa15042a6c8f1c5f44e4d8cac7f9e98d5d7c85e8f86baeae04cff8122"
+  ],
+  "GroundTheory.GlobalFields.IdeleClassGroup.IdeleClassMapIdeleClassMap": [
+    "7c2754cca787a7359088eb05285032865ed2de71cce9ed2cbcb410faf66189dd",
+    "e6f1345badbf06f10a3e04449cadab47e9be5a7f2e69ed85d585e68c74629242"
+  ],
+  "GroundTheory.GlobalFields.CyclotomicCharacters.Character": [
+    "869a79567ec0f7231fe65c87e585110fb8328895b12dc4031f7abefbd26b4584",
+    "4fde5b12a8eac174e30ec763a33f2f90966d01c88237f06d10df0be8506740a2"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.ProfiniteInteger": [
+    "33f180a3b9ec75261fb57a91ea58d1a0d6e7a9f83d4e6ba3ba46731a851d406b",
+    "9043fcc4ffc252dbd8bddc6757ff105475e94fd9a05ed63cf18387dc08bd273f"
+  ],
+  "GroundTheory.GlobalFields.CyclotomicCharacters.Frobenius": [
+    "656956a2c0535469991853e25fd0797679fcf0cfe90b14d1dc75b6ad40e533fc",
+    "75905f0b2afa3c8842bd9b1cca82426c6f9a7deab0575e80310b944da2545aaf"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.IdeleNorms.InfiniteAdeleRingMapInfiniteAdeleRingMap": [
+    "06d50bd62b3ce829ca21bcd0db101895ef574a38fafff3425830f49e01dc4bc3",
+    "74c8b9ecc8493e448ad38159110fa2a22097e5b7355b6ec428cf16009339ce91"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.IdeleNorms.BaseChange": [
+    "69beea2178b68edabddc048db0162f733503433eb730f7ab72baf804f12cfd62",
+    "848a85afc7499d56e6627f574c54f309e18eb6e31a033692341f011f2ccd17f1"
+  ],
+  "GroundTheory.GlobalFields.Adele.BaseChange": [
+    "7e611a3fb95b5f8b66e411426a1b76482901d61a16f0b21ad71a13fcfc5e1fe6",
+    "4d6a0e629c481f96f4499d083f228943b08b1549d2101788ce9ea92e4531f582"
+  ],
+  "GroundTheory.GlobalFields.Adele.BaseChange.AdeleEquiv": [
+    "544d0ab9b594e10425affacd54acad855039f47af1b2c42b21bb4a8c6eb720d1",
+    "169958c6040c56f115a228fcdbfd4878be8064524dcb9bf6dcebc85ebd316a07"
+  ],
+  "GroundTheory.GlobalFields.Adele.BaseChange.FiniteTensor": [
+    "fdb0266338ec487edf3c31fd3b81649fa08ac2a472e376344d1a4e7d975e451e",
+    "95f236538d5b8a0690ffcf30080ba34ef77e6006c6cbf6df1b889d03e2e8a4db"
+  ],
+  "GroundTheory.GlobalFields.Adele.BaseChange.FiniteCoord": [
+    "0a101c54b064d92d2a0c11ed5def898b47f5282a391e5ccc979bf457cbc72446",
+    "db9bebbdb3fa4718e00d53d9393326dc46fba2730b939b87c3e9e781f0ac76e9"
+  ],
+  "GroundTheory.GlobalFields.Adele.BaseChange.FiniteMap": [
+    "375c0a2b2f17b6e330c56258dee7062452d511dcd0a071c55327b38299c77c25",
+    "ea2d8fe06a5748a6e248febeb6cd509a837539abfd5f23bf481adcbfe3b016c2"
+  ],
+  "GroundTheory.GlobalFields.SemilocalAlgebras.NormTrace": [
+    "064b55987a48cad9b72f5ca95e38330a2b8cb30a3c0343ee07ba52fc97c5b7ba",
+    "9e7b519f716192b6dcaeb510a316a83c9f7b9db79107e66a8a4aa8fbe4d7c583"
+  ],
+  "GroundTheory.GlobalFields.SemilocalAlgebras.Finite": [
+    "28d8504f54cd75af8cb8033615bddd50c634efacb27960e946fef10f9cfa479a",
+    "bda0049de0ddd41fa7722c38e8cf6a718e24cc35cc7c7d5fc62c730f094ff783"
+  ],
+  "GroundTheory.GlobalFields.SemilocalAlgebras.ContinuousCompletionMap": [
+    "ae2e6af20571dacb78e68389f6339c9aaca02e9bbf040eca12af3b6f2dff80e2",
+    "85dccc36e5469a107cab8a320c0ae4fd49bcd6045cc6c6eb449330ec30d2ccfe"
+  ],
+  "GroundTheory.GlobalFields.SemilocalAlgebras.Approximation": [
+    "4ce67a3610343e0aa5e0b0a10bbcd2c966d8d22f82a407168e45b56027eb2c8d",
+    "f34090df5320a00bfc7ab8d2a2e35cb6286fb70b0cb047625b59f69208216e9a"
+  ],
+  "GroundTheory.GlobalFields.SemilocalAlgebras.LocalDegree": [
+    "611166276ee4843266088b1896a9578d63a3a5ee297595be1e51ff2154235d75",
+    "da629b6f7cb5120eda6b062b269d9f20e5eb47009d4c5dc56e42de81a9a32591"
+  ],
+  "GroundTheory.GlobalFields.CompletionAtPlace.Integers": [
+    "ae026a99b66b52b687d1e06960afeca020f6ee049da701e41f2dd94e9c6a88e9",
+    "8b63484e84dba338e1ac33172a3af0271cc35457d970990f2be0111ea2c12e14"
+  ],
+  "GroundTheory.GlobalFields.CompletionAtPlace": [
+    "dee0bda405172b4b8096b1bad2dfe53e167efbdf8a76ce7bab28bcd3ff2aa717",
+    "1ff552d643910df8f4fcc6737d5f92a445934d0f5278dcccc63fc48d72d9555c"
+  ],
+  "GroundTheory.GlobalFields.LocalFieldAtPlace": [
+    "dee636d9397df796f8e61ec73530633ef54f980598811429ad78d9ab5889e231",
+    "305f7435b6f24d7738923208a2a0d018ddc1c05165dee2740acf5b1805dbf8ce"
+  ],
+  "GroundTheory.GlobalFields.LocalAtPlace": [
+    "f07176f6b892a3fa1e4d3361a823a9663f37da3a0ad428d09dce9c2238fabf4c",
+    "3654a88249c2d35f770d8f8af642dc51e924adbf34dd0f7bac84eea3dbf23e39"
+  ],
+  "GroundTheory.LocalFields.Interface": [
+    "9ff02517006d78826e609318b430cba0e5cc88c1b14724eeb8d90fcc309c6c06",
+    "c994c9df6c5975b1b1bfbb48f073b6634591ae8b69d6b838ae1ed0a467ef63ce"
+  ],
+  "GroundTheory.GlobalFields.SemilocalAlgebras.InfiniteAdeleTopology": [
+    "070beea02b4106b5f5bbbabbd84d6fa0901af82ae35b3b02886b92e4c099c94d",
+    "479939ee77a9968692c272ce047d6a3b2f42a0adb284e118c15007c0fb047a35"
+  ],
+  "GroundTheory.GlobalFields.SemilocalAlgebras.InfiniteAdele": [
+    "f358af4a87e4612649bd554ea7d270ec10e780c7fd0070fbad35cadb93eac555",
+    "475088495291a78c88f73dbf75644fa9272e1d5816b00a1c804cfadae148d51f"
+  ],
+  "GroundTheory.GlobalFields.SemilocalAlgebras.Infinite": [
+    "af307ca65a6cd95f63e1a9782fc53d9709b5528354edc96381251e1c62c91e52",
+    "21f0f0ebb470de420bb58ff65fa388bf28de9c1aa753b87962a0c56ad8b50299"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.InfiniteProjInfiniteEmbeddingOfNe": [
+    "a24aa2ef32b13aa0f64168bddccd89c6c8ab4f0fa65ebcfdfeda29325e96ce08",
+    "7346e1f82050f280c3afeb87dd0b8d924f629fa9076f20f51f0c0f3a602f82ea"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.GaloisOnAdeles": [
+    "3df004c5547b4cfb0e710c90d5b0de4c2dab953b0dba94851b8e7b2e02a6009c",
+    "367b28f0bcae510a71f15463749a4ab766e89023bb2946056937830c90a36666"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.ExistsOpenSubgroupMemFixedModule": [
+    "f298517d30c9d13897b513d98662577e7d27c35ef5a3f1b0afecc0679ebb221a",
+    "23d6b4f221f03d4ad6fd8567868c805626357e4f4ff2f0609d4a5ecf2d7b5939"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits.NormalFixingSubgroupGaloisClosure": [
+    "18efccde91171f23796443aab4a0d9251994acdb88bbd117ee88d7e8c1e1befa",
+    "fe177ae254f9ce75a50222eb7fd3555bb5fb15128025a94f3ed74830113dcf4d"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits.Invariants": [
+    "171c9e5f006fe004e03a9280bdeb4d06941791b1e748f11ea77af2f899945b56",
+    "87299d1bbff417d006a3ff6220e65f4e8fcf9828f6122cf1ac3d2fb86141b577"
+  ],
+  "GroundTheory.GlobalFields.IdeleClassGroup.Invariants": [
+    "99a7be4987d02e14548441f266c314ff8972b95b10f5b3aefdb11d41651ac594",
+    "ffd1f42df32f8b0c62a86a4ea0a20e5f86f4892aa45e4f5a0aaf5bb135ac68d4"
+  ],
+  "GroundTheory.GlobalFields.IdeleClassGroup.ConjugateNorm": [
+    "1e75ed55ea5076eec91bf978b51bce9e8ece0fcbde5ae5e2ef04a3c9f0d2ea1a",
+    "ad15dbd0531f67cbd1310ce75486edc7da62bb0d4e8e0ca30ed4cafa1dc1b3c1"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.GaloisOnAdeles.Action": [
+    "fe182ffa064e521c215905847f1f79bf7d666b1dff547bda6e1bca46bdc459e0",
+    "5607ad0a87364a3c349e12d88e9abeae6a146420d964c850547f115c0b810e5a"
+  ],
+  "GroundTheory.GlobalFields.IdeleClassGroup.InvariantsGalois": [
+    "c4bf0617fdd3a693295cd7231e11465d05c847ca06ec200179e7ed3eae34c1e6",
+    "c34c60c454c9ce5272b448a323464714358b760f2bd046b27740edfb3f426abb"
+  ],
+  "GroundTheory.LocalFields.CompleteTrivial": [
+    "488a3ae8176ae8c34b9ddb604da12fd4ffbedf97dae212f505980e8e9a67ca3e",
+    "2ada6f933ad953834a6eaf94efd6c7f16945fcde6fd39ed3f4a38068d9b84381"
+  ],
+  "GroundTheory.LocalFields.FilteredSurj": [
+    "3964f2c9bc871aced8372c3ac41ddad5e750907c325200a45a3aa2ade342247c",
+    "0148e7be3d3681466f01e8a18d2c7d7cd6b670b08dfe4b48374ee1d8617ef439"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleCohomology": [
+    "945d0a61422aa6cd608c796f3ba4c150bf7e61c3034cab249e51dba820c894fc",
+    "5a1c9e9d6d93b4e2f73d61a0a1d7535a9d66bf00e231975e57720794018709fc"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleCohomology.SDecomposition": [
+    "2ad49a71ae9827828e98be4dab9534ca0d4701acd84afb946fbc1d94d21e2bba",
+    "7b2e26ed11dd3de15b53b02efb66589aff5af568d4b7dd04eb752d4e313ae6f0"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.SIdeleGroups.Decomposition": [
+    "c7d1331933eaf6712934eb7fc1f1f6462c2c29ba04877958c308e00e02269d0b",
+    "614dfd0cfe49730befc887aaa13598dbfd1931b6dceb373ae531bd215390d553"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.SIdeleGroups.InfinitePlaces": [
+    "aa69c5aa3ccfc3e09fc57f1dadd8dc08ed171cdfb62d25ed82da2abb84ecc1ef",
+    "00712c5b8a40ec5f97efd932fd2c0752fa4307ad27d7cb93c25bf6b07f82d5ec"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.SIdeleGroups.Places": [
+    "fe9fe915ae2799d2e1b0fb8caf8f9ac07d2ae78f9f1cc661692fb062c437acdd",
+    "f68e156397525302ebac7aa769a4ea8ead3fac8793d14cd5c3e1355fac95ade1"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.SIdeleGroups.Galois": [
+    "470b2ac52489206a738389c8f811742b8463744492e21ab1c42468230a1216f9",
+    "108d2b6c2aca3a8650e5a9f74d73e1599e92ad96d8e2c37a8057f4ab87daf68c"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.SIdeleGroups": [
+    "a032500c33eb9d5fef5feca2b8f5ffaf4aed42bd4c2fee4bff68f2d9c2995957",
+    "417b48e31085b9e5277348169a66b9cc1617d63e3118932f98db8a8ca232d78a"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.ClassGroup": [
+    "6abb28e46ce9462fb5ceec172bc799367bc3fff733b8f2304e06cf6a42eb4c41",
+    "ef705eb856eba3169b5c90b21ca69b5fef196f5236c60784ba9c8b2884d9bad8"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.GaloisOnAdeles.Places": [
+    "83d3bf0b302ef2ef6fee1b443aaaf6152e73ecfaea180e77147e36773d7390f4",
+    "9b136a89495ac967a4a02adcfd94dc8548f5482957c290a8fc5a2711e97fe4d4"
+  ],
+  "GroundTheory.GlobalFields.SemilocalAlgebras.Galois": [
+    "f7fbfabf303ee508bd9aa60e2084f91a1134de34b1b20e16aa0d7f73b1249573",
+    "5fb7a68fe3436fd54087a89acc7f24e594769ed400beb2117a08f687dc59c6ed"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.StandardOpenEquiv": [
+    "a4ada2a6aeb970395587f646ed798f844284ef714990e2f0edfc6eb1f14f6912",
+    "4c1ac56db4c89541260e58c6695e5a9f9afc079c0404b65b5d8d0ce1bcbae3a0"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.SIdeleGroups.IntegerUnits": [
+    "d959e57255ef0f6e39cc676e9553675790ccc736850916b6eb95ffae87f6b686",
+    "c21742a90ffcb39ddd012f10fbc43ceef4c36d6b7b38c6d648e6c60602972f4a"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleCohomology.Infinite": [
+    "5e4ffe96d8a0e7d8e4b8c545fb7b7331fba890c37e9bdd89539f6eb6f92029ed",
+    "7995588d50137c8e9a20436f08744b3d23026b81774feab4112675a410e8fd8c"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.LocalHerbrandInfinite": [
+    "3525e164fea929dbbb1e49dcac5329d8d10223fecf14f18696350919eb260bd8",
+    "dee87dcecd3c0462e588776023a435e379d9b5f2008cf426751953ab32a73f2d"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.LocalHerbrand": [
+    "aba27325c7a59453c58241d370f530f5f7968bbcac271f935b938c9085865d1c",
+    "b6aaffaa1ea7f587f4c528ffba80953c1b567f3003f9fc081f58747881f6fd5e"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.CycTate": [
+    "4406a4762c6ee454ee5a52e9ada3442276d76228df50a3977eb35af4473d55b6",
+    "b9d565a4ee70396f542fbdf8d491d4c682ed26c743332a1793ced8600751ac62"
+  ],
+  "GroundTheory.TateCohomology.HerbrandAbstract": [
+    "403b72ff457e0e99cab9797aacd71cbba4a4955476aaac0ea836b71d6ff5c46d",
+    "c2e0d670eaf96a595bee1aaa530414587dbcb2e1b7c298a1f17f0858ea5fa4b9"
+  ],
+  "GroundTheory.GlobalFields.CompletionAtPlace.Galois": [
+    "1c2cac3daf455f9b01752bf1a9d4afa217d960eb8b5f200374b782e516f4a76d",
+    "a7faf9d3a844e688e518ab61bbda9f4889235a97786c2a094ef0e4e92f423ff6"
+  ],
+  "GroundTheory.GlobalFields.CompletionAtPlace.Degree": [
+    "41ce097b4331e1a6dd197469583d078686ea9c3888e9f1ab8bdcd336a3a466c7",
+    "0da621018efdacdb4e57ee87bf3a6e1022520495ed99a4d82fa6e5fc505fc22f"
+  ],
+  "GroundTheory.LocalFields.HerbrandLocal": [
+    "914600eca3938d36fb8436867ecb5bd01bf7640ad1f9e9404d6f1fc7b9edf421",
+    "2b3ea44c77c464117957c194f1678f8b0abf6726f8203f850aa0753dd621509d"
+  ],
+  "GroundTheory.LocalFields.HerbrandLocalBase": [
+    "9bb07a26d382ee9d6b82ae3e66c26f87fe335900f26fcca1ab24ca2576034c41",
+    "9ebf52a950caba2b255c20c3b2787e0189fea8488ed348aa2042eedb4a587af5"
+  ],
+  "GroundTheory.LocalFields.HerbrandCyclic": [
+    "880375d1d851ee6e80ef1ea5325e2d76de3fc464bbac7a93787e52b344077a6d",
+    "af6d09eaa3022eb5bafe2726f21652c909799b6e6dd79448964b4b6669b81532"
+  ],
+  "GroundTheory.LocalFields.HilbertCyclic": [
+    "67a71f6f436e1652bd27c45db35414e104775f452b8f8e4c6285ce1628c97a57",
+    "5236f45e8d1df3e96301a7c3bde57c81878bbe812411a9dd8747408ec5184099"
+  ],
+  "GroundTheory.LocalFields.UnitsGalois": [
+    "8f5697124c6fac6239849ab791e64300d09de3b8584b3d76a1ac3b159452e4d2",
+    "8ddaeada79c3c341c753208012d0dea12156dfa0bb1cebbb0996d904cf038336"
+  ],
+  "GroundTheory.LocalFields.Uniqueness": [
+    "f5cdc9aa33e2d370050cb6cd6ee1c490c1994613c4625a9a921ee12bcd34dd20",
+    "61ee6a1a29228032afa6620539414231d8572978c5e18869796f2195fd2ccdbf"
+  ],
+  "GroundTheory.LocalFields.UnitsBasic": [
+    "6ddcd3d58a503f6597394a0dc7a1d1bd80d2bcfcc39258d807cac98e810487c2",
+    "d828b824763c5bac55375587d5e2d5ac540b466477969220d6144b6873feaffb"
+  ],
+  "GroundTheory.LocalFields.ExistsUnitFiltrationUnitsLeAndRangePowLe": [
+    "fd2d777d94bbdc5173e7dacbf913038633ecfa3cd641be0c87a3d09bc457dfe3",
+    "e9c9493bc6221dfdd00d0b03175443cc3bd11fe487e132ef97ebca89963fdd3d"
+  ],
+  "GroundTheory.LocalFields.UnitsPowers": [
+    "9907e4b71d90742275b8cf40cbc1152f47cdbd760b5c7ed2800c2e7420d3a57c",
+    "31376a17c47987d731dd1a8e81fa8bae82cc42423444edf47056883730c43cda"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.ExistsRootOfAdicComplete": [
+    "d8a0749f218fa5a78a7f9d089552d64ec850a2cf4aaec6662e465a62ceb23bad",
+    "01d2540a77aa8d88a16bb94e4d6b592f7a0660d4e2347b8c741b10e4ba6e1e15"
+  ],
+  "GroundTheory.LocalFields.ExistsUnitFiltrationUnitsLeRangeNormUnits": [
+    "3f1732650886bfcaf9c7b4172b5fcfcdbde58231dc8a07841da052509a2fae11",
+    "4a0e46e02d801f9e8f7e1ec384f12b3fbd77617eab8bfdd6c5c29e9b8f24004c"
+  ],
+  "GroundTheory.LocalFields.Integers": [
+    "9e2f5b9b65c67e93b2f780bc08f9a94941fdd7aa201bc48a6166f23c7bfebc54",
+    "58cab273b30ce217a77a16aa8537f79f7c4515913cd792c75434ed7e2bb72d16"
+  ],
+  "GroundTheory.LocalFields.FiniteExtension": [
+    "d06117634537042eb4d4bd322af435deed5574437309e15f7c2a76f009c6377b",
+    "c5bc8dd14b19fb9ced84c1153290eda47ce0b36d1a8c528d461c5d8da0e892e2"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.Cyclic": [
+    "1bb435f542530b08ec7d89f63676ebd53a303b2708f30b49644ed4c6dabc4c82",
+    "91708087e364548b97e2d2c354a7d59870fa70fdff17d0b2bca99398f5ef4986"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.CyclicSubtraction": [
+    "c534cc4276b908e49182ac420676f91df5efd9f3063bef4ed2654960afd2362d",
+    "c27f08b7f7df8431818f5767367f5b343631eb85ee324e5b9b62e244962ec0f2"
+  ],
+  "GroundTheory.LocalFields.CompleteTrivialLocal": [
+    "368c12914553c54a2732397b2ff6e1988b6c495a3e8956d2fbf66e65293cb8bb",
+    "bd0251a780c4dce1ec15bae4eb920ef6a274984ba2129de8a701f11b96b78f70"
+  ],
+  "GroundTheory.LocalFields.NormalLattice": [
+    "03e8a58dbcacddf836703e20751b28ed097bdc38c9addd5224813446be708f44",
+    "9544ba54c728290459de7ec86fc9e15a2862137a3865a7219f1ebd952a459fe9"
+  ],
+  "GroundTheory.LocalFields.UnramifiedNorms": [
+    "6aae798b73f97bdf720edd2fe3c66f299f85e3613dc60441d8894dd2bdc57daa",
+    "a6a1cc8512f7a356dc6dd4a43f46857689c2c6438d61465cf91ebf433a6a98cb"
+  ],
+  "GroundTheory.LocalFields.UnramifiedNormSurj": [
+    "a8989c423275508217d3af93d415165ded23e40bc63616e80a86ec09c57dda9b",
+    "60641321abce112cd5074dab5fa0f31e2a44cfbb749d1f80a459d7fde3287b87"
+  ],
+  "GroundTheory.LocalFields.UnramifiedDefs": [
+    "abe750b5e6a050d579579b7701ee7ac96486189d44972785264aac68b9b8ec82",
+    "f4ec79abe84c6c7a77fb642f24047e0ca39c2005ff5a2683593f2a73bb6e60ee"
+  ],
+  "GroundTheory.GlobalFields.KummerTheory.LocalIndex": [
+    "08ac092827337f4fd9c7c756d3a01fef3ee6e07990a6844c606919030a47478a",
+    "1754d0523baea5f19fda03b97101a6c48f33e06b7e61f28cb8637dc5801c8312"
+  ],
+  "GroundTheory.GlobalFields.InfiniteNormIndex.LocalSymbol": [
+    "154c61b9946d9ad452503e0297e636f9920d21d29168956b5386682250ef3b08",
+    "388e2796eef1bc46e43e2779b51c0a728513a1a15962d244ef0b447db4c5bd8e"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleCohomology.Finite": [
+    "8facc77095c7a026f778474985c27ce68ced4f149180d78e4fbdf00dff9261a3",
+    "18ed59cbca8b346e7e83e3ed427f645367c817d538f475113d0565c88d238ec5"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleCohomology.IsDiscreteRepCoindStabRep": [
+    "bacce001fd9c9cba476786b716226649c24954b17a50d027446bd84580160cb0",
+    "4885dfe3ccc49b7e22ace63bbeca6a5e35eb543e03ec60b586acd35682f97ad8"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleCohomology.Product": [
+    "5359edb2d1805cea7780d4eae4d8f863d0147bd26ca277f402ab900b010fb45d",
+    "62231ed930f9dbf011bd170de4f2f6b71390a04e3ab2641c21167d2a5959254f"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.CycTateNegOneOrbitEquivSymmMk": [
+    "ec85e8ed8f6c49798b84ebb192a3d791308c4b86e7f910f83fde0706f0601ec5",
+    "6eb2d76bab72f36540f4de07cb07f42e1d96424e94c8e526990be3c8faebe520"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleCohomology.ExistsSIdelesCohomologyEqZero": [
+    "6eb897380236f934dc23ba464eb831b3e7cef5361d95b4becef7f9a94c4557e7",
+    "45ac227fb4b23c34145c7b27f55d8806dd015076e18fc5e517eeccfa2c9bd270"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleCohomology.Integral": [
+    "069431b0ddeaa2bad0729daf053a61fd92c7fb2fdc08b779add16cccb876625c",
+    "c01c9f242e8ac301e9315a2fd369025857c1e033792faac2647c1b3b5965991d"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleCohomology.Unramified": [
+    "b10b924133608dfbd932f90b910c3f4ab8a264d8415435a88473fde9903d261d",
+    "8453bebb5bd1d154873af6eaabe6621b7a81f04479c6bed57fd868585b9a0cec"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.Unramified": [
+    "a41937621b7a3a4c12c165f26381a5f2a0ee5611e09c77818bcccc5b81ff1658",
+    "900bde31c25c20dfc5e04e3c3e773edaaaa5b972c8f3d04f4fed9548a370eec5"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.IntegerUnitsToUnitsHomApply": [
+    "e7a5bfbb5480e0f51c5fd16efdc273e8dc97f34a5505f896f6f16b96819bcee5",
+    "ca3e4e3cd73350f1c2edc826596665474c24c7da80bef6a0323234e0a1d41344"
+  ],
+  "GroundTheory.LocalFields.UnramifiedGalois": [
+    "1a60fc404ee7a785a64d991f83f0ce4e935c22825e4bd0554760864c5a90d5a3",
+    "22ebcfed4695d8267e0326b8551c02d6be95e71c2a60c5ac0f0dc41f8926a936"
+  ],
+  "GroundTheory.LocalFields.UnramifiedRootsOfUnity": [
+    "4cc84344ccca411e204ba0995d1b35154a1842e12e4e7964064fe3b229747f46",
+    "76a4f1adcd7ee6cb3c2d745ac7ccd82751ea0ef3b1e23da6b2c8c6e14bf445d3"
+  ],
+  "GroundTheory.TateCohomology.Herbrand": [
+    "d66b39b56445418bed4774f2b81134e6ebb39f3d78b4dfc485ff9bacc58b3239",
+    "d85fa329b59df5ba84e23d15ef4cea8e952976ad8cbc8dd05411aa8e793095eb"
+  ],
+  "GroundTheory.TateCohomology.HerbrandTate": [
+    "1aa4743117cac4fb985ea6df084dbdf198c9fbda88ef7fc12fbb121695d136c4",
+    "e201e204a8c874855c60f83387f1777013939aa06d7a29e2be9a4033e671c5ed"
+  ],
+  "GroundTheory.TateCohomology.HerbrandRep": [
+    "487ad07a132e966d083e233e1a80d65865cbbd22ce7e9dffcaaecc0f0c3b0ea1",
+    "878a5a5651420ac67b752dbf9410705434eb4a0b6fa8e9090b0ac595a41314cb"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleCohomology.Decompose": [
+    "14539bc18272e73c0d1e29e9e1fdccc5c054fa677e852077621fdcc0cd4ce5e2",
+    "ca3720db5c5da98893af78bb988d9b9cd4d483f7ee59646262df009e715ccaba"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleCohomology.Ramified": [
+    "c2bfdb34e399f5b8445dafe6cc1a2f6acb666371f7a2953e62feb1a4b6595b7c",
+    "62ae8aaf5e7520dcf2b8849bec413d53490aec78646b9ff0b400b3a01b42bbee"
+  ],
+  "GroundTheory.GlobalFields.KummerTheory.Splitting": [
+    "2afdf1a72b583dab6e16fa7500f5f54576c9a2e05321eb92478722b362c920aa",
+    "8009729362aea16831b642d63b87802248286511efc023ca63a09a38de01b83e"
+  ],
+  "GroundTheory.GlobalFields.KummerTheory.SplittingInfinite": [
+    "f693a8f80f0cabd3e13c97fddd16c2004621a9ff2ab11fdd0fafe0ebdcff337c",
+    "22d5b592a778f06993cc785657b576816f829d4d0cb3cc1f1e7a0b368653ef16"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits.LevelsColimit": [
+    "008dd6a5ab76bb7236b6f075a08694709b19e2749db4e9dbe5f026f875b11d9b",
+    "371983d744c593fe1ca363f2dde9fcd0cef37b4c3a18e91c12f861ab256210ca"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits.Levels": [
+    "3a8d205fbcbe1c949a167eb67f6a135486ca5cc2e546596755119efa501db0dd",
+    "3e2c749c441072dd4d27ae5c477307d2b0d043132b0df528401393cbb0e1904b"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.NatCardGroupCohomologyTwoIdeleClassRepDvd": [
+    "52b05a39aa0fac8789fc084b1539dda10461665378f0ada7b955257aa2fdc9eb",
+    "483b9f906c2788ed433b53624a4698fa383f78c0148c656b367a638bde27ca18"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LevelTower": [
+    "bfeee747a0aa37cbdd710e20f27502230c704821c29153457fe75f5adad925da",
+    "1cca83433bbd381ffbe903e8a3b7196dea7220968540032c6a91a1a1b3488a0c"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LevelCyclic": [
+    "98c4d974392a84fc6b7bdb7cda3b7cc21e7cb95fa2158a7670e3298b28541b72",
+    "28a145929abcb7ad47e549fac3521f6fca3b6cc9ede08822e06355f885267ae7"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LevelDefs": [
+    "0a3d48f3c3cd502cec2acae057c37413cd2bf424ca3e72eccf3b3b1fcf7d8818",
+    "12f36e93f1d2ca0d1f2638b0b7f88fbb31f12335e335820fbee0eba558b02208"
+  ],
+  "GroundTheory.GlobalFields.SecondInequality.Cyclic": [
+    "43b7a3665e9582034b198904c0e10c1d8d49af9e07c35ba06e094e0b4e65e3c2",
+    "e1e9b9cbb2e7a378da9a1036f13e03a01d230eab39a77a4345d7f8fa52541c54"
+  ],
+  "GroundTheory.GlobalFields.FirstInequality": [
+    "56e5e2406813f04ac2cc3c89f5a6199a3c70db285396737649c756c365ba666b",
+    "06b6a747138e75c29c982966cb788aae872bfd3d9b1f4dffbd3f6687e0e44243"
+  ],
+  "GroundTheory.GlobalFields.FirstInequality.HerbrandClass": [
+    "0e18c69f8abd788e1c5950deb1153a0063b082787b4bc63b6403436b8f8f7af7",
+    "64cc44fa5f9a30bf89bcd03bf41608a81d093616b70cc855101316b9aaa7af14"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.SIdeleHerbrand": [
+    "66dcbca99263c1f744643a17f954941988180c24e1b396e0e28b60a6f3f50b6c",
+    "4ad12a2c74fba0990c640d8fba2ef7f0204b70f99e6fe339e28aab74f751c6e1"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.SIdeleHerbrand.Places": [
+    "dd44c7af87b340dd73a0b1dd4389f817e9d19e449b19f138590f367aeabf7335",
+    "9a75e01f73bbfada39f16b8dda2816dc52aeea4cd069b26e02f17d4381c13ec6"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.SIdeleHerbrand.Product": [
+    "8c1d4a0c75b761d29a7266401dcae34d792edfc22438518b109cf9b13ad05eea",
+    "5263658a94d2afc66fb5e4410d602dc5f286cf84c8dd583f07e4be301fca1dd8"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.SUnits": [
+    "2b544aa9cdc83d7c9dc664a6a54302184078719bf4d368d13d01c3767e4e8e59",
+    "372668072bb0b79be54adfadf312c0c17c7748795491b95f3d2c3b07e7329627"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.Lattice": [
+    "731cb1b098b96b00c2f2983e91746acfa86fd8ee917f0ebb48e5eecd27b4fc5d",
+    "ac851cebe228919c9afff1dbf727a47dcd49cc2f28cdb99deca3c56d4118d119"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.RationalForm": [
+    "aeb67adb6a76b6a0e7e1dbed52d1ecfe27f2389c6d2ef62e30a351a8e64ff351",
+    "6c133e8f4cbaae39653bba824eed7b00bd29c7535a74c8b3caf81a148bb90d61"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.SUnitsExact": [
+    "8ebf1887690dc29faa9ad78b988d6951db672cd4cd261925803452ed6b569ee8",
+    "1e132067fed4f946a7c27cc17c6f59235b71227ffa694a565142672be9c93216"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.SUnitsPerm": [
+    "185c3b869ac6427885b55ff547ef450d03f0d2dc32438c60b1a1c5d7a71d2e72",
+    "bdcded5df3d3390a3e0eac0107b6b65e1d0996aef91008a972dcb91644772258"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.Permutation": [
+    "a9f551adbe803f76102b3aeaae7b897ed40385a5e84c0076d38eb0c8a088e8f8",
+    "e8339231655dfd6176751cea5486ec245a549821d572198cc1ea64fc5eb968c3"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.LatticeBridge": [
+    "392e9c0019feee2170cf9f1e91d7fdfcb9692dfbef965b87e6495f931ef39ae5",
+    "ef6baff2f6f0d91ccff5d03e18e611f1d417909ba4a8dc5087f61367d8fa125d"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.SUnitsRep": [
+    "1b1dee46cc993dbca6dd0b40cbf1023fb27d9c1f6a1ec1855e328dbc063bae36",
+    "20b7a1678ab1303f1ca0014af05ffbf76c60246df407de605e1984435eb0e7e0"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.UnitsHerbrandValue": [
+    "bab61036dde9a651d95f0c41c52643e19115ff56adb66be09f28bd1b0973788d",
+    "a6f53397c85b9f59fceb4484e15e09e991d18d0fd8317e13470c03ec08e2be89"
+  ],
+  "GroundTheory.GlobalFields.HerbrandQuotients.UnitsHerbrand": [
+    "631bbca8e31724b72863f0927141473c5239c3a0fa0e0bbbbb67778c7427f11f",
+    "1e6833e09b9b152f52114a6c5841f6ba3641f89616d03b09f3c5f54d9997e638"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.LocalNormsEverywhere": [
+    "c86591c48b07baec772744ab3bb939d1405b955fb08231391bfed48ac239472f",
+    "666efd67473c272d5e6f35518f954b635fd538540bf07f3091e882f600a057ca"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.LocalNormGroups": [
+    "842d15ddb536c3f7dcbb490970f195f41a91cae78bd19f81751e0a1d1f2a3181",
+    "df4961b59b9ec8f74a8d13bd7fe169c27e1d20f0cc7975cfe52f482861c9717a"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.LocalNorms": [
+    "ce6cc5ed95f2513508e6490325ca972d9fceca6ccbc95d88498bb8cf8547a7a0",
+    "fa2465562f3b2dcfd11416c1a0209c99f735c4f78467135c87ef20b9687a6dab"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.IdeleNorms.CompletionsOverBasisRepr": [
+    "45c59a89fe1034db77bac25482e7a21302963aa0392bc7398452647a67f676c9",
+    "c93b41af126233c65d0daa1e5d5d0814b270e13765696a2105a3f3e239acc62f"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.Restricted": [
+    "55e3f3105e5461028b885f2ba0796959d2438cd162ba149f860d93a35eab504d",
+    "ef4ec77759db3d3d2e1ba152e57940ce9617db87c429f545a85009274e807664"
+  ],
+  "GroundTheory.GlobalFields.FirstInequalityStatement": [
+    "68c35e20528f40058ab654cdae5286569c1d9b86402e44c92b94329887262d39",
+    "bdbd8c402f4140d6e4b5c1b3ac9cef3333c4d507f15160c39215886b082477aa"
+  ],
+  "GroundTheory.GlobalFields.SecondInequality.PowFinrankMemRangeInfiniteLocalNorm": [
+    "9ea003874391338784de5b1f473964e9ac6ae3b74d6ecb557964093eb771d390",
+    "ef908d7ac75754818c7e8550699d3c3b0e0bb76d3488953b983d21aae90f520b"
+  ],
+  "GroundTheory.GlobalFields.SecondInequality.Statement": [
+    "5c3987d3c73d6f13711a0ea745f68814cb4509923fccbcbca28918cc9e610b85",
+    "23d68fe3c1a27312933149b44cada510c976780ecd8d4a7f34b610fa900b95c9"
+  ],
+  "GroundTheory.GlobalFields.KummerTheory.KummerIndexLemma": [
+    "7e77b857506f90caaa6865d051115e599d1d403291bd7c7b3842159549f03f43",
+    "db792a4df5488aae7e9dab1482f7a178486eaadea419d57b7ebdb6058f33ca90"
+  ],
+  "GroundTheory.GlobalFields.KummerTheory.KummerIndexLemma.PowerKernel": [
+    "1faf0b6c2129a6801e75775c2d33479e28273d8351ace5da38b540ba254f334d",
+    "198f1a6c9fd002d8fcc5509f4dd650a94a401ba9db730d170e0d21176522d831"
+  ],
+  "GroundTheory.GlobalFields.KummerTheory.KummerIndexLemma.Places": [
+    "792094ff68e74d90a06d63e82b19765a199f6eed3729554f30fa3616b8680d7a",
+    "60b7091dfc832dfc2a9375fd81b25cf4e524eb4d4f10ca0c405eac10e032a091"
+  ],
+  "GroundTheory.GlobalFields.KummerTheory.KummerIndexLemma.PowerPlaces": [
+    "1ec1ca9a01b55ec112354d05c75a1691dadcdacc85b811798db331e16c6c2743",
+    "97726668a0c1326a0de0424b89cc682c0c7af17f0a068dca812b81d2647df059"
+  ],
+  "GroundTheory.GlobalFields.KummerTheory.KummerIndexLemma.HasEnoughRootsOfUnityOfRingHom": [
+    "282b3a617f869b81a3e389aee9b432d76ea71fe822c999f37f6c5a0c9656c299",
+    "d0bb9c7c8960b7251b522ed465df350e96c1ef297f125b4b851e67cef309e43f"
+  ],
+  "GroundTheory.GlobalFields.KummerTheory.LocalIndexAtPlace": [
+    "7fff07e9334febffaffe2c1542f41a456524ddc7cc325dbbef3642a1baa042d4",
+    "011be6c523c4bd5b2056bf57fb5861778d2ed69276ae2859ffcaa006d0e4cfce"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.IndexProductFormula": [
+    "780646488252b145240a3fb3631c43aa9de0eb785944782e0f6c3d0140bf8aca",
+    "2b824762e9e83f6f5cb54ba01257df59f75e31a44f2c9b670dc6cdb34dbf3c2b"
+  ],
+  "GroundTheory.GlobalFields.KummerTheory.SplittingKummer": [
+    "7ba34290c95fb206db28e3c8eb78d7cf0fc62d1408424fe8e69c5596f38c1d92",
+    "a3299aca6f977fe85c187fae860bc375df8f4f0e0e93f452ec4447b848d1588b"
+  ],
+  "GroundTheory.GlobalFields.KummerTheory.Degree": [
+    "0950ecc32f21aa36bc58d281c4af0a46924c23c9e23e1ba47571c6049b51776a",
+    "0d47520f6d8c6cfad9b2dd3ba408b94234abed9d4ef0ddc5df5bf4032f1f1559"
+  ],
+  "GroundTheory.ProfiniteCohomology.KummerFinite": [
+    "4f4098591279e0d8dc31641893b9635770e4ea90c2dfc6163379edf43b28a4e8",
+    "f845b6584167a3070730676fcdd35eb2e6da2de4a7df5228e18111532fffaff3"
+  ],
+  "GroundTheory.ProfiniteCohomology.KummerCorrespondence": [
+    "a6bffd52b328bf818eb22a84e66277c69151b07a3c09afb41062f645fe218ae3",
+    "3c99686b16a712c80c519b792c51d46529b4cd8a172fb0b82d1e42574fa3c1ad"
+  ],
+  "GroundTheory.GlobalFields.SplittingFromInequality": [
+    "4f6e51da7f1d0e1840615cf75af0a5d8b3d94aaf96979f5294a9fd4a4e2fd8d0",
+    "e144613b6bb0a997dac0c461c5ba6eaef183f781ff9ac393cfd863a1049f7627"
+  ],
+  "GroundTheory.GlobalFields.Adele.WeakApproxUnits": [
+    "58729c0c7325cc960b5d105c65fa3d89eb1c763c67b6179986f963cef3031715",
+    "00f83b628f803b9323c69855324f1cd1da0366308506a11c41b6dcae3d8e60d0"
+  ],
+  "GroundTheory.GlobalFields.Adele.WeakApprox": [
+    "495e1a0f6562ed2ec1baa3e68559c72094e1b44e932c04f36880fd4c370bb238",
+    "966eb7345e9ad5480127d00a9b2e3e774980b10f23a072150ca26cac4c1e4189"
+  ],
+  "GroundTheory.GlobalFields.ExistenceTheorem.IndexRangePowMonoidHomAdicCompletionMulNorm": [
+    "5a5b9d06d06ab3062256a21e8019000bc7045ee7a9e49470f3260561e1713cd7",
+    "f6a71cf761389f24d58c41599b7fadedb0f5548917409b5c2870e233fc473f71"
+  ],
+  "GroundTheory.GlobalFields.ExistenceTheorem.PowerIndex": [
+    "c31a5478cb9119f2f39fa9625914acbc6461f692ddc73e399457633e17273d95",
+    "d4f52a20318298faa8881f859f4dcb688019b5db20c6d421c8380693c8e9f5fd"
+  ],
+  "GroundTheory.GlobalFields.ExistenceTheorem.LocalPowers": [
+    "1b157ba5b21dd287aad6e795e94a577e6dc74c057cc094eb9cef4681c5c55f9e",
+    "50d7562b6ea40c7f9d4ed40743c32dee8dbdb5b86fadd54e371913169881feec"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.IndexFormula": [
+    "0cbce56f38916015e6cfc9170fb03c8371d4ad0b34ccfe7ab459170e95a75f6d",
+    "255a6d926810b0cabd466e40b9af01857d04621006d082344574b692b05247ac"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.LocalConditionIndex": [
+    "270b031a5905e818fff147341a783977344b14d32f4b5122245e0546f340e470",
+    "83bc0cc713201c7bcca08f44bce2999d650d43734bf0cb5a1f223e6de5c3feed"
+  ],
+  "GroundTheory.GlobalFields.SecondInequality.Reduction": [
+    "bf8f5dad33ed9e2d76e43a99b97fabe1de1f214b75fdcac27fb67e3b1c0e83cc",
+    "0a7c0d111898843b21946ed635644afd601e714fd2dde556d7fd7fcd35a096de"
+  ],
+  "GroundTheory.GlobalFields.SecondInequality.PrimeDegree": [
+    "29f0ef8aca127e648c11f4f2cf6499cbdccf75d96ccbb00e97aca672f3630c0a",
+    "979a236701b5ce1becd37e81403c7875cadd8da244cbcf32c0db6d3ea4821fb2"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.OrderInfRes": [
+    "d2f748c7e892db9d98d4c2e88638fb1cac8c124bd2525280a20d1dd3ef61524c",
+    "feef505d49741eb32401a1b44d2f4b4f2a7b0336d7cc4c76bbabe60e5ce8c6c5"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.OrderBound": [
+    "b35763268176096d03a40e5194c2d86e046c5c2af26e1d5f27a0c6eab4093232",
+    "6180b535d0c890b1fd0a5e56a6fd4a616354ec6aa8b0b71540389b944403befa"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.OrderCyclic": [
+    "66bd8533c23eccf794dd0a208ddace246f97330c2032db2ebe536151d0ceec51",
+    "7a96e97e6e25f1053be849c251422902076ab9a840b72613dd5705c78f73ec7d"
+  ],
+  "GroundTheory.ProfiniteCohomology.GaloisCohomology.Brauer": [
+    "0cbbfcf216968678e8e29e15265bcfa70f219dc70d196cb36b872247caa1189d",
+    "aa90cef668763ad34a2cea2c9347d60bbc6cc8d710baf575e90c2c486a17752c"
+  ],
+  "GroundTheory.TateCohomology.InfRes": [
+    "707dd1f8d9f91432d3417531222cf7afa6fbe65f16c148d234626dd3ae0be6fb",
+    "c436f07d4453a4fc9dc28cb0878f530bc27185e335f7f11d8bcbd5a2ac80871f"
+  ],
+  "GroundTheory.TateCohomology.DeltaMap": [
+    "c07e512be3ae85b2bbf1e3bfb5690571faac12830d0bb242116804ca01afcfec",
+    "02e27bb5bbbb144d148d33a295cc31ce22c8bd054dde2bef74dee08d53f977d0"
+  ],
+  "GroundTheory.TateCohomology.CoindOne": [
+    "593185cb7302ad9f75736e85c6d52a2decfb00d2f9178d3a09420c98f3bdb805",
+    "477d48bfe81ad8db894cf458ba99a131ca95b3bf253ebd7bc3ffa496436fabad"
+  ],
+  "GroundTheory.LocalFields.RamificationStructure": [
+    "9b6f98cfe07c788e38cf23918056d6b34ea4fcca622141a490bcac48bd334c47",
+    "67ae350259a547b8fa2eedd84c96ae84f70a4b384196569fd76b47e3b722f05e"
+  ],
+  "GroundTheory.LocalFields.RamificationUnits": [
+    "a3f1913a8b3ac28be751bd2f5e7b2d87b7d72ddd1e5ff5971bfc5208af20b47e",
+    "cd309cba748b5bc795d75d976ce282b1784208b468af32a22645aaa10365d70c"
+  ],
+  "GroundTheory.LocalFields.Ramification": [
+    "cec8764c18c815e0b99592a70f21a48cab83ba8f351ad3f59cf0601bd711b84d",
+    "22174dad0d3739ce577c7ccc808ab966d5de361f5d5fbb2a14dcc743642eefef"
+  ],
+  "GroundTheory.LocalFields.IntermediateField": [
+    "631ab8fb5ad265405acb988ae75202c8137993e274f0694d50cf9d6ffbdc35f7",
+    "486e9dd274472e5d7723e00279f3596eed47ba2fb073bd8eb480edfa60df89af"
+  ],
+  "GroundTheory.TateCohomology.TateResEqZeroOfNsmulEqZero": [
+    "2f59b49fe5561a6c59ed85aac8c552b7088adbca908a5ca841dea2d8bf98c15d",
+    "9a7d226d37dc9596f304feccdc1014548c0133a362093489c0a201915fda1892"
+  ],
+  "GroundTheory.TateCohomology.CoresRes": [
+    "9d8f8d809f10713ea75a1a627c2346d44cff0dfdab408307394aa7a3d69b0649",
+    "117e4d0989a3fe577b5fee4a1ad6774ac15f37f27cf8d8e58b6e51cb58e8b2ff"
+  ],
+  "GroundTheory.TateCohomology.ResCores": [
+    "3c8cac7fc67bfabd24e11f364c1c2e37b779728dba3b9fb5747af64b64ae48d7",
+    "0dbed26e1e9f65e81c1613a596f6ea54e11c8d6764974a84e094b8e9261774c7"
+  ],
+  "GroundTheory.TateCohomology.TateShapiro": [
+    "b75888d6a81e1d372cb6e645acb5e2e98038040ad0d5dba1faf48e4b3f39a2bd",
+    "68157ecd8fe8a2eb979e15172882d5bd0a9f9a2e63c8355b65b399aafae6134e"
+  ],
+  "GroundTheory.TateCohomology.DiagonalSuccIsoFreeInvSingle": [
+    "7dd5380d2300cbbe8fd58011a7f0c17e25ed65bba05cfbf4a14a3ab716e39459",
+    "b914c1561ac6fe9d912a90351b6ae85732c0c1396c937d9817119f5d07eee59c"
+  ],
+  "GroundTheory.TateCohomology.ResCoresPos": [
+    "41e4efe9836861218fb4bd811069967c84c3bad82edcda4db4d970a6b15cfae6",
+    "dc31df0eae3e78955f562a8cbdda7e999cbe9879e1d187378d314d273cd57308"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalInvariants": [
+    "16ec94d42a55129ad6f4fb9d3a84e96811a8aaf407e71c66c74c8b0d73282d40",
+    "1df99f53b14c8273cfe173f2629091a22b513d30d79af027ac883083ad10543b"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits": [
+    "bf7eef8e0790a01c99c3a34a15957f5a9012dd06ddf2dbd8fcb9d219e30358f7",
+    "6ec24e96b321243df41931499c48eb8575cf7ffd9b1c2537c787e8da6755557d"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits.Places": [
+    "45c4465da26b000e5fecdc56e4ed23a3022fd92d0b2a4cdf1a3034906e04709b",
+    "d49f31148c4a1f5a73d13eb4004ed261fbf86ca991d11825015fefa18aefcda7"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits.Components": [
+    "487f1d7fbf949ca060e2816940aea99a544736a62ad82e728ceefba09bd6fce0",
+    "2ded4ea58122ceec240d1cd3ade9f298bce8f690df597f8cf9a4d1b0346b41c3"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits.LocalTransition": [
+    "7448b3d948f1ee3e43c8d467d40c258d9c3f06b46a0ba0e4641a77e549e9e8fd",
+    "849c9b52070a1a4f16f68f1c35316e57aeda7378365aa539257ba04a1fa87ad8"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits.Assembly": [
+    "0dd120951a4938eb74af6d229a6940cbf9a068390cec90e87bfaa2574fffbade",
+    "e5702b220c49fcfce67062ac0ebcec5c7d532177046bf21f1714bbed68873ec9"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits.LevelsTrans": [
+    "abf4ca45f864b2a911a09b1596457bcdb5b3920827f2c6c5e7d3f6c978d322ae",
+    "c9a21cc19b56de8ddbf9fa5ceb4a738d1afb0e189ddea672d9acd12ba01b0c59"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalLimits.Colimit": [
+    "46323a471470eb2653ee029e67eed1c703e41c1b4f05b7566f4e2599c8d0a145",
+    "8d4ff505452702459c5a8a621cda3d23fa3bc5cd024d53d33c1d52b53efe8a9d"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalLimits.ApplyCompletionEmbeddingOfLocalDecompHomEqOne": [
+    "27e4727aeb43003105cc9010beaaccfaca391349ab5cc0df3fc9a34a3f484935",
+    "63a8170f5d1e24ab006a4c0cc5ce418141caf54101fc054c5f005c0d1cb90de7"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalLimits.LiesOver": [
+    "a858b0b086f2e861db2b9ec5da3a6433ccdaf495e886c9a1d4b64e3bcef2c5bb",
+    "8ff47695e7a808e04f97a0f61d087504b97513499219bf5dbe7fec9059e94e0f"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalLimits.IsScalarTowerFiniteSubfieldAlgebraicClosure": [
+    "ae8d0519713ca48e17a96435ff44529283a4f91c13df8ad3a78d1cd2d8a68695",
+    "8836e024f4ef1e09f0b3ff28d06ab27bed773b41750420f94fa34c15c76a6bff"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.LocalMaps": [
+    "5c4068221d748ed69bf7362b4e09747099b14213cb1472b8a2bd4cf4a7d95436",
+    "b3c10321f1684fb86314207eeb1e7b31bde7bad9506ef4c06dfd80da5fb02bb3"
+  ],
+  "GroundTheory.LocalFields.ExtensionsOfDegree": [
+    "f141e63e094e9b2836870bf7169fb7bdb8675a911742e5f040bd880030cca2a5",
+    "56c1a2a381eacd79319dda842b809aa15a9c32d4cae46c2ee9aff55ba8f5e341"
+  ],
+  "GroundTheory.LocalFields.Eisenstein": [
+    "bcf362b5937c79a71b211a8925d7fe4c9cb930f3ed69fd6ad9dc81d349376e7c",
+    "4f4f48c81b111a4d38d47ae108ea00699182b5f1681edeebe6e4272affda4344"
+  ],
+  "GroundTheory.LocalFields.SeparableClosure": [
+    "32fa2620e7e73aeff22b301440e938db8e5ad49cda9c529c277f0b762f0efea7",
+    "e99cd57cbb4e53e591c37e3bfe12793e23ea7251203b99c6bb1fa15da2cb199e"
+  ],
+  "GroundTheory.LocalFields.UnramifiedExistence": [
+    "dedea5a55ba04dfd542e8216e48cdcb1db26c41003d76648dd7d31d4bdab113c",
+    "5b31c8103c1532ed1201446509c0a22c9ad2b6c4658e56e0e003b3df3cfc46d9"
+  ],
+  "GroundTheory.LocalFields.MaximalUnramified": [
+    "f1855f34db03eb16a2225f0a3103fcb9623209bd64c2aa34be6044ec113ba049",
+    "55f3b3ea7646ee87cc2c6732c61e3db744d8b1bb5f6d2d124ce8ca77c4256259"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.ExistsEqNsmulOfProjEqZero": [
+    "c553cc0adc5a28372f19aa9050e0e65cf7193d7bffc1b5d2f0bf9e5c69112983",
+    "6ce950c381bfcdb162dbe218665510f44609d5410d1f11a1d2db58ae4a704909"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.Frobenius": [
+    "f4fcd9e7fb79746f20c6ffa52a2e4b234aad6d4fc9b89b175c35f92410324630",
+    "6fed766456659a67b9ba4607a4aa1aeb3c3cfd78fbc790aa5343bd2f39907624"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.Valuation": [
+    "d9006819baa67059d034327d4ed743d724f9b3e4db6bf042ff04d026819d5a3f",
+    "564f5719a7221ac93ee3fa286eb858413bbf6a53b70fdd75253c17269e7df92e"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.UniqueQuotientSubgroupOfSelf": [
+    "a574491e88bf03ddbe500cb532a4ce5c1412d540550f9e2f35c52b04e9b4fa15",
+    "9deede0a21ae28f7617101156fd11c1b28010e9285e467d25a4e77c83c17a8d5"
+  ],
+  "GroundTheory.PowerSubgroups.CountableNeighbourhoods.RelIndexSup": [
+    "15e667d9eee31bc19af74255aea802f404b1fc85455f5b04f50e00d8f762a811",
+    "98be201f0846ca753a7631ec4f7d3d2430678c28c65482bfe6731e3b20ac44f8"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalLimits.InfColimit": [
+    "28b46d8195d5739e97a72d09d88dc5a9d115cebbee8419cab72409904226671c",
+    "b5b22c9259d50000be5083109646280e7b8213a6e8e836a0ab0c24f10e273ed5"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalLimits.InfRange": [
+    "032f9c8bb7c4d590586564ee75d1a4ed5fa45fb4412782d2428dce8d166c85a7",
+    "78a7a84586a514df6931cae9862db813bf80d5ecf82b88abc39aa6b909b3da74"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalLimits.InfLiesOver": [
+    "a9be1543e49f029adab747ab43c8bddab8f1a12bb825c718643f6fb822d9eb5e",
+    "b64d03150e886b0efb9b7d1108ac5e9100a52395cba53f43556d5988873daf99"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalLimits.InfDefs": [
+    "c4b41e474cc5684a22507e3076123425bc7840e6cc9a62889c222a5ff835bb41",
+    "fc7ab0c86c0d776a25ab372b1bfcee8745ad4560aaea3f71081b930b5374e466"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.CupSymbolReal": [
+    "d02b2ea4dfc45924cea7ff282940e42dc8015e86e205b5d63f53db2abfdcf7c8",
+    "47008dbca4c938781d85dbaf6f99cda356582fb4fa4d83ffedbfa6fb7680e5c8"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.CupSymbol": [
+    "bd76396d99fbd5a9bae200d0ff309f2b487ec13553281f0a600e8a7197caabe7",
+    "5653c01e0e66af2c3547868b9f7a34b36b2d246b198e767e4838baff0423a5ff"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.CupSymbolPrime": [
+    "3f945c99c3b8982c02e62fcab178daa9052ce4a4d7b372978634c4570b232fa2",
+    "42ab9707e6d4a8846c88e785f450f0ecee54fba1e8e682499f6d61eb2204c2c6"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.CupSymbolUnramified": [
+    "63251200f2d2ab389c2ceedd99188d2262ff8ed39391903649a0978188974c7b",
+    "34ff9256679ebe4bd104e5a4c01b3aadeb7415bb469620a40f2bb6e167cb1c3a"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.CupSymbolDefs": [
+    "acd4bcd7b6ce8a913feb6d8c5e4c5d0efe4d89b46d9117b798ea61835133abb9",
+    "39cbc055245eb6ebfe6672ace964f121587ac2a3b3a82f40d979c32deb9f4963"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.CupSymbolBridge": [
+    "d815a34540e40d206bfb3a3a9e1d00facfb9330d1eabcfaf5081d828d9bb5788",
+    "86f0fb677a004422dae1de7118dd69f571bedb32d43c2cce52c61957b4261a1d"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.FiniteVanishing.IntScalars": [
+    "715ee7b512df6eb079610a65e70ed6c51a614ce8a698fd0261cd65644d6ab225",
+    "9da3fd960f4031b546596c359d620710f975da35a1d48c8c085965b67c3739c8"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormationAlt": [
+    "0cacc2b5458f1719ed179aced16cb2bfe05cece6793c59fda8d14ba7a5590a92",
+    "9cf3010a2e64039528b0f349293c96d7537f79ddc83bb8ff6951439fc5f0c5bf"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.InvariantRes": [
+    "5f95e490fb99d4da6652384f455229daad484665355a9bd3730ea73eaf871d36",
+    "9d31f960c0fe6226fb8e65008905cba0bd78b0fa983ba28b68fd3d90ae5295e7"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.InvariantSplit": [
+    "e1790464d87133fd9b9523d5e6fe99304bd09c0e7f1da155b8fe2a85edc014dd",
+    "8338f6fc5a452346fd5fe7cf7f040c000a69b13acc54f2d3c27ecf9a33de4603"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.InvariantLevels": [
+    "4207e229c746a9097d1e59470c9735dffca8a60bbe68593d507599e763702416",
+    "d782668376768ed5c67717d1b061fb4cb058a5f2e809bd4844bd3154c0a26e47"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.InvariantDefs": [
+    "0a92f8c0fcc78681a574ca59edf4385f5294b3212561ce694f9561bfe41efc20",
+    "697c94882a3dd153322a16efe4ecee27cda5b5fdfa2fa9a3c3a15e4b1370f394"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.FinrankLeNatCardGroupCohomologyTwoGalUnits": [
+    "cdab52e6fbd116d6ad0e6874525de8954a274668e15fa16ea3df33c60c280359",
+    "82af4bad65b6d1f57d413de964c62481054f4dc48292e71a4cb32b38fd92cab1"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.OrderScalars": [
+    "ec138cdefab253077e5a27f70c536f2599724500d0a9447c8a6c839dcbb340d7",
+    "f0ccf780d7371812f9934956681149cc64d44ccf189ab2b67c84dbd8e2671c37"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.UnramifiedRes": [
+    "e92868f405215257da94e1f2b17d9aaaf91bec0a4664f9274595c8182aa0ad00",
+    "ecacb8b0ecd6375ca0c567f8d02267af2a66bfc7bf6a2222334934b9b071b918"
+  ],
+  "GroundTheory.ProfiniteCohomology.GaloisCohomology.BrauerInflation": [
+    "3c4e4db58496a2447719ea466b5a6c7337e6f2d7124d86e18b00c453de437fe3",
+    "74ab636755448c380e8634154acd27d622a7129cea77f95c7e0d91813b1ffa4c"
+  ],
+  "GroundTheory.ProfiniteCohomology.GaloisCohomology.BrauerInflationDefs": [
+    "4b7108245132b32fa6cbd99908fde4f0d5983ce72b2ee18e6f353f94117f557f",
+    "075e6ed428df936bb025962d853ce6478074d4092d972db55ee8c319e2b49eb4"
+  ],
+  "GroundTheory.ProfiniteCohomology.CohomologyTwoIntAddEquivQZSymmApply": [
+    "9c31e0d995041c71725feea7995da6e574f6315ab35c7fad9d5dd854eefbaae0",
+    "9bc81391645d7ccf70a886e648948e92aabc177e27ebf25364a71a5c8ecd1537"
+  ],
+  "GroundTheory.ProfiniteCohomology.Procyclic": [
+    "d58a8df7182ba9f64c64e8bb56868fc9aaaacd2558987929b66fb8dc9d3017ac",
+    "71f1e301efe0d2dbb5b8ad2bdbcd6455e0e7508c2e0b269c2563323d028155c1"
+  ],
+  "GroundTheory.ProfiniteCohomology.ProcyclicDefs": [
+    "0e44c3321344949c97a61613c2de147ebdc94c23f40995b5d7028847392c515d",
+    "7cef71cf7c45c6e72462fa3ead79be6ab4ebced414c52210f177082f790fa5bd"
+  ],
+  "GroundTheory.Brauer.BaseChangeRestriction": [
+    "415accc21f33aa27fd81f643f2a822656cc5436925653ee85bec59db851f72eb",
+    "3326702a8125961208818bbc6ee5cde24f3f9a914bc1d3895f232d08ebc757cd"
+  ],
+  "GroundTheory.Brauer.AbsoluteGalois": [
+    "992eb2accb1e70d6d76307b5a4248854ec522cdcb542d298d3663b3c2d2dc78b",
+    "3982f13d4cef47aad30674c6eab1fd12b1e3248b171b48ce2ca58d4a731bfcd4"
+  ],
+  "GroundTheory.Brauer.CrossedProductIso": [
+    "fe22eef3081e39ff3b5315dd9158db451e7e5b949b891aee0d5d77838dd57a0a",
+    "d1f90dd23f449aaba86b702d0a7d1408553fc75cef252244675a229200bb0df1"
+  ],
+  "GroundTheory.Brauer.CrossedProduct": [
+    "8ec84231ca70914d646eab4db6273e99b22ba80bc1ec094d4a5650d3ac999c0d",
+    "f8a1e4595eed0e5166db5e0b2b51d74ea452ec3074266e211302d66975b82330"
+  ],
+  "GroundTheory.Brauer.CrossedProductSimple": [
+    "462b8a93d5424f6631cebff381c2c12a69201b4bc9058a107b438a9d94d574f3",
+    "afc786e2ba3747180c00df14bc36618ab166bb7e6bceefe726563e847fe9bda8"
+  ],
+  "GroundTheory.Brauer.CrossedProductMaps": [
+    "f6e2c1e13cb494e9a7043eacc944ea9e2893c5a3c7719cc9bbbede2a122ebb1e",
+    "fe80a27a292fad6498b53d96c8723e005ca0eda65dc5dbdfcda294a33037c8f2"
+  ],
+  "GroundTheory.Brauer.CrossedProductInj": [
+    "1331cee452c5326425028bc9872a041bb6850fd9396b66d2ebb25440357596c8",
+    "dad243e9165468b51a7f5ae6c23f60ea6a7dc626c42efbb479d0ca5ed1c5476e"
+  ],
+  "GroundTheory.Brauer.SkolemNoether": [
+    "4ddebe9cc9353858b2135759a45dbe9163943c9e4d0b0b05f233f32cbf07f358",
+    "d36b1c74ba78f4b30e9988eb72a57d18989ed78b896fd0c6e30909a45ecc12b0"
+  ],
+  "GroundTheory.Brauer.TensorSimple": [
+    "a8453d0ef2d67d9370a4cacebcefe562b1758ad63f4a4439f3d33dc8106770af",
+    "07b3c95f5422bd49da9ade36ddf06ae183dfb284d3bbfe94fe5f32cb2166854c"
+  ],
+  "GroundTheory.Brauer.IsBrauerEquivalentIffNonemptyAlgEquiv": [
+    "9bba4457c967fe4d2ba25c0cb11e804fa51604712c539b2af463eca0f7afffcf",
+    "e02146d70a271f29ceedbaf88f378e8aa92a0cfed3890424b11425446f6d9494"
+  ],
+  "GroundTheory.Brauer.MulDistribMulActionQuotientFixedPoints": [
+    "283c918018418edecf28cb5be7430cf6db985cafaaf0fc609ecc70c3c97e355f",
+    "29fdeb108f3a05893d6e9d4876923fb552a7ee2e6cd17a155b795253e302dadf"
+  ],
+  "GroundTheory.Brauer.CrossedProductTensor": [
+    "f09767a636a2c3962cfb39dc7b6fcd5f2d9871e05ed2b1b75240082839aa9162",
+    "6ec06e95f12cc5cec2d79292ab68cd9253acf5cf5d482c383bf12968a9e6aca9"
+  ],
+  "GroundTheory.Brauer.CrossedProductRegular": [
+    "e7e362a72c519f0eef70fb2a4e5c9cbe3a92b478856c414a49f31d01795bcf34",
+    "a36118140f982d7846126188887028ab452e3f742f5fdd81ae5fed4ffa07849a"
+  ],
+  "GroundTheory.Brauer.BaseChangeCSA": [
+    "f39cfdbefb753ae6f102a3068d662f4def11a757c53834b9cdbb490ba346c11e",
+    "836f3784484541dbd19f72178fbda4cd3d63b7e0914b7a4baa81410879585438"
+  ],
+  "GroundTheory.Brauer.BaseChange": [
+    "9ef132fe7420176c8b449acb117880a1bd140649c755b86cead6045c2e595b42",
+    "484260e6f3177acc1d2b6871d99d7c4adef20fad9ea801828d540cd5ae10e81e"
+  ],
+  "GroundTheory.Brauer.DoubleCentralizer": [
+    "c18928e9f0b106a65c9e92d8b63bd20dbd55cf73d5de51666d0e4221e2a426be",
+    "35e0ee6dd45c2eb52d7fb9470e4f2083b67bcf561774fa0c20d57c7975ec8d2c"
+  ],
+  "GroundTheory.Brauer.Splitting": [
+    "2fc2082e9cc36f0ad4bb863fa651db90e04378bc5e959be031d041aee7cdc53f",
+    "5ed42937f941dc4042361dede5402f79375879e55b0596fe1234534433a1dc9c"
+  ],
+  "GroundTheory.Brauer.Degree": [
+    "861836d8019442f5fa75f750a7e3e3fe0c52ee4ba1173257f07e316e94fe1461",
+    "e73a4c19c7b3b53ac2772400dfea6484d75083236bc6a08f62f505aa13a8a6ec"
+  ],
+  "GroundTheory.Brauer.Inflation": [
+    "eff75abc1569e9788248b2049b5ca99d9f903310652dfa85f5e6d2122aee7a20",
+    "30244d76bcf0abbb84cc75c7f8bf9904d099abf0da10be4988c0135645798da9"
+  ],
+  "GroundTheory.Brauer.BaseChangeCentralizer": [
+    "5ae7e1c04672fe3cb0f7bde41c846acbeb25bc7e47849053d489133c7cfde79d",
+    "5b9c4da3df8ea84d9e596b5e01e992f3c20acc4600d11762278d0380e23e2b13"
+  ],
+  "GroundTheory.ProfiniteCohomology.CyclicCupBrauer": [
+    "8efc00435b94705eab6e2c3cedfb260b2b5bb829f348ae4c43af37e07b55a896",
+    "2255bd45b67ddc80db6b50c6baf7dffddb71085c3a30041fe523480dddd9895c"
+  ],
+  "GroundTheory.ProfiniteCohomology.CyclicCupProf": [
+    "ff70eb0d0d186ea7d782c6738728ddde7a364f3afa2110991c1ba6154ffe9ac9",
+    "3a0524456e4e36833bc6c4ed6b2dd2ea019e86f0c563e75afddf73761d5cfcde"
+  ],
+  "GroundTheory.ProfiniteCohomology.CyclicCupGaloisDefs": [
+    "89ab8c67ef500f51a0f21098c3e85c0d47815e9e9bd6014cac617447162a6ac4",
+    "7f9f8e5cd90d099a3c591092c69ae6e589e030eb83d0264268495f9b80cb23e2"
+  ],
+  "GroundTheory.ProfiniteCohomology.CyclicCupDefs": [
+    "c53f3296fa40e4803249cfba0b6bd84db685ca5878e054b07d527b9933a394e2",
+    "44892d0df083b8ed129d4d2f0138ed6931a8097630f6b162a1cce065480e880d"
+  ],
+  "GroundTheory.ProfiniteCohomology.CyclicCupInflation": [
+    "4830d28912ad7b1bd859772cb61a11fb2ec525d4bff1a28975ccdd1cc074d898",
+    "25f4bd131ae3a63074a8b6ccee582aa613dc49622bea544e581dc1e436d390c5"
+  ],
+  "GroundTheory.ProfiniteCohomology.CyclicCup": [
+    "788934c9a95c48d00e4be6712bbdb235fa2956fdb7d4db679a5ac0bd6a0799fd",
+    "476426b6fc0bcd51eef3ea4393c92035ae6e3db17a2b1fd72f4a20e128d6a73d"
+  ],
+  "GroundTheory.TateCohomology.TateZeroClass": [
+    "724842a508da4d510d19806a2e76d918bb8a31de26aabe948a0a910eae15b3ee",
+    "bf13bf8a88eb0e03818f0041aff3087074153137cc82cb19a44b72521ce3ba39"
+  ],
+  "GroundTheory.ProfiniteCohomology.InflationRestriction": [
+    "6a3a2974dab6519ab08c2a2be5e06f2f1b88ecc1d1bd79b82ddbd92c7ecb6ea7",
+    "24609980e2c3ebc47b1cf33b21364f053de323618810b503c8205ad753fa8470"
+  ],
+  "GroundTheory.ProfiniteCohomology.InflationRestriction.Higher": [
+    "4dd4f9d253cfd6c8a6106c34fbfc5a4f4f341c43e7010a127f98f2257bd9efb7",
+    "1f8ea605365d35a106929383142343d45c5715819fd4df48391bf367c0e25962"
+  ],
+  "GroundTheory.ProfiniteCohomology.InflationRestriction.FiveTerm": [
+    "8154ff19a1405cfd569f80679721681d4c0460a19e270bd0584878edc12e7c90",
+    "1bd726866a789953cf540fc94879bde9f728b72c56636c0bba3cff57206f6c54"
+  ],
+  "GroundTheory.ProfiniteCohomology.InflationRestriction.Transgression": [
+    "cf5880efb5c7b8eeca96dac491c119200651ab771149aa1f2cff4bd176620b9c",
+    "9daaad8618c384bf627445a2d060228ee5c7bc03828504b0dbdbbedabb4e8beb"
+  ],
+  "GroundTheory.ProfiniteCohomology.InflationRestriction.TransgressionLift": [
+    "ce05436b7cf5ae748defcb2c98ddf77d74e8cdc9cd6b3ba91b744a8027bdd69e",
+    "6b240c3bb0f8988fa2f67daee28f2e69c6a60a36f696faa7c0e40e2db459346b"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.CupSymbolNorm": [
+    "8368b0c9d643cff0cfab42189bc0fab4abc89475fe95c1f52fed02a35e5c9022",
+    "108195e466cb8cad42aaf8bd9284a3ba2947abe11bef229f5948af867055f3aa"
+  ],
+  "GroundTheory.ProfiniteCohomology.ClassFormations.Corestriction": [
+    "d98b36927d36c3f52ac8ceac3670415f55a9a3f965d2c10d3c187bab1afb9939",
+    "6eb15181fce55c30f5453faba797ce2a108c8c44b657f2cf9fc9ef8fb973cb04"
+  ],
+  "GroundTheory.ProfiniteCohomology.ClassFormations": [
+    "4d2a98d81d37a72a58f275a59605391a47a78a8b4a89d45a98af3ae56bc10100",
+    "cf016f8b76dd9142547f3a8b5a34a71984c9ea39bc17c8d37c8bb67fbe27fd84"
+  ],
+  "GroundTheory.ProfiniteCohomology.ClassFormations.Quotient": [
+    "d76b3a0ee87abd429f4e05f42a3ba7c30c5ec606a554380ee5d9b208f6e2a0a8",
+    "22474bfd7e88ac43038321088b36c6ec1f0b476cb49f92c1b53b44d50377eef8"
+  ],
+  "GroundTheory.ProfiniteCohomology.ClassFormations.Finite": [
+    "8d75aec19e112cb39d05bf51191c4c2ecf3fcec06f0e3a806b53f49e500cf136",
+    "d123d9618a2bb2d0386e28494f7cb1e5306707b3c1c069d82ae8c6fc613acaa5"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalEulerCharacteristic.H0IsoHomCohomologyClassZero": [
+    "6022d77f3bf7f850fb48f4ff01858b529387b64e0cdf1bc1b59488b32f5dc8c3",
+    "6ef8b0f31d8bcd089b188d1592430466341bad55d89264d5c231e6b6c42524b6"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalEulerCharacteristic.ConjAction": [
+    "23a94887d95459f381c52042d096b9ed23d0d1fa71e35a67fe31150745dbb85d",
+    "8c48651d2a19839a7f7199d4c2fa5ba57d16de03d19568b59ed7441a9920f73b"
+  ],
+  "GroundTheory.LocalFields.LocalArtinBaseChange": [
+    "29a60fdc39c91aa15308b18f40bdd8fabd13a6907242916cdac98254bb638568",
+    "fc6c4a4a16700ecb6cbd0d4fa53a18d573d7aeffd3655d8c9f025ed7462e1c91"
+  ],
+  "GroundTheory.LocalFields.LocalArtinUniqueness": [
+    "8a026978855c3a5296431d0710456e9f94a652281cd40a39554af1f800292851",
+    "48c5e2592ab753e93217a26c66a2e5b5f157f6c444d57a69a9a8665af261f2c5"
+  ],
+  "GroundTheory.LocalFields.LocalArtinMap": [
+    "aa4ce85820510a1d33383abd68050ff72d89ff76c207e9d460df9f6ac238c099",
+    "f2513e235b35f3651b0dc0e1fa0612fd679a258fb30fcbdc1835c07645ad864b"
+  ],
+  "GroundTheory.LocalFields.MaximalAbelianExtension": [
+    "5dc31d4e966e59dea04ee3f9a6abbfa5bcde97f7e5ff27bbeb392ec75bbac9a0",
+    "581be19db27345d85245b1028f290d3b531ec532d7691e776d08a6f2831521ec"
+  ],
+  "GroundTheory.LocalFields.LocalReciprocityUniversal": [
+    "c703776e458c60a81af15c1610f06dd8d94d2be298797862190a84957b9ef28d",
+    "424cfc916a6e6b1f4fe9a3b6445744380ef634c392f90fb1d12311e10d9d286e"
+  ],
+  "GroundTheory.LocalFields.LocalReciprocityFinite": [
+    "c21224db471386ec64a3e07b9b02922485678addc2272fa2ca9ec1093ae18da7",
+    "c67459b01c0f725018c23d337bec9dc47b26d52540a759f96f360311e6ab1fee"
+  ],
+  "GroundTheory.LocalFields.LocalAxiom": [
+    "2847b63f7d51801a743c4434aa5005f6cbe0713004fb0b3a08a7eed6e1027587",
+    "5e3a1292550aeb5183de7a13769ce13c172015630bc6bc898628ee10ad79e4d9"
+  ],
+  "GroundTheory.LocalFields.LocalAxiomDictionary": [
+    "22b8dcd9d58ff75a76dd2b4c547e1cea365508ce564e44d77cec9c401c4c17e4",
+    "4291e4bef5f8a5761e877e3aa4831fafb2527c7c605aa164a18ce560c5039c18"
+  ],
+  "GroundTheory.LocalFields.LocalAxiomTransport": [
+    "ae1ae794385d2dd8dcd17ae629440645d809fe9e4f1070fea69f7c2808b8fa50",
+    "d58c25ccec8cad3775108155ecff5cce4c8faf62baf30d0155e5d63ad1fb1c59"
+  ],
+  "GroundTheory.LocalFields.SeparableClosureValuation": [
+    "21bccb6888afe13860911908a20854a07a439962f15efaf3e960ba6b289c922b",
+    "0c491525ee210accd00b322f3ead7325382f7644980753aef8da212d5a0f794a"
+  ],
+  "GroundTheory.LocalFields.LocalReciprocityLimitAbstract": [
+    "15c73a461377ca493c318e1adfe45271b64c382d0b21b704644cc5627fefdf6a",
+    "e0b50561c1cdfcc159fe0b0973d3a748ced10c413160e1fdd5e216e62d2887f3"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.ReciprocityAbelianizationRestrictReciprocityLimi": [
+    "fe3a4c002f0d81679094847ecb9f488a9fba32a4ebd1d6b0ad64b67401b861cd",
+    "7c770dcbd5996bc2685adc5d6b96356a7dbd9986b25ab05972bf47ce57514597"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.NormGroups": [
+    "e43af823fa4203e3c6ec3e25073c9ae641280fbcceb9b33204834a5b5e03c171",
+    "0f4778800fb2069e8c21f9e7317e50f820e8dd5c71cdc786b1d4996d9c5ca54e"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.Isomorphism": [
+    "5fa5ec871715db180e274268cbffed9109ad43a476e82318b2c13f7fd05b6e43",
+    "86d438c5236be5cab244fee0dd263d4defbf2d5356e41c4c7087076f977979a9"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.IsoPGroup": [
+    "22e910ed5e1a8f68aace4e108a5d08954a99decfbaaf5e1e5fa46a4c37b04f50",
+    "9756a86bade3d2df699772bde866b4504ae95c15dbd4fe9430ebac602cfe9f2a"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.IsoCyclic": [
+    "fc4af0b92291c01d446cfb23418a90b87b8a5018fc6918e0b9986bc56023fceb",
+    "b267e98d436f2bb01f45c6668f7cc18b563e82c699a8ea6aabe5e4b63f572c8a"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.ReciprocityMap": [
+    "76492927a7d5071621a56d83d1ff3ebe2ca7a92821e1c5963992c109b3b4ce8a",
+    "44842a1c90438e242473e6b9c73fe243281faab72c62685be5c4d109e011bc27"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.Multiplicative": [
+    "d08f7f17d76b4e9ee06377a78b4327e7a97d4940a9e106569f7337a5732c185d",
+    "6389b0e9d7b66a6e5fb669f774b2cc1df3a094c379e797b30e3cbe658ec76926"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.KeyLemma": [
+    "8a031723d4bf82c46c508cb6215cf77ff051aed9d74949243d591a4978e3818f",
+    "2183c3720e5ca8535ca7510d02af2c22542dca16d084feaaa72c4ceaf2f8d015"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.CoeNormEqProdSmulNorm": [
+    "8ed9a6fd848d03ace59e80e9e54b198a625432d94030d602c69ea9638a52f871",
+    "bb30d1a0c24cc96b7ef893b035119996f3617ad63c52d110fa03298cec563db0"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.NormFormula": [
+    "34651b51464a8a763e1d2a5037aa80e2d1350a143a41c056814cb6b908c3c139",
+    "4ff9cd8b06a163e9191766afcbfab928092184fd4865ab0c6816fdf0be10c363"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.Reciprocity": [
+    "5fa4cd541b99ab949147ee7f842d6fe16d5e01ae153dd5f4a49318ce51358613",
+    "e7902dcee2d86680923175af4879075de5619b4456a44edd047d542dda3a3adc"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.Unramified": [
+    "0074560b2033e6f208416d0fbefd85743631ab46971cbbfd8e315e1f88fb7144",
+    "39fd66c96a5c8ecf5b1218bace515ca3f40b1e73aba3063eeeb38cabfd4f3a5b"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.FunctorialityTransfer": [
+    "aa7d43b8bf0db2793772b09bb8606348a7e45cd00c8df27fdb2f522767e78e4d",
+    "76d8ead3fe42f8e388a09087bbb9c204c63cdd9f10d0772d4a0ebe5410c30983"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.FunctorialityNorm": [
+    "9edea2e6f1a0627114e924f24296de6b77b9d7888880f7b7634506dd2397cbe4",
+    "7fe7e0f81ad2573d447517f85536658603ceea2d4dbd0655aeb9ea45fda475cd"
+  ],
+  "GroundTheory.LocalFields.AbstractLocalReciprocity.Functoriality": [
+    "ed13a61da3b4a809eb0fe051e348d3431f96757b5dbbd39e0fdb5b9c08126793",
+    "abea46f21a246b95fc9ae6a5411a8014352de0ae5ccda969cbcc9eeb368992c2"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.TransferOfCompSubtype": [
+    "0748fa56f090385c3dd4d5aecdb84bb5fd0edf97552227ecdadc6cc18f2ecb08",
+    "bf3dcaccf7af4e3f7b96dddd5afac5ed6057f87ec0e0553ee23c25c37ee7ab83"
+  ],
+  "GroundTheory.LocalFields.Existence": [
+    "d83f50e8bba38d7f5536f9983f891627a9aa90d8f2c4addcaa140905afc477c1",
+    "a40fa9a40452b89060d469d71e1657c4482ebc0eb6bccebd1a40dfcf3a89ebed"
+  ],
+  "GroundTheory.LocalFields.ExistenceDictionary": [
+    "ab4d575eeb8188dd667551bfef3e92d504a3cb07a4b72aaea8a749bff1dad9f3",
+    "d1a0337c306806b32fe6a4bd49870a3979f4dc7bbc9b7130a28f0f4fac6e25d6"
+  ],
+  "GroundTheory.LocalFields.LubinTateReciprocity": [
+    "bbf228518f6fa98457079c35216e5b6f335eacd661dc92908c64ce75a6d17c3e",
+    "3bd25afb0706c1467851a2b269c12c78c579c219dcf367e213223d83df9a2a8d"
+  ],
+  "GroundTheory.LocalFields.LubinTateReciprocity.Descent": [
+    "9420d2534f6744a242f87cd71e877a4d808c9e43c0dbd9afc55722201b3975c8",
+    "50afbd96644fe2f7bc06bd77a104e50e6b592c04c51a84e7ce50c52411483c2d"
+  ],
+  "GroundTheory.LocalFields.LubinTateReciprocity.TwistedPoint": [
+    "e2ba9e7a469e8cf78aaa619d908ad0cd9b76e4f3ff94be864263c2f4805be124",
+    "cdabe48be2ab84a7adf380d88398358788e3bbd5991266409042525cbed44928"
+  ],
+  "GroundTheory.LocalFields.LubinTateReciprocity.RootEval": [
+    "b0edd8514720fcb494fd1b24ab369fc80a519a4d4ad86a13199e23ad0d2a1b3f",
+    "32894e08e6df214b0709f3a636a4e2c960a8c89ac132babc372fe08c38797b80"
+  ],
+  "GroundTheory.LocalFields.FormalGroups.OverUnramified": [
+    "df24acdba76a24938703f5f89129ffcf38f5f43dab528f37ba2818c50abec02a",
+    "1f55843c24df208b832439782e538f0d8849fbe09ce714cfe765fd22365fdd38"
+  ],
+  "GroundTheory.LocalFields.FormalGroups.FrobeniusTwist": [
+    "3be1424ea55d215777ca8fae9caee38401674bb9303dd2aa48d86001abf6e550",
+    "455926bb5e47376073137c74e3a11d70d751a8601dfa6e5a7946d95d271ed4a5"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.ExistsLimitOfApprox": [
+    "0658012deb7fee836f56dc6710cb5f7c83194b1374acbb420b29bbd4b182e457",
+    "781516a3809e3e6d32771af0afca96d6b7c16b09d17150618b915aec2da72330"
+  ],
+  "GroundTheory.LocalFields.FormalGroups.TwistedLift": [
+    "f2c17a44e82ba4ae4597c80430d7a6f343e1e9d326d3e64fa715f03af9e36dc0",
+    "5c4c9bf64c74e6114cfa9f7f1accbb9bc82a40f7766f1d645af1745464e53c18"
+  ],
+  "GroundTheory.LocalFields.FormalGroups.LubinTateGroup": [
+    "f0d6541320a1c41b863885258b4398027134c31153dec729235078839356a0e2",
+    "6b9aaee8d20218e5eccc84ba3a36041e783d8e1c90b4e57e9f791abb0630d325"
+  ],
+  "GroundTheory.LocalFields.FormalGroups.LubinTate": [
+    "1a47d2df413554f3056494d3846d121477dc12643d2681eb375faa59e60040a9",
+    "f6bfdc6588a10855accbf87541ca01ebb651ce3cdd2a6aa38b358b51f3e86416"
+  ],
+  "GroundTheory.LocalFields.FormalGroups.Basics": [
+    "bc1cf66bc338037812ed18b07200d8e679e5bfecdd85e4726303a1e40974357f",
+    "c73c9e900c808fcfa493245b678510b1b3a978c5673690ba19b868a83d40079b"
+  ],
+  "GroundTheory.LocalFields.FormalGroups.Inverse": [
+    "74ce6d2b67608ce3810b3f0524e02ca2a40cf9222c3719fd69665dd3a366e591",
+    "8fe5b12d7c27682ce176f0323248c44b3d9268c6c646bbca6af6b6764c1aee18"
+  ],
+  "GroundTheory.LocalFields.FormalGroups.Truncation": [
+    "be11e2b7ae345f6e0463ed24b98f0cfd9869ba2b227817603fe0633ed1435e48",
+    "c1f4988484306cc65e6a46e6553843fc3fd7936f9741a2924a087c8cf4b09925"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.ExistsUniqueFixedPoint": [
+    "76b02309e29963f8d772e741d76c58ef1c30814f2e1b4d2c09f76672d06153f1",
+    "7f7f95927a589d3a398ff2f299190d83c0ef4fadddce976e866b3f5991586d5b"
+  ],
+  "GroundTheory.LocalFields.LubinTateTorsion": [
+    "5b8a9c2b96cfe0bfe3e76dc706c4ced52b0b8a06f6e9c1ce7ca553af80edb58b",
+    "2acb0d5f75f7744b6b7dd6790c3417d5683343d682583f351b129ed4ed4644e4"
+  ],
+  "GroundTheory.LocalFields.LubinTatePoints": [
+    "016a756738d70db171df7641a29ce04df0803258ad5f174966ab2392ab23e6bd",
+    "8483c5c6b8c5a86d1998381a04429a6182220c398886e72936121fc00c8900a0"
+  ],
+  "GroundTheory.LocalFields.ExamplesLaurent": [
+    "41ad4fe69b13362aa91b960e0e53141fd836825c495951560a4d34add8939c5f",
+    "4ae5a55bae294f5299c2925718e0977460dc8a4c38cffe1ead1da49914d5005e"
+  ],
+  "GroundTheory.LocalFields.Examples": [
+    "1958bba6c58a5144d67f9b04a2236780ff721cbe50daae64f0457bb7de3bade7",
+    "b005cc2242fecc309f9e5c56e7e43bcd2b67cc2c7fa32d4bebf9e26668e96a6f"
+  ],
+  "GroundTheory.LocalFields.ExamplesTeichmuller": [
+    "6a2bd7839d29dd7f202b0a7d472a1ce273d05a91509b74d9cee96aabdca107be",
+    "e7d0594466c2290e3c62d06fb136b81e356c0c938224b8034bcddb22574093e8"
+  ],
+  "GroundTheory.LocalFields.CompletedUnramified": [
+    "d1ef67628ed70444c977907d0ed464eecc9937aca3f249165f0043acff8c8f6e",
+    "f56995732417fc995fd0996cf3e9dd676e876352c18d4c23cb0eaf1694060469"
+  ],
+  "GroundTheory.LocalFields.MaximalUnramifiedIntegers": [
+    "d83561b4a750a32c2d20ef156a4639b7a7db17fc4e617d654e756d453a8a8fc8",
+    "c6e5a95b2366eaeb92472efe1a21155eeaf665ffe2b12e5bb609434e7c93efbf"
+  ],
+  "GroundTheory.PowerSubgroups.CountableNeighbourhoods.UnitMulPowAdic": [
+    "5898060fb9a797456c0839d5396371a0767635ceafa37eabfcd18113baf3431c",
+    "51664114f41c61fffdf1e42de07560118f8949b3c30fbd4e97015327169eb1b6"
+  ],
+  "GroundTheory.LocalFields.LubinTateTower": [
+    "e415b84a55e092f98890aa995fb28faedc0dea724ed582ae5e80786e88081345",
+    "74872982077ab0d5b759d64def8daf6eeb120c5b18a26742bce6157bf8e6ab64"
+  ],
+  "GroundTheory.PowerSubgroups.CountableNeighbourhoods.DescentPowerSubgroups": [
+    "cbde72083a04795542cc204a4bbbba22d9e3c35ee1fb9a1d504b97d72a550c44",
+    "128d2cde9972214eaa56dc798a69efa92c946c4591a5bc17991d86506e8c4cf1"
+  ],
+  "GroundTheory.LocalFields.LubinTateLimit": [
+    "74d1e7d690f3272b0cbab2c336498e4e4f2beb38fbb55b562f98fdaf2134f34d",
+    "3a7251f3ed22aba423f17a5fe7c7970d913f30de3c90fee869f736adc2f88bc1"
+  ],
+  "GroundTheory.LocalFields.LubinTatePrimitive": [
+    "cd14c03fbff372fec58c0feb73bb22ded42a341506dd99b7b5716546e876b4bf",
+    "814abbfc9c18a2b3805b92f9730784b605e8cd3c102d39f67f7c300385eadf05"
+  ],
+  "GroundTheory.LocalFields.LubinTateTowerMaps": [
+    "608b4797c9adef3e3734ee05b688f05a4074e3826cd121dd8cfc67ad41bbb305",
+    "aa9b1e10889e2d2a5a64b132b7758cba41eb3c65304c9dc797bf2149b6dc7ed8"
+  ],
+  "GroundTheory.LocalFields.LubinTateLimitGalois": [
+    "b857ed7632fd369dbdcc12a074b28337d43fc5dd79f5bb90e3b79160979bc310",
+    "c05574ba9d2e14942eca675f773bd68b49fa54b980f3746678193ea641122ff3"
+  ],
+  "GroundTheory.LocalFields.LubinTateUnramified": [
+    "e7c1bcd8995ebbc83f1f5ae3dfae0cfc351345075ce9659799fb9efd762b1a14",
+    "c8b4130a59f047788c377a29acb9d4e9b9c2f762253f3149fac93e157d217548"
+  ],
+  "GroundTheory.LocalFields.KroneckerWeber": [
+    "aef34f7c7cefa6c31cfc99bcf1dcbc17d17a32042cf078ca4742fe67ca74e105",
+    "6cfe67eca253b5baea0baa1613c7c645f4094adbe09794184297d3b66ce34a33"
+  ],
+  "GroundTheory.LocalFields.PrincipalUnitsRank": [
+    "3673b5bbf4088411e3a6a0bdf35f77333313189bf64dfb3fb1271de3e1af7cd3",
+    "824af5f0c459f1abf7ebb65409c32d3e95ad74ec7fb46265233ff2f54bdc0444"
+  ],
+  "GroundTheory.LocalFields.PadicLogLinear": [
+    "032c9e502470360a85d70d90576771d94bc6ceb33399f91b1ad5cc7ae229efe3",
+    "31c770daef08d6369f1d246014a631f263545f5de37eb40f4cf0f02753767f04"
+  ],
+  "GroundTheory.LocalFields.PrincipalUnitsModule": [
+    "c82b0b336c815044fdf128e8eb8ee60bad5a1e38337e839eede3f8c043fd2e89",
+    "2f44d4cb47d5d14dd801ecefa8badf101a5037383b23f87e27ff6b41bd2b3641"
+  ],
+  "GroundTheory.LocalFields.PadicExp": [
+    "602463d2e1c8a47a0af62d3fec1c195a6aa0ffc1f6a302286d14263d11cffb34",
+    "fc5fed0a62484ca6ab315cabb1dbd3c6745098c896762fe0fe40973bc8afda5e"
+  ],
+  "GroundTheory.LocalFields.PadicLogHom": [
+    "7251da7d842726ceea1a8f03e787705edd7d57d81e93c260854385bcd66f8f88",
+    "542e57c97dc53297651c9e1352a7850f7a5e8cb1ad4728401fd32b9d07369dae"
+  ],
+  "GroundTheory.LocalFields.PadicLogSeries": [
+    "c35523c4c37e5565c294b36e182508790f9669a66d067c3be2f66382a7bf8e77",
+    "491510f23394aa0d7ee8b6419492da7a63cd95d3d291fe4b41d27e33547b9073"
+  ],
+  "GroundTheory.LocalFields.ExamplesCharZero": [
+    "afaf9fdbb2d1897f8dd6febd3352b8c90756609911f2fa05ea6a858855bfebd0",
+    "8bc6eef0d33fd1b085f07c899f4651074e9cb5ffd1e17bb1d8c26b1687e81240"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.CupSymbolSep": [
+    "1b9796967ec9d0aef471520e417eb0517c607364720dae448fde2e9fb572ef7f",
+    "70b34c446d0e54d53224ba7a6eaaf0f568ae012dd24a0c8cbe9dad259097c021"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalRestriction": [
+    "ec599dfb9d007c2988d424e5e9a4dcdabed89032ce375fa88842962906be009a",
+    "edd9e936c0a5ff1435840d00a88ee06bb94d7f07acbe50b8a3da80fb4e21b0b4"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.UnitsLevels": [
+    "c396edb19de17d8221dddfd5a9aa8807d8e74a5d27778d5289940c24e1ac5892",
+    "062ca8e93974368c9dfaab6b0f3ba67f3a914a32b40610696f0dc3a9adc6d9bd"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.Splitting": [
+    "fb93218e330d71893ba885c84672fba2ef85715253846f6b36587af08ff806fd",
+    "02764726ad4e911affb72d20b71eaaccf1b7098f68a71c53f015853ad3ccce91"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.ResLocal": [
+    "a31314e7fb61edc6ff76254115c912d77b913f9484ef76360102951956db1659",
+    "49fea5396896da8bfa26a72cc232c27fd545dec2e92f3eaeffc9ef75d5588b3c"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalResConj": [
+    "70840e871357071ca3c7e753b5cbc7cdcef9e49fd7ad31a9c0ad957dd387c812",
+    "09b7693f6022a46298ccbe12f33f1421b798b248ae2d96be0936adb63d14a0a8"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalResKill": [
+    "b59f2d18d77d4344af033f8002ade3cecc4712cb17ddd60b29996af95c38ba7e",
+    "c7400c5f56bc4f2a05b40c42f744d448a72ac6e5a96b59ca099cb1d3bcb67a4e"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.SumInvariants": [
+    "5b8e5634c24dce2c123d782264d899f49a883ecbf5e387bc1bcd887d4f349517",
+    "adcae4c531933e3abc66d99ee1fe6a364d8fb1fac90e81b4ca54d63fd748acc4"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.CupDecompositionGlobal": [
+    "31cc8ce23ca06762dbd823057e48f422250d9d673bb079ed0a0c9b2926ea99b4",
+    "7b6061545b8d24feeb794c1dd7c43225d2b452edbbe1c948a1730e570b99e1ec"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.CupDecomposition": [
+    "a69044c6af529b6fc18cf420607cbd29cd3e399d9f099f52aab77108660a7793",
+    "1f15cc9cc01bc4a4422466b3e15751c524b9ebe078587ad8c97ff676288e0907"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.CupLocal": [
+    "0c2361e5d69d1843257b5296b8016b06b5cca549737bac43f57e3fea467c11e3",
+    "5955972dc723992278febba8c46a646b9436c07d7f28fbc28a6e24a401ac299c"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.RealPlaces": [
+    "06a66170b8702a213dc1d12500bbf56e77e8add5e909d00ccf878b03c4de9cc6",
+    "c0f8c05fafb3cf5010e9915aa43b6ac4db271af7d9fa9ccdbe7ee6b772d443ab"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.SignsCup": [
+    "db993c8520d2ee2b4e05f5c5332e9472049386157240b29c4e6b2851636999f1",
+    "35eca396c4126c14f5467b13471a6ed6d65a2a96d9b0f8a996532449e2228912"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.ExtensionEmbeddingOfIsRealAlgebraMap": [
+    "5756bacb4c27b02144b973156bed1a9b8742755dbbe7e9636b466ece9aee803f",
+    "b75ccda11ebcdec0c29c1a22ea5b8e52db5b1d6674c275868ef013ef31f37c1d"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.SymbolBridgeCyclotomic": [
+    "94789cc15f3b5cd2b95b2c69c774553140393f576df7bc4d6f34cdc03606bf8c",
+    "09ad6426c3a1e727c23658e533b06b868c733fc74bd2fa5183c04b41f6cc041f"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.SymbolBridgeSum": [
+    "965ff1a1ad4511c089be1f01ef2deebe82028e896384e364affde2dc2f20fb56",
+    "f1cf865b0202a067ea42f1a3361d4c6104e924d0ac55f9088356482f337bd9a9"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.SymbolBridge": [
+    "8e8c174ff193e4a99e6a00841958f344ddab3ade626e99c7015a6514cb14d21b",
+    "aabdb6e729581c665966202aa154cb305c1c8798b2634bb034a233ce9b21d977"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalSymbol": [
+    "e931940548e313a74ed6326d5370eb8db9a4347b208492f4cafaa79753adc1a9",
+    "2dc395996729287ae9ea0612f7d9d795cfd92eba09be4b8f060450180d445abf"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.RangeIdeleNormLeKerIdeleSymbol": [
+    "6c80311346937c694489c21fe7919c3157a7f74ab4cdb10d7fec1c1f7d83d2ac",
+    "8b322d4f73cd7fb7375643f1cf72a9e973148192ee814388f57bad15c7c6dd4b"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.RangeFiniteLocalNormLeKerLocalSymbol": [
+    "421eeaf23e60303bcac4efc134df84b2a41d6aca08a5ead1234c409aba160fee",
+    "6e7a18f613e326ce7b97357165cf5d96f2b7d556abf6ed5f07cbf835aef86c58"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.Infinite": [
+    "11dfa471ea84454df4516f2dcce5d8bafb43095af3c7499611b18a96e8e8ca5d",
+    "78be96bfbd619c556e27875790238cc1b2287b97f1180fba00d1902ccda03f8c"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.AbstractUnique": [
+    "c90e565d2615868f909039049a2e3825eef0fd1d227d5a65549f6681d8bb5e49",
+    "31af3f7b22f27361c3cfde7134123d29ef8c376489cc8317d079ca1b1fa5cfaf"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.Abstract": [
+    "9b3ff24ee116808f9700b2917905f0473de2f610237b35d8e22527a54178cc08",
+    "f77ac88948977f4747181c80b61815e030d3c055b7deeb5bea7d8e9b8c6c47d0"
+  ],
+  "GroundTheory.GlobalFields.Adele.IdeleBasis": [
+    "f39cee032be21d4e178d587f6c1bfc0786198507b2fc75994c59f3f6ec5ebaf9",
+    "27a3f60e8b1a81608b7480710cf95ffdc7399f1e63e510d102036a867d812b07"
+  ],
+  "GroundTheory.GlobalFields.Adele.Topology": [
+    "3241831ce399844c6accdfa90abbf99c0dba831600f742b285b54c2c66a7dbcb",
+    "d5b104e4a586c8a631f40ec6afbe6b93c59366d5663fe3ab996e29817b5f2db8"
+  ],
+  "GroundTheory.GlobalFields.Adele.Approximation": [
+    "d08a149d63a6736e99c00c16338bf1d34df9a136b54fb784ad829586bba8140f",
+    "124ac60052e8c8553d38727dbbdd0a5159903a9a92d6f145293b0bb1fa795cb6"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.ExistsValuationSubLeOne": [
+    "5619958611e0ceb50889b9256a90fc0a30fe7b478cb2f14d8949c6b5490a8630",
+    "defeeca99502287823f79f2043501ed6c11d4da01b4928a909a3f14c79e24bc7"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.CyclotomicCompositum": [
+    "bcdae22dac2ae1ea0cf30d92f78d2aa2fdbec93e8839b015bf3f6879495ff83e",
+    "873c740ffaef842649d5f68b2e9d3c48a358805fcb23eee84fed4062fb59ee32"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.CyclotomicBase": [
+    "9d9a9da8b62f4429dafeda57e61a9861364b7a090ed4957232fbab7702c175d1",
+    "24ff6a158d3f8bdec634f1d66549af85eddca231a905728561276158044eaaad"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.Functorial": [
+    "81e6980d99d3ce9f63dac5cef2bdac260b683d39333bf037d1b3766a63d6314b",
+    "03f897010ca3a3e1c37cdc0bfe3e38caf7d1095e35c632278ad4b9b64a294da1"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.FunctorialFinite": [
+    "b22904237203fdb28b586844fd365ffa689e5a7c14ba7d74715375d1ca9d50d9",
+    "6d5521762b1a95a70c74b3898f0033283cd380165028791078c488bca6cdd17e"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.FunctorialLocal": [
+    "48fce7736bf14c8e604a974f58bbe1f2556c3760d57a239f4227cf5d72036c81",
+    "cf3ca0a10bbf6d476b586a78271fd72d092c017f1480ea5955a14d0e7fdd6ae2"
+  ],
+  "GroundTheory.LocalFields.LocalArtinAbstractField": [
+    "c481acaa04c6d8d0c61d8fda250a2458c57be77062dff7673af683c87a787dab",
+    "d1b02189d32e7d39e5011463e3c6b8b591d7d25ceacf0dcae7824f6353913a5e"
+  ],
+  "GroundTheory.LocalFields.LocalArtinTransport": [
+    "8c1e6fa759981b5e1cf15fd9bc29d1cfd4bc32f1425d677b087d61fb8d75b184",
+    "570afc5973596928fce62a93afd68326e73329fc6c9278e37b87b691f8c05f09"
+  ],
+  "GroundTheory.LocalFields.MainTheorem": [
+    "131d4e0d0611e77dd164db6c1948c5accaed643501b3d8e28790232798384d8a",
+    "fc360681748e4bbf463ea608e17e28bd9ca438f67b215c00dbb7e3f80ba8f322"
+  ],
+  "GroundTheory.LocalFields.LocalArtinCompletion": [
+    "bf8ea925a23397947ebfdc4e8f5a339e561656eada27f337b7f490837c593a0b",
+    "0503107bab35d5dff8dbfc7dc154b8295a01167edf09ff0db332a0ba3714a840"
+  ],
+  "GroundTheory.LocalFields.NormCorrespondence": [
+    "b04280f048a271967625efea7246aecb60d8cdf3d9daaacc0d9dc0096626d306",
+    "b90af10f0614ec247448a0bf4513d499d6270763484906811408c6a13f4475fb"
+  ],
+  "GroundTheory.LocalFields.OpenCompletion": [
+    "cfa55f9296a31d7733286c4ceb534b7f44ce45565e2914cf264bba208eb7421e",
+    "bfdb7f35893043315ce20ef4e490b3c18808cce752ca6735a4d43e5075bf5930"
+  ],
+  "GroundTheory.LocalFields.LocalArtinFunctoriality": [
+    "7eb81695c646d57aafc39a1e91194f4a90673a13fd9d0f76a6a017ea8535c4b8",
+    "a8eb78e85cc643afd2792bacdf60bfec116d3c884b8b6fc47bc211a8c7689cc0"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.FunctorialInfinite": [
+    "7531973f3585429346441dc7bbff165f0358df29335c753da72a66c12c73a8a7",
+    "3a6054d84c40bb84c68cf1440a9c8115102194f254befbfe062dd512205224df"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.RestrictNormalInfiniteLocalSymbol": [
+    "cb4db83d12df6634606f4ca7bfeb51edda3bb738d626a697a64b604787393f77",
+    "349f13d6864b6ab18a71365e4677700fb67398a299d22d7f1926b04300e717f1"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.Rational": [
+    "920de2cd517597f2048db94b76b10f455cda3a9edbdfa93106829e6c0b46b15c",
+    "f7fa9ce7e90e338f6fcd783da635cf5738f010d361f3587163dfddc5c7713eb9"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.RationalDiagonal": [
+    "ed13559b2620ff8f5e6d3b9a30b11ee54be692324282fa93f3565f8f4fed22c6",
+    "ca6f321c75787fdc68bf71000725f5bec9f2cbfd216c019b06ad45ac2790ef10"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.RationalLocal": [
+    "7b6771e8ce9e1ff1313e311e038bfa78218f3b1551cc2866784b6ae82d6b1f2b",
+    "aad65834e56b76776825d4ef27d70aa7807ae02915d938ddaba4269c112ee988"
+  ],
+  "GroundTheory.LocalFields.ExplicitQp": [
+    "09bdf29f4cb76ce0ba193999a6ba148edb40b5855b3ed499f9b18aa385bb1ab4",
+    "2cc98d1e82739e92e9a67aa3e34e6ded52449af4c456b963d180b0a31c80c7fc"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.Rational": [
+    "fb8f6c78f08a64f628d5cb6fd6b8bebe8441c2d3d48ddf5b89fc903ba2a4849b",
+    "05c6b4e8f65a865581e357955d334849b00682f26eea1d92a7e5bceefab4d1ea"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.RationalCyclotomic": [
+    "762e3ab58081f2abbc8df19733860a4a5abc480737dfd1c5445286a411f1e9cd",
+    "4d2480c13ef1fe7a544be6085c9fb30356876d7d2443d18eda9cf61ecbb88224"
+  ],
+  "GroundTheory.GlobalFields.CyclotomicCharacters.ProfinitePadic": [
+    "edd64e2de2a1b369f53f1847595ad1bc085c5d9e61ed1d935c15c47648572f13",
+    "bafd2f721a055ebf5944b3849fb4bdd4764495de98f2cea27a3796daf730e11c"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.ContinuousToZModPow": [
+    "07469037fb33e34d21e2b4d7d9811c69b5f1badd77e43b279d19331172faecd8",
+    "0b0ec1719b738a5d81f8532da5a8d6060655abf6d5a7d9f24661e8b8b44cfc8b"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.Surjective": [
+    "ec2ddd736a78d1bb353d9f4d27eabba6d8b98ccc0504cb0b4f23d8d00381e7bf",
+    "416db0e994192203149a1b53935f6f5bd9b5cd833151471c4274ab08e559bda2"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalDegrees": [
+    "a062f62fdd2252204f55acb3d43308cbbb045b8ebdca8bf68c5ab91924338455",
+    "3bdd3bbbd9e4f471068cd8b10d95c337e428c75597b9a5303116ada7b8f51e0c"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalDegrees.Layers": [
+    "ab80a27872495284d86f59c749380a546ebbd0f48722f7b41995e51a314399e6",
+    "341fc641d810887932a55076a2fb5a3c1335a29da9ef70258e3fe7409f970c0d"
+  ],
+  "GroundTheory.GlobalFields.CyclotomicCharacters.Degree": [
+    "b05f0f150cf4ff8e200cf7eba08f5efbca8dc934f41b6045caca1c771d016c8a",
+    "467c40869fa0fe91221f5aba68749256f0be21b5ee9524e096901dbe8a271b75"
+  ],
+  "GroundTheory.GlobalFields.CyclotomicCharacters.PadicUnitsLog": [
+    "0344569aca68e09aa61956d9d2cc359303724eecdef36c6cf145b857d684791c",
+    "daf8771e681fefc2b32be2a277776b8215def320dd3238aa63b047924f4c7dbb"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalDegrees.Decomposition": [
+    "bbbd9956f6f64899b132641c219b070083b8ca9e81839b62a9166379daba207b",
+    "3ce9980e5e62fa9e533284dceb7e64409de95b3124e88ad7a7cefa98332f7d86"
+  ],
+  "GroundTheory.GlobalFields.CyclotomicCharacters.DegreeDecomposition": [
+    "ef0e037b996d3de11f8230f7342ec28345cdaa22c7c5b6e6415ba1d6a2ac997a",
+    "4e6bd3292c18d4c096a73e3137d2cb0908c9e85bb4ebc7da94f3aa953fab9e82"
+  ],
+  "GroundTheory.GlobalFields.CyclotomicCharacters.ClosedSubgroups": [
+    "6f4be08749675c02017ab0d944a0c3719d93b05d2f59d667899dfd7de4f28155",
+    "d7e5212518d1a875dc62e0ea6ee26b0a322759eb843e879bf18adf117b495990"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BrauerSplitLayers": [
+    "09364e6757b9605147eefa20dbe29e7d4b4d85f48aeb97dba5125a7ee095ad57",
+    "8b4e812c5e12857b347e871ea6d3780a06c98db1bfd56a13562db4e48ae14412"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BrauerLocalVal": [
+    "eb3d9f842078e947986c916ea02fe4803a259a7c648fa99cdf473d99d3ff0887",
+    "0685a104251d2d68254b4c0a68326503c99259717eb57afc56b9f0b15dcac7b5"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BrauerOrd": [
+    "6a95dab9d671fa2ff8fc94a81c2d34ee58f9f02f1800ee5170618a3b20e9e648",
+    "78e14e772e16e91b6406621f6a34ae71dfb501c4f40104c3423ba8eab37e97f1"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.DivisorModule": [
+    "2aae667147cb5bc862960f83a697bf150df9392cf7dfd4e2839ad3b2573091f2",
+    "96934728b61b3c7b688817937c4ea0bc9c817311a29c7499f7a260e697fa1de7"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.MulDistribMulActionGalUnitsFiniteSubfield": [
+    "4ffe45fc1f1afed02a0a7ae6811d233a2690259942192e4a487aa6017f8676c7",
+    "6870575b8658b738a4b8495f61c61ad220912cdc569358385cc3322e8fc68b6c"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BrauerDivisor": [
+    "f6cabd8f6a83298204eda30db45e566ad2f0b96b390d7ccf879352d50f6daef5",
+    "e6a9315011510315f3e0807d8cf01acb53518fb62ff74880377e8ef66e119fea"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BrauerDivisorKummer": [
+    "3c4042961a9824280f5c92d5838113a40cabbe57ffffe9badd64649fb5a638cb",
+    "1e2c4f1c04d9ff7e4a469554df8a87ec71514a7ca59504452a48aa17492de736"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.MemMaxUnramifiedOutsideOfMemLevelOfField": [
+    "a8178a7229770365735d3aea1ed409f66f0fdc86cf53cb29ecab65dadcb6f113",
+    "3f45917bdf5caccb9d6e081310b8a5d8eb179765934989fbd65514c8479338d8"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BrauerDivisorPlaces": [
+    "f1a283e5aff745ed0315a5d335ee1fd035beaf431fdca2526ecd8e11b078d59e",
+    "8a7e1afe21c8bc57c550865c3ae67b902415085afe9e9c1c681c78d99cefd7b1"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.ExistsUnitsToIdelesEqOfIdelesSumInvEqZero": [
+    "be02e270ffee96529d035b82186b74c745b9c30037d35d0f63b4753848b39b82",
+    "cffbf5a56a988146486a202cc0911c4a1c766c5414711440d2597101fdd1e63c"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.ABHNPrep": [
+    "9dcb32232f3dab598e8457e72255319024e5c6373463bb842004b44e72e69644",
+    "0faa8a35192dba344d1f767beb8b18c449b0610f68f41ee12c34300526d48063"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.LocalDegreeGen": [
+    "17bea9d227c5769dd64e51f9867f667c467923917ff59b743e0a1da6222ff0dc",
+    "d41368705fa93f896cf3efb068e5fe14fda4804e52d4b7e9e8fb46c454ea0872"
+  ],
+  "GroundTheory.GlobalFields.SplittingFromInequality.Decomposition": [
+    "c955041f89a7d8566b013f4dbc04d108486447e010fede6414583c5ac22a267b",
+    "7d24786ecb8a1d21c1ae36942c12193da91482f19545de27ed3e3f9e77efc2ee"
+  ],
+  "GroundTheory.GlobalFields.SplittingFromInequality.Galois": [
+    "4084c56e9abc7425eabb0ea913f3f0069b7cdfbaf3b02b143d87d3e7898cafc3",
+    "cbe47fba69f656476ddf64e47f9c6bd047ab7ab5ab60277cd09af114f69dd04c"
+  ],
+  "GroundTheory.GlobalFields.CompletionAtPlace.Inertia": [
+    "12cd7e9a66a33cb0ff6d190b53a9b4867b3d634c5e19f489f0729ca8e2971c9f",
+    "a8271acbb0d9cd2e673102b19aee4bbdf4cee65bb283d9df5f53f6ca7b7dda9a"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.ClassSplit": [
+    "6a476eb60eeb24674953e7edae5b22f689ea1ae25b9824441021a188f499b4fd",
+    "fa30052147be37ff5a95f1f8b6d5055484817702c393c474fb076e79eba784bd"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleRestriction.ExistsInfIdelesLocalResIdelesResFieldEqZeroOfInf": [
+    "d36362eecb4d788d8e5440db5d6fb50e1c773b3bfedf35e94badf8a23663c916",
+    "c3cefe4f92c20f679974900264c0fb82564224529e630cfaa63c0def516c2bb2"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleRestriction.Components": [
+    "ae05374830bf6975dda957bd786b1d75b03964849175d6dc2c2f2f0846f6ebcf",
+    "936e83808deaee8b1b8e704ac45a66606a8bbac36626d30d2ed3b67fad85c49a"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleRestriction": [
+    "8015dc2530a1435b995566bc11c9e7b6c2c0e7eaa6327e485d9f68c8f0b8e8ab",
+    "52b67367fd8565022ba54d6b955a3a0b656a663f7bef47eb0548fb5b60475396"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleRestriction.IsDiscreteRepResGlobalDecompLimitRep": [
+    "9c06ad6476ff76ae1c0de8fb9909e083d71dda8ddf863dfee3b402f0cefe96c9",
+    "3f583762b0d7d5559fb538e9d2f3577180da7f1935bfa63f90711f61b160611b"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseChangeMackey": [
+    "0f1510b2adc3729048386c9d79a61b7b8d4fb7388ff497f936ded0d96414e97d",
+    "94b26546d44e085d1ff8c37fc1a29d208df74e1f8a0b0aee8834871b65262e36"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseChangeDefs": [
+    "877fab8c32dc924cf231f342fddbb770e870bf32e1fc7248349aeb06e61d13c3",
+    "214dbb3825ee84b340f2a33d3f8a3a4e25d71c701c7c91149c8875369cf7117e"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseChangePlaces": [
+    "1b1445e2acadc2398fe28d22cb5b2560a06d1d72ce4b64f165bca73d4b86e02d",
+    "eb4b04efa73036c2c3dc661dee1afd746bc463b766f943733e07a1dad623c50b"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalTateDuality.TensorHomDualRepRootsOfUnityIsoCartierPairing": [
+    "14725a30679a3c69024c5682b89940d96d0d29558aefd4d28aa89205b5dcddae",
+    "971ff0aa39abf41734ad436491bb891542f567a1baf1c4cdf14919ab9af1d99c"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalTateDuality.MainDefs": [
+    "cad61499c5eb9b4890e8e0a1c139a6ef56236cdab9bd39ff1df5493ec4677257",
+    "e609fcd314f3bf716c718c9fae3f4691025e8d31ce3e15794bc92324fd54602c"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalTateDuality.EqZeroOfForallCupPairingZmodMulEqZeroLeft": [
+    "d66789a9aa61610b1315c51cade8ad9defcadcb48f37ecff2368932e45d00ef0",
+    "85dfd518d9f85a9cb50c99474b0ef4cb62b507051943071a278ac580414a332b"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalTateDuality.KummerCup": [
+    "48aaf09959f7a22fd48d3db5b6dca98e97f9ae3742fba64c6b923bf95851e117",
+    "3f8bc140997492624c39bb4dbef6fede3d153379929a5faa51b7cd40139e52df"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalTateDuality.InjectiveCohomologyMapKummerSeqOpenFTwo": [
+    "ada7d106939ee755b78ef5d152d0c1ac7b1d606f06e4203e8604df4665fdb970",
+    "4ce05a5825d9050f9dc5dc2082fe06ff04f0130f503538bce5562c055e7fedd4"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalTateDuality.Bockstein": [
+    "52be5106b593b8cfcff13e1a7815b94442a5cbfae85d0dc7ef31398fbb8534a5",
+    "dab2fe134557c941e95b21081640af731d5f2cb722edf8b2ef43b455914edbdd"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalTateDuality.NormCharacters": [
+    "56eadb5ff031fbc60b47c3a8be6fec4c2ca88c37c7ea53745cc05e4292285326",
+    "63c7a7f4939e3b86e358b9fcf969ccac3b3a8f60166b72f0628b2c4d9204d1ed"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.FiniteVanishing": [
+    "b9c876550844928d480b9485f20bd362252db941a3ec8d43b41bebe96ecf1fea",
+    "71307f770a05aa809f9ac9f1302027bd701a7dc9526074946de833b99fc7fe28"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.FiniteVanishing.Vanishing": [
+    "f799cd67dd30b5cfd49bcab00811a14ed52c627d13e7108e7b0115baab3299f7",
+    "3108400aa73446b4306ae56f70e1471132298ded83f05cd72b4f3879bf9b25b4"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.FiniteVanishing.KummerOpen": [
+    "bd750dbdc089740ef0fb7a3e3ce22d4e43c998347e0e360b63a6ddca6ffb192f",
+    "3967be7a6ea6c3d2ea7a4d1a02c5a6f0858cbf942447dfb7bcf35f6a8b9bdd52"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.FiniteVanishing.Devissage": [
+    "21750753177da7f9443b13bad3d75c167dcfd63835087a0afa0189dfa18f2a03",
+    "5d911867ced02264e3d5cb5d85e72ad3da321645d7c25e8a594bd8cdd0f5114d"
+  ],
+  "GroundTheory.ProfiniteCohomology.EulerChar": [
+    "240aad14f8fc9eba9ef1a809c75962159b6615379d3873306480c0b05e3c9b9a",
+    "c7acaacbd054d235fb1ed8cfabb82d8a73336ff5512bcb12d0771fd45bf6cd10"
+  ],
+  "GroundTheory.ProfiniteCohomology.EulerCharDefs": [
+    "7ac68a0227e217f446501d7a2677860cde596de274f83686e7ae333457eb861f",
+    "25a56fe79df4747d4be76d7f4233c8cc0a2e84bb1ad6268590c3b3d514806e52"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalEulerCharacteristic.AdditiveSnake": [
+    "6b5d9722322c787b1013bfa61c44a4f4864d4036939f655bc1790b2bc593934b",
+    "42277d3608bb3fac6fef701e8e375852b97633cad6ed1bf3efb2e5f4e78ebee0"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalEulerCharacteristic.AdditiveDefs": [
+    "15fea463872edf20ce43b628fd39b0cf7c904c89795eec0eeb8f179ca6f507b8",
+    "8c79271115a825e51009479c97d4adf59203937c87866621fe10b4a7bc2abadd"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.FiniteVanishing.Trivial": [
+    "54944d4eb31d779418e07dc4d9ebfc91d845c2d72cbd4f8819e5afb3bdaec1e9",
+    "47c985634a9cad26afa227fbffa41d6e09648ac4a2b1e9977aaa77363376d32b"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.FiniteVanishing.FormationThree": [
+    "5fcda7106199073354675fb4165b289f049e7586e5e815d660ac9ccae276005a",
+    "6c9cd6e2a91f4a8be7de563bc5fcadde0813ab15d7f6ccc2fdcce8e88a7a4ff0"
+  ],
+  "GroundTheory.ProfiniteCohomology.LocalClassFormation.FiniteVanishing.TateThree": [
+    "e8e4c519c445fbb56942c4e4f73e04bfa9eb9a2b5eb0721af8fcbf15ea1df0d8",
+    "8ae8ab1aa7e3e07e238e30cbeb04557213b52939720d210ce52012a9caad1fde"
+  ],
+  "GroundTheory.TateCohomology.TateTheorem": [
+    "edc3ef2268082d923dc50a37cbdb6143acb51c625e385fbe973f15a6b269659d",
+    "52d19c751c54da10ae561920e741496dd1e3b821b6f713634c89062760b6b7a8"
+  ],
+  "GroundTheory.TateCohomology.SplittingCohTrivial": [
+    "b34a5e3767a81523f77cca13ccb70c4959a57060131a8d2c4e15f4f17a7eb777",
+    "8c5a2bca323899563b230f10536c058c159b8f34f3a1497bd74e9395d043d485"
+  ],
+  "GroundTheory.TateCohomology.SplittingModule": [
+    "3b93df4e02f58cf5e44a4fc6b04c11d130ccfe48c6c5e60addbecbee19c356bc",
+    "691fa9c4e6d775ac2193d3d42297b7eaa01c695a710c33bf83f1860565daffc5"
+  ],
+  "GroundTheory.TateCohomology.PullbackExtension": [
+    "d0972be3dd088344c2401ed966dfc1e08987f9182b31f6bf974429b0a05cb240",
+    "8cff051eae0912ff2461497f09bce10536b763ff575c6ccc6d1724b60615dbe6"
+  ],
+  "GroundTheory.TateCohomology.AugmentationSES": [
+    "9775d8e4db90df6f1c5251a49db5150b1e118fed081f8f89f13e06dd7a070a52",
+    "63397c6eadfa67414924af9b94e3cefe130ea94f069f0076fe0945042b73f084"
+  ],
+  "GroundTheory.TateCohomology.TateConnecting": [
+    "dffa7d3b2733272ba645c9d14828aa7425c0bf55ed7286985015bcdd170dbcf2",
+    "6b3ced72a4cf13c68a1dfbee60719d9e8f99a75747058805d203d617fcc34abf"
+  ],
+  "GroundTheory.TateCohomology.CupConnecting": [
+    "b3c90393b1b8e10025a847438bf255f39fc3465aa61bc89ed66339dca5115645",
+    "281abb777acb51e58f4f8b2068e671f56387d763de4139820e303a590d3e742c"
+  ],
+  "GroundTheory.TateCohomology.AugTrivial": [
+    "4d7a1fb65c1e35e5f045c9d5a4aaf09e0b0643b2220b80eb534f17bbf303d24d",
+    "502a70745059b052b2715c35c9b671e0ac5445c70fb1c7e14371e76de5d20cd3"
+  ],
+  "GroundTheory.TateCohomology.CohTrivialBasic": [
+    "dbfa5062dc082f4aa1dfc67d50dfaea2b501c586babeb446fc3031ea14299416",
+    "941635a83aebdcea3d69cfecaee16ed39cf87fad640227af43919b55fadc3ae6"
+  ],
+  "GroundTheory.TateCohomology.CohTrivial": [
+    "c56c01a1e1bd2712a267e31ae8b7e66d859f46c47664a3abfbf29fd6a735871d",
+    "0301c198ac0819d9734d14edf66fdb23d55072f8c879304a248e50c64645cdf8"
+  ],
+  "GroundTheory.TateCohomology.CohTrivialPGroup": [
+    "bf90872ec57197ef5b5cd934d3fd7918110df0868bdc358a29ae101f118b0165",
+    "97827db29d2964464a287c5ee59d84388dba32fcf579d29e3abe338ba047e227"
+  ],
+  "GroundTheory.TateCohomology.PGroupCohTrivialInt": [
+    "239e7eb3a5bc76340fe086c41fa11ea16fc1eba7bf32be2a39a0ea81257a951b",
+    "1c80e4dc27f74b011e6faf5894b24b69814dc257e67349c6843fd807220ef83f"
+  ],
+  "GroundTheory.TateCohomology.PGroupCohTrivial": [
+    "189fc4bd8a422901ec700857cc7a0022dbdfd2eac5b7da274f2cee9959e4c9cc",
+    "b7b9df53dae21718723fba0faaa7b1020b2b04548d23f2630a22a0aa8f920b34"
+  ],
+  "GroundTheory.TateCohomology.PGroupFree": [
+    "aa0d972827b9b209a986a2b9e18ee0e6379b89a673ef16edc111dccbe1a754b2",
+    "105369f1f335098411041de62dab0155991f83fcd531db43244aa6f1ea1123b6"
+  ],
+  "GroundTheory.TateCohomology.TateAddEquivAbelianizationTateClass": [
+    "04dfb1fd1f7e16e7f975c658f7f372f0adeb14f0652c2a1f931f7e255ff22e90",
+    "f96952a4d3c786b392c13c1745bbb6188f35ba9b52a6a812874dc8440badda66"
+  ],
+  "GroundTheory.TateCohomology.PGroupFixed": [
+    "fdec9e082fdec325ffcc97c7104c2ee8ad76db88e912327ac10b00e34aef3a49",
+    "d57debe0b508f0a350d43d1ed358f407fac59d8a03cc44cd91e0a794341b96b8"
+  ],
+  "GroundTheory.TateCohomology.TateGroupIso": [
+    "c1f7afee2646a22a4cd2c1c0cc923f67519c703985da1af9869c1cfcc853b5a9",
+    "636df59ba99d7d0c3a0df2adb92285816ed7cb4c08b379099b669b60d86ac4bf"
+  ],
+  "GroundTheory.TateCohomology.TateDeltaZero": [
+    "471aee8ed2d08c181def64e25a9b3fa16bc2479e10e11350e3f0334895e5191f",
+    "7a6571a71ea4f44db05fde8fd1424ef4c5542cc01d1dc1483b1fee4c41151fd8"
+  ],
+  "GroundTheory.TateCohomology.TateSubgroupMaps": [
+    "d27797c2be475db33e4171bde00d9d22f1a83bd1e83ed8dffbccbeb5c6cab1cb",
+    "ac8ff76b17b4965895fbc1d4eb0ed9866ad34403b7fd37801dd0020d367f7e72"
+  ],
+  "GroundTheory.TateCohomology.TateUnique": [
+    "66fe2f51dd827497497193bef62601e60ca5fe656ac31c5ab762cd570f9702b9",
+    "103f287aaa745f63742050a4a8e6e3c972e9deeffe1574c3a1c9e78cc4f4e9b9"
+  ],
+  "GroundTheory.TateCohomology.TateTransport": [
+    "de3bc4b17b63059bac84543a434b64ddca3916af58722323e2542023d6793470",
+    "63757568c2ecfa5c7213642685c06113cbeaed6ab16be88885e17db14bacff1f"
+  ],
+  "GroundTheory.TateCohomology.ResCoresZero": [
+    "a7e04dbb0d2d56c3ab5f3d882e5380ea972faf89e0a8ea6369684943c85f4403",
+    "a1fb3ef7be86cb503b5d462f0dd176243bb622bee3432cbe9d56a3a38a8f1734"
+  ],
+  "GroundTheory.ProfiniteCohomology.CohomologicalDimension.Subgroup": [
+    "05866081385f27d4db82580a75b3a8adcc81d56c760571c54f055c34f11a324e",
+    "b6664e16f1888bab2eb960e6695994fb058b259b8eeb3fca1420041a68f833e1"
+  ],
+  "GroundTheory.ProfiniteCohomology.CohomologicalDimension.Closed": [
+    "b952bf279484b4bdab2a18a72ed90632eed813fd1c7e8b52f601a11d18278e72",
+    "abff05c66f4b53f7d51398f349f4f2d6a8adc25a0332f44422fee690fc837749"
+  ],
+  "GroundTheory.ProfiniteCohomology.CohomologicalDimension.CdpOpenSubgroupLe": [
+    "7c2b7cff8fe7132aa8e05331d31d21b68fe8008e1524cdc2e71e0ad28fe8c66a",
+    "61ead1aa9d1dc4e9cb1feeb0d30f81b730ee27669689dd6291678b1c481ac5f8"
+  ],
+  "GroundTheory.ProfiniteCohomology.CohomologicalDimension.NotDvdSuperIndexBotOfIsProPGroup": [
+    "27f0853364b9811a8d1ddb6c3c2744a3afc33a8c387649f46a5b87084a77d3ea",
+    "d6d3b825800e95525312db5e30c457abf78cbfc6dada082863dc8828825be8ac"
+  ],
+  "GroundTheory.ProfiniteCohomology.OfNatRelIndexSupAntitone": [
+    "e4c400fce6e0a4df85ad4c138143b1789050c7ed08cb2b752b209159c410f080",
+    "9909b7bc8efe43073ed0bb60eec6e8140b5fff6ddd8d302dd9d9feed0236dc37"
+  ],
+  "GroundTheory.ProfiniteCohomology.Supernatural": [
+    "5522fd6fe6c43fe97d7575eaea9b1735f45a864b5ea76c4ee4106e2484f47115",
+    "81e35a5ef771f0ef98d4d21ccaa48beb4bac2d3439caab5056d62d310cb93235"
+  ],
+  "GroundTheory.ProfiniteCohomology.IsProPGroupSubgroupIffIsPGroupMap": [
+    "c308a66bffd87c01bd2dda083b1f495b05155071a7d5e4612226f9c4a8ddcf9a",
+    "57d53ef95639293d87a2c018da75510a4cfb6b240f87a403533c01c39139dda6"
+  ],
+  "GroundTheory.ProfiniteCohomology.NotDvdSuperIndexIffMap": [
+    "61301a3f7eb973c5294ab26df01ea7cfea29b9d9e433055ad7d6c3e69644605a",
+    "7dcce7a191bf7c04a9b1aaf8364d30d3165fdb4178fb7d2de6e61eadc3658d39"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoincareDuality": [
+    "99eed69157364e7e72a93f2bf696aebebe8e35e67323b64e7820c0e0faabbe1c",
+    "7cb405023bc508a7d01ba261aafb6af87dde9c73b4aa2599947065e3ebc9414d"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.Dimension": [
+    "5de8d525326e369b1e06bc830f13e64648f958afed3e02e480fe75994ab58255",
+    "807ad7ca9204087fe1c2a7158c437594ef2122a3e346548ea6b27294c20d6796"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.DimensionKummer": [
+    "031e7112be69e0c6a233f08719122cc4fea38add102a1cd7dd21f1e5abc6e6af",
+    "9b15f0712dfd82aa5d839d67c39385033020e6197de4cdd6e48b43d7a1d27a25"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.ExistsNsmulEqLocalPrimaryKernel": [
+    "ae42a1b74509723dcbed43f602d07ee8e42c2f228f590f5f864ff08b8e75530b",
+    "07c4a55f0e7659811cbf9f9f783f8dc20ffa9888933242a941b5649f36a5f469"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.FiniteSetOfNsmulEqZeroQZ": [
+    "faf29052b9c3fb008e2be21a706cb5da35b9def80c08dfe513ea55771c9698fa",
+    "5d76ef98ce5a1898923bcf5dfa00500dff08014e359a81607f0629f09f1a4063"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.DimensionSylow": [
+    "223beea1e545c0c8a7f602075694807c3b1174b6eb2f9a1294464dab4b4a2d1c",
+    "9b61c1cb730c5ff4619625b35cc267cfde625f2f400737e5a24a2878a1db5cbe"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.SurjectiveOfInjectiveOfInjective": [
+    "37c90c95f2fd327c3c30220f239cf8950d6ae048fee2385e626e205af908399b",
+    "d98bf1c273b3b1542c049c86153ce54d255605429756f167ef0bb150f26baad8"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.CohomologyMapAlongInvariantsGsKernelMorCompGsBra": [
+    "d73bd795ba7cc69bb426129dba56aae3bd2463f8533febc2343328b15a2e3d4b",
+    "fd032186d8525f23beb418a8fb3ec55c20cee92032397ecbf6118f8a8ee10f96"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.ExistsCoprimeSmulCohomologyTwoGsKernel": [
+    "f303596f99a46f6f0a14eb35e6d70556c7ffbfc39efa311fa38665c40f1f9544",
+    "76cafe98ad9f855b1ded626192b4d8700281ae0ec33e23619c23e0913f701b1f"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.EqZeroOfCohomologyInflThreeEqZero": [
+    "ff2f99dec0faaea85a15a4c6fc6165e99707f9f6f263ef372445f4eae3ec70ed",
+    "7bf32b6efce871f361166fec45f51fdd679a9f8b564fb6017e441629f149d427"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation": [
+    "1258bdaab8b9e16c75157b13459b7aeff14d441c3522f8c43c955c18b7de2194",
+    "516782c4362c8a91ff050be1f75a31c3d25f0bdcfe83ffcd3579bcbf43610f33"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.ClassFormationGlobal": [
+    "a2aa9f2f874ee02b246b2b38a31c54c9c0211c23a52a42b3fa5d0851b06dc562",
+    "ab78b5ff454cfa57ee3d2240a39fee67ee2e21849d4df55921baffb97100e811"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.OpenSubgroups": [
+    "de1a134619b0caced0b07b86cb8ac9311d126542c509cb2f83f91be84f98b9e2",
+    "241c1f17ee23744376fd6853f6e86d33abcf54fbbfef5c71dc88db62aaad39e1"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleInvariants": [
+    "dfbc52eab1c785c2abb329440d011816dbdee72ef70a00bc2d8bef5f9141ccd7",
+    "15c02cff5a8e03d9a4394ecdf58df950fd3044820ec5f2956c7b55bf2d839890"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleInvariants.LocalInf": [
+    "25dd2356e04d6187af10c58a187424be50cccc37fe63b5b880300c073041a517",
+    "b96f91a9578c1e6c354f1d6b70ba9b3d00c57bac28d68b8aaf33728de82a741b"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleInvariants.BrauerInvZOfIsSepClosureIdelesLocalResIdelesResF": [
+    "a0f47b48ffac815b29f8d3fcf8a08cb99556cd2d084756e8a576ccc2b6e64d98",
+    "268e58009cf81a67fc3e4f1532535a8d10d2a9674d458904420dec034a86f231"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleInvariants.Transport": [
+    "6155a629311def320f97c9139ea53c764b131fc7b7776f33b84660c2607d0768",
+    "f81902393bb06bc39c2921fe512940158d4e3f3789b069f8c5ae43eabcd30ff9"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.IdeleLimits.SubsingletonCohomologyThreeInfiniteDecomposition": [
+    "2680ae71fd6439730763106502376ddb40d6024318b163e1257cc408cc7608ce",
+    "2fc0a97725d2fb79767bf001344f1ec40301d62cbc1f2cde1d8cb9021713f095"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.DivisorModuleSupport": [
+    "c080879b8cb0e0ff3a8b8c98f46971d34bb43a708a37e384b91a8cab7252727b",
+    "2d6bf943bfb3a9a4a6e0ff9d6f7fa77655c53c15f25e775044a6a06783c9ebb4"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BrauerFrob": [
+    "4cac7a629dc7677a69cc6baf8e56ecb84125fb59a3111cf883734b20c15d9bb1",
+    "0ac6dc01342c4889eb367446a8d8ecebdf55dc0f71dae92e3d63c3ee5f843b8d"
+  ],
+  "GroundTheory.LocalFields.TameExtension": [
+    "da73a2ad2966016a74cc50862f417ec755452a43d04eb3254e5ae3659f5ca518",
+    "3a5e63a74cfac3e930275e2d3e5ab86f8c4de636997262cde4ad9b31b802a508"
+  ],
+  "GroundTheory.LocalFields.RamificationTameStructure": [
+    "546564fc8742eaee01f6530501152b7de4131c39479d84a5be2b85883ecbd2ad",
+    "b635ed70391461765d005c45cc203d7caf4a5c3ef514b659daf0d427b0f32373"
+  ],
+  "GroundTheory.LocalFields.RamificationTame": [
+    "d655714b4480325a6347675053341a68b3f1530618616e8bd531afd5fae5c015",
+    "8af48efa5204c4309cd89ae4761e69583443a1fb6858b182f7a0a4ec6b5efa16"
+  ],
+  "GroundTheory.LocalFields.UnramifiedHensel": [
+    "f744700a4435279721484e93d7910ba1a3b17e580fe7e8d2831896208f289a06",
+    "676d8bc08c15bab7317111b8e6cab860236d4ad3fa7de59e894754345ae75df0"
+  ],
+  "GroundTheory.LocalFields.Unramified": [
+    "6e9b6ca290ba688082ebbef2bcf596ad5f47375c97ab6366698a575b86a33266",
+    "c315f571c2982bc066880f5469e5731d563a1592186e7555f9527db240d888e5"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.FiniteOpen": [
+    "ae924b463de5bdeb6835bcd8e0b753b2c79a49d1a02f43ae69d9124578ca0bfc",
+    "6aab1733001cdc06cfee6d2b7c8c8ce449e1407aa189a15612c36c4c0460e379"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseChange": [
+    "ae5f2857a818958dd0436759da278b858197d66eea66f0092f67d0742ab43872",
+    "983d757052e2138b64f84c82d8050a4c45e3ec492b0ce7b5deb2f10a323c289f"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseChangeModules": [
+    "cac6206b2cd33570b0e328dd83169d00cfead72ddc5a72894ab3cbe594c7be5b",
+    "f0ddf3b4cd0d62e6b55e6b2af7ccb777f3480d5662a6707a77bc8a3ba55a86a4"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.FiniteCompact": [
+    "b331b9d0c8f517c7c1d4e7df9e246634b56de203f3153ffd9fe7ccd2562b9f08",
+    "f641b7df44d6cdffb70c177968b3575abbfea4680c237d940f7ca204edc99611"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.Finite": [
+    "8f60d70933aed6e27e40b47bf1164e437fddc22c6e5e3e7c6a21e3949f190fe1",
+    "88a9ae9bdb481ffd8b95c6d5f768d21c216c6c3527ed3354e4c15b5fd8f090e1"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.FiniteRoots": [
+    "b8b86d620000d8a0ba32a3b9cc4b5333cd25ffe3bad1d1148aa4b503391a5f54",
+    "a5253c05f3158013f9b458e9ad0d411d9300b4f17c6a32b42e5bae89d7bac2f7"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.SPicFinite": [
+    "2d8709e318bce57c9728a9fdd1b20d78534d8fd265efe6a5dcdc9a0d4cb55785",
+    "650c43420405325cda1fc26b4ce74f778ca0c3ccb6643cff18ef13b1e29b6972"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.FiniteCohomologyOfTrivialOfCyclic": [
+    "72dd9bb8744dc8087adddcd854bbeea66885dd3ee4d6a706f616fef474788b4f",
+    "7679bface16e7f59d6f635c3511db4521700433c651be0d33dcbc03aa94ce8b3"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.CyclicTrivialInductionRing": [
+    "31c6b41d58cc81c4bb3d1aa4ef223b9212c7438fbd77ca3849d7b54ca57bc43d",
+    "ade2f91d5827bd278506409d91cc8e145710e66b8aa9a81e13dfeebc9aeae470"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.HomologyFiniteShortExact": [
+    "b98e44dfd0091bcab0340f160821a7404decc88cb0895e04baef9ec022d861a9",
+    "ccaac5effc5b67f5f22881f20f78488deb63149d019010c0d0986ee9e2251b0c"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.CochainInjectiveExact": [
+    "81deb362b5e669fdecb451da616b0c2b26598ae7d263fa33940176147e151559",
+    "64da146e36c6066824b6437afde70e264011dcdb841f6041d12e8edba1d1dfc0"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseMain": [
+    "bda42da14606859ca1f97dc4eef112344447d012e8c0f9f6694b0cc4709d4542",
+    "da02955ef34d2cf3590526b8e494c95007ea165611f5d853f6c85aa28d1bfbb9"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BijectiveGsLocalInvRootsOfPlaces": [
+    "f6afb00362411da829bbc660b5a2b4af809b36b90b32672da5a3eca969bd6b9d",
+    "26b33ab94a9ded2d300e339f85498f04e8575f70b87886a46b2706341019403e"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseLevel": [
+    "115ca4084175fc11d27408e33592fd73f5e59ac4b28fb2b084958dc9b7b37859",
+    "c20f6573f2ac281ebbb846f9adf2b4059bb40ce0a215da1a82ba156e40cf0a7a"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BijectiveGsCompactZmodDualityMap": [
+    "8d105f52f5658999903a1ebb65229b5ff750f0a7f6031721201a1c9237248838",
+    "1f00e7c9147be25c60484403b832c24277cc9430f95524257279594f16bb6c91"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseInv": [
+    "d4092cb4bf514e7dec54efc589040a5a72f9927eed93e3bfaf4161b45463c585",
+    "0e1d9604c5ab11e0a6548b4d5e9e80f5f4005943f4804d2a538c66b35426a59c"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseLocal": [
+    "538cc68e0858964edf9f68bf4e85be0c1c173272ce2806b67ab25f28c5bd1ae3",
+    "84bdb3aba3b51c356c599e2aa98ea2461e064087d41bd54c27ed27aba79f6a63"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseFormal": [
+    "a1d59151b970d4a0cccff8a2c94e8904b10d1007e5305ca9d32cff6948fa0c8d",
+    "200e0cea52b80168a37c486c32ec36d74346c3c5a9ce039343bdfd0003f67f79"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseLocalDual": [
+    "1ed6fd623f3290a6702da6cd2ee2866e90f3b8451b3347ceded2eb23d22c52be",
+    "66333621e99d173ae801987524da1f7cf4809c92a92b19b1a3c3302800c6917a"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseSwap": [
+    "94321d60bc22402494d14f74167f25bb5e9c8dc3017f45d95a161781910d6eea",
+    "1b76a422752c18091e3ef47ed4a00e849c1f25b4388a0fb7ba076c2363f738e3"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseReverse": [
+    "ee00c38eb4a7d1f836b4a2844f220ef7cf00bb7c3bd45346f67e96da66d8adb1",
+    "302c49c1a2dfb96ca22662330b7c948679fe75a5ad4f662f4610f8f18affa4c1"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseTransportGS": [
+    "390a71bb5d0570e1d396123697ca7d4faace947fc6fe5209737d7ee7392fc3a8",
+    "a11fc2da72dc5aa1a8593e5142f3e9939a030faaf3ebd2055a7b9ce2ad5fd23d"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseTransport": [
+    "da8a7c6be8b649ded88887ef5eaf35976cb11233812df084e01e14f7449529f5",
+    "7ed2e61f19542a24c737fb3c6e943e1f19dd9b6d03477fe702e78f388294a823"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseFixed": [
+    "9b955ae3fd26d667c62caf8819ea01993f59bf5ad60d95c78153656d490abc4b",
+    "27c4fbb3b801a730f1434eaf6dde0b2c2d3c0bad362e5e78369e5755428b6853"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseInputs": [
+    "f653267fb420d056e27a1bfe19b1f6780da348d4dd6ed233c39f2b4a3f89b361",
+    "4d5d3e326e5381f807171d230842a220d19e7663cf65facf2fd8ad5e1eff4acb"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseCores": [
+    "4334315cafa29c564aa7c6a1854b97304a592ce5b41788e4a1f20ffc427da23f",
+    "081884e5e00ea94464aba7c5e2b488ba193ef474b1f3b2fab0ebb7c813eed9ae"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BasePairing": [
+    "a0226cbd6aab7d126697d7c41e7b6a1866f444693910c60f2f26bc01c7f536c3",
+    "a50eba0f0f5caddb486ed7b602bc106bc2a40f5dce43f37e911d49c30843c0d6"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.ZmodToQZGsCompactInvLocalToCompactEqLocalInvU": [
+    "5f8877e46c3e589a3777bf0fc91c4f8407be2ce89eb2c30b704a2910cd987b67",
+    "2110d331c83856423d6b5b45ff7dc6753b1b63b738f90fd26e6187dcabd51c48"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.GsRootsToUnitsCompactComparisonCup": [
+    "4e5da113fbae052197d636a34f4cd2ec7ec2e237c365a40693ab9891fbf270a4",
+    "7f9ee17552e45f5f1342b2af4b0cdbc3ab9130649041079a896ec06493db542d"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseCupFormula": [
+    "97ba740e919afb68297d412f8ca41631768100f633781b1997f8ce441fba9f18",
+    "8d759c8662299049bfc37abbe40d396f5bc1c7d5de38f95db01255a6855aceff"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.MkFiniteEmbeddingGlobalUniformizer": [
+    "e7f3e2e5ad83b5772cff0441fc5b16cadfc12187196b39c993bc525d379b1642",
+    "5e5b91e4086bdca8484e0856eef8f41d6849c62af1f0408d202ea092c49ecd37"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.IsDiscreteRepResIntRepTrivGs": [
+    "0e47bcf5cd67c2bc02d655051fd3686e4710fe8fee476c7a919d9cdcfc6416ef",
+    "2e81c431b875f199bb3014a56dff1bcf687f2178c37cf46a2d2019de7ff6f8ef"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseCupLocal": [
+    "d4416950463127b58add425b5be9b2dc8765e66901b0f89d80894bd9d65870e6",
+    "30dff7fb2a135ad007db04faf6d31dba8ef8887c69578e75e81e378c82097817"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseKummerDefs": [
+    "febcb0d15ad3597d4ce0fe2a52ced6d3141b0c9dd64f33afac568b89769a6bee",
+    "b5efce9d720c3e71605c3ec64c56c8b3df6a69bfd09261e5e4abb36487c0c15d"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.ClassFieldGSLocal": [
+    "b81bd7d4f0f6ce3d51831baf6f08604bae49e9828fa1d183a4848d1d6f534a34",
+    "69e3fe9358900ba4c49296d5635280cc60dcb1a252f19c7f29112c112d98b4ce"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.ClassFieldGSFull": [
+    "d245e1afd0eeca14acfe10f628242cc100ea203acc55bcdeb88194d0afed1e52",
+    "d87404a30168d31fd2a21ba660ed3fed9932880d5ca82acc93b91ef08a1d4560"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.ClassFieldGS": [
+    "0919816a8b1ebb955cfa3f1f706e4b719a2cf275ee453bc55ec424b1007e4c5f",
+    "314b42c2fa6d56b80dce818864236ac16a5cb758651902da10b3a4fe95231108"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.ClassFieldGSUnram": [
+    "bbb573457dc95bc9e0b705e94c9aab72118a452eca5afc150606f98bf75d4b61",
+    "88ca00e7be7cf0a201fd61092cb6a9d15f0c6ac27c3a19c1d628b586d620d4e6"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.ClassFieldGSDefs": [
+    "fa3a453befadeed7daf9b024b9a37c166135fc6b5b70ba453354e0d2af99abf5",
+    "b2215b461ec32d592928eb940e48e9a472324accacb47c90813c788b062ec94f"
+  ],
+  "GroundTheory.GlobalFields.ClassFieldConsequences.CongruenceSubgroupLeStandardOpenSubgroup": [
+    "69171b825dd530572a222b8444744d5c9bfa7b2538dd57565b575ded0752bfd5",
+    "15862bc3916acc3745d37e79ad510445a5dcfe563fe4d382b060ae5a3d3248ab"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.HeckeCharRayClass": [
+    "26e128284ce7860bbd69a4e3dc8bab211220c012760e70fade937841900ddca9",
+    "38c90fe8b020c1cb60a564c531f74155550b8c90209d9f161c67f6a2be513bd4"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.HeckeChar": [
+    "a8f3d3def7fd99dbb3c37ac605e0694837087cffb156e21889744fb01528f19b",
+    "a702344e6bdd3111bcc13fdefbdd7dd49d650d4c7a8b400ea14d279e9cb73096"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.ConductorIdeal": [
+    "e4e37c6b919e3624eb773a2e868896ef34c1edf4228a2c9f2fa3d2f463aff4ad",
+    "8156db274e95a14ad1fff7c6ec4d48245e8b72c4f86c78ea9d5f32a774b370e0"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.Conductor": [
+    "a783615fecced0302e7832be8f25a36525a513e5418422c35b9e6a71f7c7be04",
+    "fdf9a6c529fb59f222b61bcebaee0dc9c4cee0f8c1cfd8a7a888d0f396bdf3c5"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.LocalConductor": [
+    "1ae3de288a2ff585f3d5b8d57c566ce6fe3cbfd0a8cef88579e40acfe2ef5c37",
+    "9b85958a58a36221b436606c226e6ba03ee2de111ce3c3e92800911dd4dbc0c1"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.NoSmallSubgroups": [
+    "6ba05d2c9de5c67749fcfbbfe32163bb5fae4cae622adb4fd893481f947a8da5",
+    "6319e9b3b4b99b2c08ddfbe3f95acd6418745b4b31c9eb2652a52d25eb2da3d0"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.ArchCharsUnitary": [
+    "07eab07357ec3fca6c5927c52f9514ec6ee1a1898385f129da21f89d7a672df5",
+    "130bcf39eb863bc13c82db8c723ed3c5fb64514fad3ed8c972bec8343da5d9cf"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.ArchChars": [
+    "209de9fd12226f3907cc7f5cdc2ec972fa13db43acee5099f1ad719b5bcc219f",
+    "2aa3ed186aa5b18371ddccc13a48840db21632488eef3a301157787227466901"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.ArchCharsUnits": [
+    "123cd23ebb01fd1cc62f844b5d9cf65f135c5bbfbc61ee0136cdb65542cee5ba",
+    "abb33678da9ca69ee302b2325c7aced68e1919ee71b0b37c59984279bcc98474"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.UnitBound": [
+    "76a581192d798da84000553fc65af1a040481157359e1a64071a03e2682e4d05",
+    "7ad129e6da5a6f4c638b51444e6dc27e8d9a746fa146d32da2cc7ac99164b03a"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.IdeleNorms": [
+    "c3c4299496b4db89261c42bf2a602a08973563247bb87a76e20724d6977a9b38",
+    "6fbffb69a5d5b15c260767d0cc12b155cfcd6d67a96ea6cdd9cc02ced3f9cdc5"
+  ],
+  "GroundTheory.GlobalFields.Adele.Compact": [
+    "8fadb9279758906d40dd448973e61c03b848b0690f745b3807db769fb6e631c2",
+    "12ac92018f7858e221683e7081d1a3b600495c3e021c515eedf1cc2113846b39"
+  ],
+  "GroundTheory.GlobalFields.Adele.Discrete": [
+    "c928882e9d4a46dc16320872990b6ed20eefccc6a655c143a8eb13029e062306",
+    "52b76501857e90abea6474d95e4c740600bb6784590e534a2f349ce32ab8e2c0"
+  ],
+  "GroundTheory.GlobalFields.Adele.IntegersLattice": [
+    "2425c46191a2a5717bace2c546fc6e5881e6bd2dc49f82991d40365a6c07dc76",
+    "c76646bf20a397f889d76db081fe796321b99018ddb032e32430f2487e4776ee"
+  ],
+  "GroundTheory.GlobalFields.ClassFieldConsequences.Conductor": [
+    "64363d668d0bc2818fee0884223f033417e46b0e4fb01e452f3f4bbe7e2c1bb5",
+    "233a951abf28a93abcfbc661d3897a556c16f4750722ec5d7ee9cb1276d3e478"
+  ],
+  "GroundTheory.GlobalFields.ClassFieldConsequences.ConductorLocal": [
+    "813e2bdfe6cd980dac4ae1d30339143f336a4a0369189c01a19f0fe6440a7356",
+    "5de3b4f6d9475769bddd396439e68de428cfa9130d422cfc84aad5624cfe02a8"
+  ],
+  "GroundTheory.GlobalFields.ClassFieldConsequences.RayClassField": [
+    "abcbe42d6fbce8592bca8656ad8e1c11677e07a013f8c84a17578d15b396dc0e",
+    "46d4d044101eec9278286f5bf294194bc3674a14ff038c472839f47793827728"
+  ],
+  "GroundTheory.GlobalFields.ClassFieldConsequences.RayClassFieldLocal": [
+    "a56df878d2ddb0a279cd898068281dd1f98367cdac339a251de15de671e576b7",
+    "3eed6f1b17fea2ff96fd4d42939bf6e662116f3e9b8a1e09944a055f25c823d9"
+  ],
+  "GroundTheory.GlobalFields.GlobalReciprocity.Frobenius": [
+    "acb5b7b5d0dbfab27d48afb94f85d8c42e22f839f594f3f453292aa32015b1fd",
+    "ce7b1f02dec4c9ce362a363b7b4720a52830a50afff3483f83360d3e72618e51"
+  ],
+  "GroundTheory.GlobalFields.GlobalReciprocity.LocalSurjective": [
+    "dcdd69659bd8b2f538bb93fe6b9960811d83c3c41b00e282e4db9315ddbf6a61",
+    "597f85d925c4ef289004c73f43fe5ebe29663d15a5679315b58b58df54af69c7"
+  ],
+  "GroundTheory.GlobalFields.ClassFieldConsequences.IdealRayClass": [
+    "081c26dee6cd70650e4956063f71dd290446eaad097ec922c9af59da02659a8c",
+    "aaec434a4d0b22ad1d8dcf83285b9476de22c8b21989b76b9269a6b6fa4f25dd"
+  ],
+  "GroundTheory.GlobalFields.ClassFieldConsequences.RayClass": [
+    "c04c11c33e4e2a9cd33c33e12b42e430e8be153b5e05be63da11336b6014cc8d",
+    "82fcf4eddb28221ebc2915b1a0f935b9334021efecdfc94a2cc6a379fae8e908"
+  ],
+  "GroundTheory.GlobalFields.ClassFieldConsequences.OpenSubgroup": [
+    "f6983695aece5ca8bce1f6e47610cdb5f073098000a708dc1e4d54f5780d6305",
+    "b0aeaf2c0a15fcc6a0a720366a9ae14e016432ef2b351bbe0fefa9ca61e7b1c8"
+  ],
+  "GroundTheory.GlobalFields.ExistenceTheorem.ExistsIsAbelianGaloisRangeIdeleClassNormEqOfFini": [
+    "196a1e8721d5e7f0fda3d378ff6365e0880f8b76e5ab5f8a1f4dde46597394c8",
+    "c501fff935509ba5fe66adc6a5ea5f90efe6510ff4c5a862968e2a933904810e"
+  ],
+  "GroundTheory.GlobalFields.ExistenceTheorem.Kummer": [
+    "140ec38643bc2d196ffe92d3857465ac5932eedd723b3d5591e143c2bc71cacb",
+    "94380e298853c36e8e196b735462414db6621abfc8ee64238ed7876c6b61dea2"
+  ],
+  "GroundTheory.GlobalFields.ExistenceTheorem.KummerNorm": [
+    "23822b0930134de7607ac571d244863754940585e61b05d17c921dc33d5cde66",
+    "e1794972c57e13fb4907709ca8ee7105ecdb00530fcc81749f176c78b69a0857"
+  ],
+  "GroundTheory.GlobalFields.GlobalReciprocity.General": [
+    "90dad5af9deb5dfcfba779fe7ecbc2e95ac34b25bfed332f8077919b547bd666",
+    "db2c9dd36254397f701be9129be94c78541ec999c2895f47bb4565d876b0b212"
+  ],
+  "GroundTheory.GlobalFields.GlobalReciprocity.RangeDiagonalLeKerIdeleSymbol": [
+    "03f669e0f7ceaa39437534597d6fdf75fda4c4f1d5ffb9eedd497dfabec9c8e1",
+    "cc54ba58a45e71bd259d7e2f84fc6d36eb7cdcecfb76a630010980706ccfb8f5"
+  ],
+  "GroundTheory.GlobalFields.GlobalReciprocity.FinitePlaces": [
+    "1999cdff84ff03320d405ea2b1ccd754f051ea23bad9cee722a08bd321ff838d",
+    "1a3c4f72c942f5946809eb8b6201dfbc6da2e97e6c349f0b9ee8c8c329242a76"
+  ],
+  "GroundTheory.GlobalFields.GlobalReciprocity.Layers": [
+    "9e4c52730bfb6a9bd5240fcade331406eea79c22570cc532af0cac552570067c",
+    "e35b3394d43060a6ad465a423243ba3889c3aa34cb662b679869c905999a8d8b"
+  ],
+  "GroundTheory.GlobalFields.GlobalReciprocity.InfKerDegreeLeOfLeSupZhatField": [
+    "4e28947ab3a54e41cacf4e50f1d4dab4f0ccaa11c89d29a84904e7f4cddc951a",
+    "a301af9c25c3fbc180aafa5302560e4b03696c47d83270fd91168da6a54465ce"
+  ],
+  "GroundTheory.GlobalFields.IdeleClassGroup.Theory": [
+    "a298950ea9f1b3db055442e3519597e98fb1ce44670ff15a0225ca16233b5b95",
+    "6dd254b273caa095b6ab3091af8cce30be5509e2c3b9f6a71a4049e8c7579609"
+  ],
+  "GroundTheory.GlobalFields.IdeleClassGroup.NatCardTateOfIsCyclic": [
+    "e0dfb7cf9892f53fa050954bb87295e35f74644377416154df4d08f7c17e38bd",
+    "99c944ab951d8653e1b3066fbc15fe9ca8b4f12660bc74e73c27447aa78945d6"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.Cyclotomic": [
+    "986782f065ee0fee1796335087e3113402da31fea3752673f04c63c73d96c6d9",
+    "4545cc41b2ac1f34fd2a8e16c5711394cca0348452e62e2a7c0fb2be64f713f0"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.CyclotomicImage": [
+    "c009990bab4eee75e41c5e88014a280791c3b4b5afad5270a0a017e13f4c4213",
+    "18194bfae62bbd9f830c8263f94f866c75b0205934445c1f2e238becb48fef16"
+  ],
+  "GroundTheory.GlobalFields.IdeleGroups.NormOneCompact": [
+    "2c792623d9e06ddd89f31707d70b400350f05e9f53768212092ef279122d7f29",
+    "ff2660ac69c99ecde37a2a39448f9811ba46a0374a7ac3f3024b4584fbaa44e4"
+  ],
+  "GroundTheory.GlobalFields.NormResidueSymbol.RationalContinuous": [
+    "459d5f03c655741dbaaa95abd70a02b2c79e435a1de03c9edf87fbf8abce3fc0",
+    "9fe5965e13e020a108f0b88b2ac8da52e316729c15d16b93051308bdd9b37e7f"
+  ],
+  "GroundTheory.GlobalFields.GlobalReciprocity.NormSquare": [
+    "b395c3a11321bbb803b49e4d4c9eebbcd17fe07259702a35fa5a7f1bb0a218be",
+    "99423a7da278f95b2693f995ab470161dbab98bf4828a23f496680d651050cb7"
+  ],
+  "GroundTheory.GlobalFields.GlobalReciprocity.DegreeLift": [
+    "2b816f468d62060ca6989c0b49881bf7a568232f5f20c453cdb55c444ec80c18",
+    "49edc9db618ae21621f96a352e45c6fa46a49ac4f4dd90f95af04432c00de764"
+  ],
+  "GroundTheory.GlobalFields.GlobalReciprocity.PrimesAbove": [
+    "8b72af72daa4261471234bc41426030884ea8b32173574e79863812ac84e1b6b",
+    "558bcdfa73788963021582a2e1fe2796160a586f889c57b03f88c02918c16d99"
+  ],
+  "GroundTheory.PowerSubgroups.CountableNeighbourhoods.PowInvariant": [
+    "d6de39f235cfce0afbbb034c2f86f7d5f2e1d73601aa4b56f9d6964f3ddb365b",
+    "38293d00918c9408f6b44abbc6c2f7471d3c0a92f06b5b665634dc046ad7c65a"
+  ],
+  "GroundTheory.GlobalFields.GlobalReciprocity.RealPlaces": [
+    "ac4f508843b94df31d550444a76e4bba7201082e6b161436418bbdb43adb17a1",
+    "a64671844844aa29fa854e3a38d3ccb9129b1f5df4bfd9f7bf31b53652caee09"
+  ],
+  "GroundTheory.GlobalFields.GlobalReciprocity.RealPlacesQuadratic": [
+    "984a737fe085dc26f68580f78e6cdfdcb107da0d369a95c9fb42394b52647736",
+    "c536a154dbc851021810c6d982501b4e6a44ca97570978e4d471c3ffbd6029d7"
+  ],
+  "GroundTheory.GlobalFields.PowerSubgroupIndex.Existence": [
+    "b520233d1a5948cefec7209103cad2083ecd621f6a830d2261c55610f5cd2df3",
+    "5ff1e1201fe9d643c30c631795f72090d58568924d81aab867afa6698f2191ff"
+  ],
+  "GroundTheory.GlobalFields.ExistenceTheorem.NormLimitation": [
+    "11765e014bce20df9cc3c22e617ca029c4920228ee73ff33d29856be61e50e69",
+    "9d9a5ea8f287b43568a6330db3c54420f7f36b8d1b3356171c18990c1352b29a"
+  ],
+  "GroundTheory.GlobalFields.GlobalArtinMap.ArtinMap": [
+    "9e5b2df08c2aa06eb006b7fdb3dc76f6a0f2c108ff0758065fdabfbcac8797c5",
+    "2e02ec48d2cf3698831bc262813d3153e1a57c14e5bcd6e6e11b44d2b4d520e8"
+  ],
+  "GroundTheory.GlobalFields.GlobalArtinMap.Kernel": [
+    "b9460570b8a0734a0768f9188d805f8ee2830157e7507b88de28cd0d7b2c2dc3",
+    "8eb6636923110bb9daad2017e0c4399c5f9cadc2f21c0d4c0da6c85ecf5e742a"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.ClassFieldGSPresentation": [
+    "0cf61892985890a658de0c50eb38c014087839d6ceec1a077b1e2da24653a65b",
+    "1e8f6b309b706648094990f863fbc2f6ab4dec9c47d918374962bab0610b48ea"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.ChebotarevAbelian": [
+    "4d30691a132303ccf4c342677fc0048dd9fcc4b0be0a998ba6e0258986cfabd5",
+    "302871941ba275f2878eabae72a4a7cf3415e613812793e35aed69cbaff94f99"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.RayClassDensity": [
+    "33c7996b90174a3b21f09baa2a4aa1f7363267b833ea5d867e8fc1b64b905fb7",
+    "1c6e3ab68073ce574faa22f797742f8699706f910e52f7c9275ab3d5fdbb2ef3"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.PrimeSumBounded": [
+    "a3a76f8c026dcc868da8e490a8fae8343a1bbef3b37dc77aa0bcc9d5393457c3",
+    "89cadba7da71ba9ca837378406c7ba1f9d6e096130493e14aaabfc1235383d64"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.Nonvanishing": [
+    "16fae96c121c1d1ccb86d14f38cad0e699b311257ce7bb3af6db532f2a4203b0",
+    "9346dfa22353668586753ae786c2767baea276cb7a5dfba7deea1947f6aaf949"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.NonvanishingLandau": [
+    "09cecdc73b3b1e776559e50ecd14719a332ebf1acf87ba5e3f8a8dcf41ac635e",
+    "70773369cdcd6839452cc34f0a988ebcde0ef7d13d5da4f0855b8c928098369b"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.NonvanishingPrimes": [
+    "515ebbc00159f735d799499397cdf1146c957586465e01fb4ef2c64396d68231",
+    "bcf45fa93e42480c91ebe6d5188a0144fbc36863b354ee6647e1cc47c55692d0"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.DedekindZetaContinuation": [
+    "e90210e8e4e44d5c995ce74fcef806663b7996707f3d622d203ed6b6e16140db",
+    "8674b303e9c4af92c93bafd7e95dbf1af0d5faf0e2a75f61fd07b62f0e84acf9"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.DedekindContinuation": [
+    "392ec668720499d7cd1f672ef2d32890e981f90dd771aa0a080cab761b11ec51",
+    "8814da5d339ed806235bde89dd4048d148d41abffe9aca497652c4a18cffcd8a"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.HeckeTheorem": [
+    "72b1a93c64cc307d070454699dc5ad9821fd762c0cd3220e8c8fa5b85ed6066a",
+    "9b403230b3cf2e0476a7d2c0a58c4d09d31fa42d9fd439ec8cdb81f79f7099db"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.HeckeTheoremFE": [
+    "2aa01187e9524961a88ca6edf68919521efeec96b44ba3e2b4d0e0679208a269",
+    "d2d7a05a44875b52cafac3743e97b4ada5dfbc0c7430aeb5b478bd0040ce5be6"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.HeckeTheoremTrivial": [
+    "19bf564b401e43c938e7fb50677bd1b9c2f259ada6b4878e1e4a5873cd71b939",
+    "732353d32d8d71403a298fd660ed7d2b2c70c5cedb0168099b35e49424682591"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.HeckeTheoremConj": [
+    "6fcf98c6e60a6d49f23ddddde6abfb2b8c93bbf9d086283e57ca73dead974262",
+    "74b7ceabe49e3b4d8c66dfd7ab877856ad886884ff70f05844498007aac5301b"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.HeckeTheoremScaling": [
+    "323e561e14c1df2a6ee4f4c5b93f41e8dace8c020ba5d24bc6a7cc40f894c237",
+    "3b1780b82e19d147ed41d3479d96adc9c1ddef3a866877237cc683e32df41462"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.TateMainUnique": [
+    "6a5c319c6a1642a4a5a35b17da00eea187f457c55560486faa1ffd606ebdb362",
+    "3873c68d8bf7a278786437e87e5bb3737af01472821e6104ebf32a0659cb234a"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.TateMain": [
+    "2393fa3f7cb2cec951ab5d70f2e3d66373d6d77b6e349f27ac2f9e06f6bcbd9f",
+    "54a6f15f46b5f54edcde4c0f121219e45571dbd90b4e43695d23bf143ee31833"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.TateThetaDecay": [
+    "cf0e6a357c9fc00efd36049c3ef1e979b464abbcc48d971f4df500589e117450",
+    "de415c706642d5e1cf04bfdd481d578586b9f11cb6e1cccc634e748c448b3f6a"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.TateTheta": [
+    "67d2055b0f1fbe151957aea61fe7273e12bc4ef3bddcf93170e465d25e891049",
+    "3c1b7f0fee9804fdc848e610d409677719580569b391aea88611f73bd326925d"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.GlobalZetaSplit": [
+    "f6d3fb44a0ad9e4534cd6931c6ba5cb15ccf4595cba03e864597e4f91fcf6ea4",
+    "54dadafb2538fee8d9601da3a22a19c5ecd29c3be62b75f79634b36185ff5a49"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.GlobalZeta": [
+    "a2c21ea0f36d35705df95cba0bd0659e37556690fe94192eb05f40b8ef7c3528",
+    "d85979877ac98c387fc15c4805cf5c3b395f1439abe6c35023873744a95b62a4"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.GlobalZetaFinite": [
+    "ac57aafd37859fd268fee346dde99fb3ad676979dec02c34c33e4f3eb7a1118c",
+    "bc21968cec14019c3e34c2212d6c2c854e56e115776b871c81d1cef930c416a7"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.IdeleMeasureCosets": [
+    "f7dc5fce0b61906de40e6aad45193e40d8d5a3aef9c224c00fae636e04674672",
+    "be0b52d460d42cdf973ec1c84cdd18eac7252cea92c0c595084172ac9b9d17de"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.IdeleMeasure": [
+    "fd4cd07ef8b0e26e1b3df263bd91632aa88b62cd04100def5c6cdaad3c05d366",
+    "3e19b2db360853979090e424f5d56a76432ebcbde6661f67f79dce87f42acc9b"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.AdeleMeasurable": [
+    "215c9ecd0433968a7dfafa4ef494dcbca5db9812cc3c35bf98ba60e9eae67170",
+    "7e67b937e41d2fba94b829351df9a88ba9eabf6989af223b1b20f74a8ebdfdbc"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.HeckeLFunction": [
+    "e551c3d57e1e8ca1541d17838261b1b14452b86d13a55b3e62b4cf458cca9c8e",
+    "46a0a37d711337727f188666ea8b11175cc28b3f2c470d6e646de2f66d840cac"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.SummableAbsNormRpowInv": [
+    "eab51f06a9ba186277cfd115b998cbe5528022bf7556fd890841be45a0e41db9",
+    "fd4d3feae9f053003a0de514ce70ea4e8328a0312acc36b915a66555d7d61dda"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.SchwartzBruhatFinite": [
+    "7ca4beea26f6c16704920c95735ad4ae42f3d148915b2ac4dac1525bbefc8b5a",
+    "6129839564e17246d021e46f224ebb8dcec24e5218e65b8c45010a9d504b24f1"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.SchwartzBruhatDual": [
+    "b26853f134c46f2cffcfc584d79a49500cc21347a96001c03c93db9098267def",
+    "2df85ad4c46f851cd65aaea0a8b84c9f9797f7fb191be4d473f530a0070dd593"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.AdeleIdealMeasure": [
+    "db71c0d89ce7fed0cee838bed50a859558de2b3a033e892ff52d3b34d1004b43",
+    "2c646c76923def314a81bad25f09ffe0874181eca3c8512135e252d1507e7d30"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.AdeleMeasure": [
+    "c67e439228e8e4e3033aad6d975f0d2e6ee1d9da725fa2c83a8d1d3f30612c74",
+    "670cf20c3385b992d6e834c2a7ae5e44d2efcc717346b169ba046bef11d8539a"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.TraceFourier": [
+    "462bc65e1fd64c9854721c7f0c67e7bfa9503b928a12e70935309755b00b4fb4",
+    "e8f9959a71f9fc8aa384bf12c24cf95c555602bf5dc4e938cde44f843d0908f0"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.TracePairing": [
+    "3943f5db0e3f3b90e1fb42b7941b3e8e7c64b1cffda43528a5cac665a5665490",
+    "797905bb7d302bccbc68957bf1c5273cf34754f7a168c3009a7aeef26213b4c5"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.FiniteAdeleScaling": [
+    "a52dfc3aaa9b30bb93f0f4de1f6517dbbeb63f7a4fcdd0800ac99686826712f2",
+    "68fac15276a09329ed6fd3dac3bc0489c5205bccfaef251d0fdf52f45e6d5803"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.AdeleScaling": [
+    "5bf7de443a83f107f02f221a0abfb166f14b72f10cb1bb97045187aa34dca570",
+    "3445bcb2d0f8ae577a7375f3c072a984099da1f5eea71d36b5ac52dad0c43adf"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.AdelicCharDual": [
+    "a1ef9534b64329d4d48bfd5c6400239b8ebf9dfeda3075cc78bf9aae7394b923",
+    "bf95defdff5d477336c5ca89daec505637b20771697a5a7e44c252b17ea2e479"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.AdelicCharLocal": [
+    "6dbc62bc50c9a5ddaad5ef8aff42839ea360d619b33f50a10d97ec376e260470",
+    "c58ccfef66b57a488fbdec6690f2210d5fdae4fd2124dcf2dbac29f6fdd38c7a"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.AdelicChar": [
+    "341d703d8df81a13e95fc2f346392ef873ac88047f18b0400b525268c21b7ad8",
+    "a750bf10910991afa0ce2ba4317060d14575d166746ae1d0890b2a5dc5b2f93f"
+  ],
+  "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.InfiniteTraceAlgebraMap": [
+    "734465b694238615715c4c3be145a07ce92116b727a3ea77b1208be9c688a467",
+    "1b26b6e2817e41d329db6e0e8b7288ff8db93d52763b21a04433d082a40adbce"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.TraceDualLattice": [
+    "f41c4d68e3bf6128c68607ccd2eec84ed019af33255c10c05e106ba02be175a9",
+    "063e479ca7eb91315520c97a98f0e1d649760d2db09237722cd434774de59170"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.GlobalZetaInfinite": [
+    "022feafde50d843691475cd17ab8494ad2b0e39d005966ccd02e514b591bc114",
+    "25965db53fdfb285ab088c0e5fbc2a47a2a380562d735327f18fe2b8d067ed34"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.SchwartzBruhat": [
+    "194c225753ea977e808731bd90bcaf57efbb7095649fe63e47c47bda9cf27166",
+    "a037ff6e9d623eaacdaea4360510bb66e17ac278f78257c81453abca99e8b24c"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.IdeleMeasureQuotient": [
+    "7016a9794a34faa0035b7b11d732101bd53b2c69dacb866412555d9ee8011f31",
+    "e6ff4c0c77e0a1952010711ca1e823951a9073bfbcad3efd76aefb148c6aeb60"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.IdeleMeasureNormOne": [
+    "0272d9a8eebb7dba271e5a9566a7b6fd907e71651e5ea303f6fbde6d2077098f",
+    "2a017265e413e5b396ec802b62c74edc207572697a9344b0381106ea82528967"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.AdelePoissonUniform": [
+    "a067912d515b30bd3d288be5c8146c6d84cf7e36ec9047ceee7adc29ffe0fd3e",
+    "a4f206b0b0b67b278e4ef527522219e1b401d4a288856e0cf2dc28b51c0ed207"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.AdelePoisson": [
+    "867738ab4ad3509d97299785ae812036037dcb20b5b7724599b95bd8fc446b5f",
+    "7afb1bfe28878a743ae55223749226177bba32e1f8a3ab1b0025651402fdb3a8"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.TraceLatticePoisson": [
+    "aeaa1ccfb65b2be6ba81922431d51f4fa8501cd7754be9c70967d446088a0245",
+    "c3ba7a8559cda62f0681fc0279b2137e937b6be32f8152d352898c497c2360af"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.TraceLatticeEuclidean": [
+    "85f2cc8f1b3a80cef0e8052e3867b2c5ec161e6193113f8989cd9b3c79210ed0",
+    "98d2df38dd2f0bdf4187874775ceca25fe330fa5d756801950f9872f4e3c5e4f"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.LatticePoissonBasic": [
+    "fa66ada1a836cc317b79f74beb03f8228383acf55b90c4d4ca109b66aa5b15e9",
+    "9c64d9ebf6eca7ad5938d3f9b3bd88d0888598a120b4c4693bdb691ff90f0616"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.LatticePoisson": [
+    "cd3da49139f49ac541864e23373b7683097b69d6bbce07375ee0e93ee7b41c6b",
+    "60db397eff1cd81aa6c2c57b084726246995f5e93b8836ff526ee067c104198f"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.EulerFactorsFourier": [
+    "c4535e5cc8f2e495c2498ea88aaf409305ede95af74fe60161f5d590ed2bbd2a",
+    "c6967ff024c20eeb2b5714d27b0b5a6f796fd7fd5017e817f0e356e952e8f44c"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.EulerFactors": [
+    "6221123d5f2b20524545d17b1647a4de847f0c655b4af7cc7d9bd5b47fc724ee",
+    "be616a34bb7bf9ce22c955e70157da26108af67a18346094414bbf4304aa11fc"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.EulerFactorsInfinite": [
+    "7b76eaa86e387dc72e7d995ae371edc52859e648359f5ce2fce71dd43f99f6f6",
+    "f51bd831e139c979505c29f831b89486d89fa78ddeb620179c2fa540fd037ca6"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.EulerFactorsArch": [
+    "74f42b8629bacf7e2e571fcff04d238afaa17dda3679ab9a21f3309f0f6db9f1",
+    "6a1393a615ce93b937accac938f72c99ad0eca1a1e73173f78ba50124641f285"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.Gaussian": [
+    "7dcc685d847bb445ea07010d26c3a3cf2674da8f021c05000b4dbf2f4d789db1",
+    "3a091817a27c48f8fc1e0a61e640be4b5043967578a6958759eeba80477e7be9"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.GaussianComplex": [
+    "0f245577f1a6b32eb698f1783e5644b43459fd097e2cde57ca50ddcdcd557919",
+    "b99070468737a1b9b615db0d04b0ed3f848774c27aa26a2b8fd22aff5c7c1d04"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.GaussianSchwartz": [
+    "638d42b95ac828ec1f1dd4d42f87e8dc1162a57b685b6a7ce7b0b82b4f94b0de",
+    "95ea8f02ce3e8e9ebd84dfb9e7b2164a4208344897cd7487a57c820de9e8d5db"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.EulerFactorsFinite": [
+    "7d0a33060c115a699675529b1ac8ea1930694ff85e122a8ef24c63712b5e13a9",
+    "1e3a714b3523969dc7697904688f6e911413881faa227a949d68051d92abc9b6"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.EulerFactorsFourierInfinite": [
+    "0f1b634d67760eb31ad4b4fa0b565f67c5b9d5e1e4409b3c89dede373ecbc10f",
+    "6d8cfa80957b661a4136f032099b6a2b3cbceb199650d7f4d5a962af0819038c"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.EulerFactorsInverse": [
+    "3c39a97a34767d9e5a47d976081fa4a4e3e8b5659db95c54d4b632296fcdd93c",
+    "201c6c3ba7af912062bddb4eba0be96bf43d5b8581b9e4aaebdc0d52cd5a878a"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.GaussianComplexFourier": [
+    "90e1c0c465813fde99b8d05d68e10b6f88bbc956a105b2ebbc39e8536faffffa",
+    "987c8dc0b031af63a10ab9e1d0be16eb6afa264fdb1500026fc59a95dc79ab02"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.EulerFactorsFourierFinite": [
+    "2d69cbb73efb00d25576fc550d61ed0e25e6ed678e5b86d821d91a30c2646042",
+    "d1625d358302cf603deb6180ba95173529acfc1f08c4316ae5bea573570b6c73"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.NonvanishingDivisorSum": [
+    "3efc7317e3fc179ce2c259a0b16d5722904911e7c5eb7157847f1768818c973d",
+    "55f3278d6a35e1ebbe3553c0f0bd8f7cd0af105954cd5991e5e5e28f3417eb55"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.DegreeOneDensity": [
+    "a9aaf32befb47d63a32ba086b9b7d88a8c033fe086e81c5ed4fdf03fd511abdb",
+    "f7333470e63aee684fa96c7ead7f45252cf0ac5e1a5469feceaa6904f72072e0"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.DegreeOnePrimes": [
+    "6fe331a167f3dc89be916333e4b118c82a26e907f58920bf62ba9b28f4f412bf",
+    "57c3098d7a008fd3b19bd0f4443957a69b26343301f2bea878c0b00a250a2f7b"
+  ],
+  "GroundTheory.GlobalFields.TateThesis.PrimeZetaPole": [
+    "f3afab2c164772e1c506268db9dab01e770bc4177486f8d6374853988ebd11ac",
+    "8ad12ba0278022ba2777064abc67583fb1c155d278c643113424945be62bbc8a"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseCupKummer": [
+    "44a3fceda1c6208e71bbd9921845dfc8c4c1d932928503529c10e60691187dd0",
+    "ef408ce8bd3cfed56d0b8b1394435fd48e975a351c1af843f84a0ea4d980b21b"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseCupNat": [
+    "a67e5c674f27afe6fd44cc5898f7bdaac20c2c0913d89f065bcb81fb8f62aec7",
+    "6f367121fabe3a88393cc04e06fdaafcc766764bd6e959988dbc31d02e16fe1c"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseKummer": [
+    "a618082549b0c507b6d276ac940b0615ed0ad293539eef51ee444757a343df40",
+    "73e1900c47b9bba99781528d2866d272dcfe8ba990fe166fc4683a24ac0f1ca4"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseCupGlob": [
+    "238bbd92a9b5b571775e6e3266b83e0ebf47b854106af907c02c5b7be7b47ae0",
+    "7c3a1ac5fb32c4dfe2e76c4b3e5661527c22c2859b18aed2297e5219cbf9f31c"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseCupCone": [
+    "84f74e6d66578c1b48195ee2e1ab8389463b66bdfa142ccaee9fd645e77d194a",
+    "a08bba464bc28a9ce8c8e354d33b1967ea5b7a8cac118b449777845cd039c1b3"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseClass": [
+    "f39209bc78c84dc65e49a35e286e8f8078e5048eb8c9cefcc0eb4ba25da8a940",
+    "5a23f75709c2b302abe1d370d93adb9356e94fbe1c854e94a587f890f69d8a27"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseCupGlobal": [
+    "d36d59ff412a5d58414d5707bf2ac2ed5ba9cabe828b64ebe33aabfe20c352c2",
+    "82b006468865874b23453815cbb4be2a19128b72d53c55d9fecdb4469e871acd"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseClassIdele": [
+    "3d04aab5a0fb9dca28356313e51f97810158ee6aaae75e4b7cfdb4c8031b67c3",
+    "287fd4b4dfb1d5fd5cc0eb44fd3449c8c11a95ec52b7f0ebca0ce90954ce67ac"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseKummerDelta": [
+    "c97917f7898773cb6e288bf86447c787b3488da1da935c3e2291dad32f9221e5",
+    "f1443b154dc528d305c09cc58c9d52ee01351747b16a59245e08fd0282c69cba"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.RealEvenHyp": [
+    "4a6e837b054e6fd72dbae07aaf12386cdd34e2827841d6a1b2dc9ff2cf02bfcf",
+    "e32c9856a56fe09b7f03e665e235697f1d6ccf4eb113d20964c6cf23167b39f9"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.RealEvenTau": [
+    "e04d562fb78573567f10893ba6f569fde7b511e30d9977f027ec8d8b3d67474d",
+    "d8dd2507a45fc30d0b5266fd92aeb305dffa1e60895375224c669d611bc80a55"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.RealEvenFree": [
+    "35b595cfbf6ce7322aa4547fb9c3db8ae4798bffe23a0437cee789e32397df29",
+    "86a7249f0a2d458d1e4c9e2bcf62b15660edef8981c74164ed37586a34117269"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.RealEvenCoind": [
+    "84b27a9ad6b22627c14bdb1f48ec422191386abf5d83a376da8a3f2ef005e3ec",
+    "91f069e2500ec562aaa17df8829ddb797707029b31c48ede1c5c2fc7fe639aec"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.RealAbstract": [
+    "c7fdd5554127e0422bf013497854fb186265ff05ca025a2ddca9486ca98e88cb",
+    "d8cb82949d9a33551bb9f5d66f7c938eb76944d6878b16eb4c73f4da4f931955"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.RealDefs": [
+    "e879e7af27065a21382786d76e4416e2f37cf55b80b017a6b41e6d1d65e3cb02",
+    "8851c7dfeb2e69233643cbd72ef047029316092cd6eee6f65b2be24e9a3d18fa"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.DevissageNatural": [
+    "f3305a9bc463c4115290732ea771e00e909e805ca0871853ca0d9829032b8b39",
+    "9a1c749bb258b7f9cdd382533146c4523a2a8a06c26c533cea11bfa557be032c"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.DevissageDefs": [
+    "8864be7e8977936cff916df6e0b0334ca0399379c866da20f6cfedfd7aecc3b5",
+    "d5bb3e3ed696cba3a0822e4b5b02a5eb70f4a412eb69400d8428daac047f773d"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.CupSequence": [
+    "40b148836d3d14ebc228ef9fd8d241fef97d26e91f710862a1642e9168f2299b",
+    "3a71d0d1abb50616e236b80c9037c569ae3bbb9d20873cc54ea1a70b8a654633"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.HomologyMapProdFstProdLeftHomology": [
+    "ded6bcbcbcbe6ce989ebb58e5ba8d19a3eff313fb5ba9dfd3a2071e102110c77",
+    "9048321dd67f77d74e2a4f1b586e817237ebaa83ec54d08486064972ba652f68"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.ConeMap": [
+    "0c780a48f9cc28f222a48a7b0847c6510b1b35a4846ca9412061ed9d6698e817",
+    "bd04979657c3249c239568d60222092a5f1c6b7cdb2570468bf7a2d849602c53"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.LocalCohomologyIsoHomologyMapNormCochains": [
+    "87ac317910fb9dd06b767adc70cb64fad1db29cc3bde800ba95ac806af1e9ae2",
+    "4d5dda430e2d248d76e5191af09023d1f75e95d4d8654d044a64cdf1b87188a0"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.ConeDefs": [
+    "f8bdad6d393ebbc715afa97235f462e4b907ad9c0b38ff582626993cd5bc47a7",
+    "d746b2df1ffece46ace2822fd43cc18f15bb54cf53143180f5b9864d785756f1"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.NormHomotopy": [
+    "920f57f90f788c19ffe8e7329ebb9754d7ce1ae2c72232f0527cea4bd227a811",
+    "4a3a054bae53c365ce245c637eaaf0bd5ed56c6f5c2ce12947d5de96965f387c"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.ConeHomotopy": [
+    "41fe64d35f18c9d704c88c6596653d5887b09aa4ae40544af1a602fa5abb9fc4",
+    "6cf44c923573f27e2407939f8956598af7dc910f994e111d0721b61ab0a5b069"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.LocalDualityDefs": [
+    "569660c34727b11d4cfa962c1e7a46992e7175df8b89e7596dd13402128e446c",
+    "82b75ee6d220f2d83d61c014043681ff84c91cc6eb67cbae0c3cfe5b266982e5"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.RealCup": [
+    "35d053a215051123d45770453b1a9cc5cb9a9db7622ba44a3f656d51dfe43c7a",
+    "adc74986e9a9db657c0a1903629949f8a493b2a256588880c91196b9faf32488"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.Induced": [
+    "06a032a087504de4d7b760b469735f906ab481698c0f2cea18309552aa3bf035",
+    "d03ab771cf149c02afc574a67f27f78138c6f03ba289ecef4e9d44c6e83f5860"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.InducedDropOut": [
+    "c1661b6475f29a44076762b1b04bbda4c4762758070e1dd9fa3f56fa539e9795",
+    "d2a52cdb150d0910537c9c312729ab6b8e857f98db4ab943081605ae98b98eda"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.InducedDefs": [
+    "5e6865552322f6152383826ac468227ad461d5fe042d37724910b90b69cefc83",
+    "8202dce71515e807d64dcc96aa05ea907bcbf1f646b3b3c5afd6b00691d1830e"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.RealEvenLevel": [
+    "b3fa03f9e864e5eb17d5c2b0828bdae9ddee6354247254cf93c5ed9613a71fae",
+    "05d2f8d013bb20da5e4c3eb0ae8df5c9dae24d9ceb40692a2c546d4d703dfc63"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.RealTraceMap": [
+    "1c9fcbd96bd098380766016434652df33fe204e29f39ca1e33c5c8b376596ea0",
+    "b272d5d06df6401eeb77cda73d5bf421fd92b647981252098e3208e4ddd924ea"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.RealTrace": [
+    "5652e0428b65b14ddf74184a2af02f5cc84eae23bf5951601f5c5e1c25f4a2df",
+    "e7ff10088d4fad16ec8880f348e6cc23bf8124f7d08f016b7931102ca090514a"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.RealOdd": [
+    "792bbe9753ecaca6852d8073bbea0508471273547b9c00dd678ca6284f03e0a8",
+    "24eb568abf7d3c8f0d42f5b571243ad7c2096b33ed27c80c5ca1ec50ce4bbfb5"
+  ],
+  "GroundTheory.ProfiniteCohomology.PoitouTate.RealLocal": [
+    "a5310aeedf9573f5d13c344708783709d6fd3286d48e5c87d9b63033a4f70ed0",
+    "5dad68a0c536759a6237e008d0f1f98a39a4ac6aa4e44d41400b065057cc7a5f"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.GSDefs": [
+    "62c96e0ca028ca607180c062181f54d70e3c3d315a167c82ab54031797668a7f",
+    "23a3b7ddfae7b1cf25371b6468e93863f8e7b22733d79808d8e1569f4bc22641"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.LocalDualityPlace": [
+    "979e1c5c028582273507184f7a5e3e15388423e604e5079b1c9894fd66e98e83",
+    "48fc41504d41e53742c63acccbd0b30e54b5bfc1ad7e2f9b75ac6e3a9922fa84"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.LocalDuality": [
+    "6e80fab09c4ce666426fd5927e6cc517da56723ec2988fe3568e6f4815623334",
+    "738c8ef62755a62c35632098877e407233b0e73259bb670c54a3e055289f6fb9"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.LocalDualityCup": [
+    "52533610ae555b38e19915804f54c553f608140e6550dfc8d319adde75c8d9ee",
+    "cf4b778eb5361cc70bd73d1074bd6235bd68a7f6051775c9220014040c5e0a13"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.OrderTwoTate": [
+    "4c4a0b803000b5c6062845a1d3e737d26f0771aeeeb40a98af0b1030336f2427",
+    "ecc43dd7c8e76167d1497786e48b348ac183aaf0df3b27c14f4f832bb75b1fbe"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.OrderTwo": [
+    "60ee071e41f7c061e490c6e0225f9212a2b841d375883888b847fc40355c74d0",
+    "32acf5b5512a34e2f48128b098ba4792aac8e807036f3987104cbe0717c47c17"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.InvolutionDuality": [
+    "01bbfb005a5fc1653dd007f6303cdead39f95b66e30dce88501f43967df79266",
+    "6114cba5941e8ecaab77bc98e058aea4051458eae3547d39359eade200a36ae0"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.VanishingUnitsDiv": [
+    "f459bf2df4af0039e28e9274e86d07b2b9e9f1469c975c225fde32b898585e29",
+    "37474a6e3e274ab1b2a75c68aa496420b5385c90ddded1a053a55a3fa17731de"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.VanishingUnits": [
+    "2c424fdc3890f9b6d52d99a2d6e9441fe77404af12b80c27a7a72e264cfa9be7",
+    "e62f537d355b363ee2dd37f54232a38f6c71477051bb038f5a88d423e5f188a1"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.VanishingUnitsDefs": [
+    "af85a9ef38408852b71d3c67f7c7f3dac515d00678c902060ed8ce0e79e82ff8",
+    "6cba9c40a500a8c0b906bfe3817942ca919ee7ca2bcdaf0c9965803663ae6af2"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.VanishingCriterion": [
+    "21e7955b6a9ee37f2edb28fc1748f873a13641caa9e593e706cf3e6d2342698c",
+    "ad2e78a71062d73041b44c491cf645517d51cb117309f2375ced96e37dd55afa"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.EqZeroOfPowNsmulCohomologySUnitsOfOdd": [
+    "1aa2e68a4e0397f5df499dd5c66012599921aec9b5c65db047b801b502b9191d",
+    "042cbf5445d9888dd7c9d1ab368a977063dfb5c8e73d55f77895b92b62838dcb"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.HighSUnits": [
+    "7775cdf5926052b055cfccb4d2d8d4400fdfe4706ac0dfb86fc259f1c7dee72d",
+    "973bcb0a7329ee44f2fb9493e587ea006b06e868a95e16ea29198706d2f6b70f"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.HighInflUnits": [
+    "5cda15db432b6bd8bf3da4035cfc70f9589aca728492cf1986336da94818cfae",
+    "500ba17163abdeb76c5caadcb0f8f53fa693626845699ab4128d7c24be92e30d"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.HighInfl": [
+    "0af1c9d3100517188bfbfa6a1e9b86997b92ed387c0537668e7cd43567a0f570",
+    "c0fc230981b33d5c18d8e30cdb32af561a4f02013f21c13468af5998a85876b8"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.HighUnits": [
+    "9d57a8d137a37d42e0827862195c1497740fb23ea1d2010947a00bbe2b8e2927",
+    "77c4c2165de85e125b08e0e47747fb87feefc22168902feee3c7523ffa42be09"
+  ],
+  "GroundTheory.ProfiniteCohomology.GlobalClassFormation.HighUnitsLocal": [
+    "80edcd1ac2c46a7c05348c6341bb2922b7f31b502bce6508010857fec081f9fb",
+    "913b70cc96e9921444c1baefa675b59cc2400d2bf8022f5890ab70736f60942d"
+  ],
+  "GroundTheory.ProfiniteCohomology.ClassFormations.HighFormations": [
+    "24e7d298bab041b89b54fdb8449441f8a32ef99110c2989f21fb72b3ac95f2f2",
+    "a8bdaad767c216c7a1fd2cd5c5290839d38715dc3d6f0028696ec6db383a85bc"
+  ],
+  "GroundTheory.ProfiniteCohomology.ClassFormations.SubsingletonCohomologyTopOfThreeLeInt": [
+    "2e976b9178b306d9f08247edea1d410c2c275bab989c90699c66d2a6ce3d1481",
+    "d5d8a3105f107c46705d17dd122ddb3b4f375cd1b43a1cbbad81e47954fbdd19"
+  ],
+  "GroundTheory.ProfiniteCohomology.ClassFormations.HighFinite": [
+    "c7b05d7985b5103084dc0bf4f1a098ef97093210ae2fee6273fd609c27ffcbc0",
+    "ad3256944547e438ec33dc0f95ac4c71754a140dbe1f4acedf4cf7408c72888a"
+  ],
+  "GroundTheory.TateCohomology.TateCup": [
+    "fc53fd88bf077e007e7827e28091ed11bc2ee32a17d71925658c819322c3ecc8",
+    "de9c1d72f687e3e1c65c35d9b8b020ab6ab7e8534d275741e6c0682fe8cb1df6"
+  ],
+  "GroundTheory.TateCohomology.TateCupUnit": [
+    "d7e10872d08b649a77f3de7d6e53058c7aee50f51e6316e3994d75e9108eb6df",
+    "de72745c08e2fb5e86c6f35b9bd86ca6c2e1be2ce6b7237933bb4f20b94804de"
+  ],
+  "GroundTheory.TateCohomology.CupTate": [
+    "3b5496f31b1d88ba45b1b74b6a3f6d7c105b6f8b1531d008dabe2783cb12d824",
+    "79a7b0da2e6a47397f198f968cd5543f7d945278a0fe93b6e980b1f63dccaf06"
+  ],
+  "GroundTheory.TateCohomology.CupTateShift": [
+    "48ba4fcacf2439ef80977cff1f8e47af6f8158e314d46bbc80bec78297166f79",
+    "91b4060a6f9bc288b41169135ee6b0652eaa68b87b528034ab0ed722172f958e"
+  ],
+  "GroundTheory.TateCohomology.CupTateNatural": [
+    "9682354a2b5e08b745b2a6e29f8f9f3ba299efcaa0827adf5f31ba614fd2d96b",
+    "7ac011e0b036e7f6809493259560ee559c5861cfb18d2b4580118708e70fa956"
+  ],
+  "GroundTheory.TateCohomology.CupFunctorial": [
+    "30a3b48e08f4c31599afa398bfe748b52fc48c5a7bb843ce769caa5842c388de",
+    "a3698ff3df50fcdfe73d4af456efa07d9a6a1916a41e7ae6fcc70a70499eb1f6"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.HighDivisor": [
+    "b59b78e6a5bc693e8ff9ef8459bf49c109c5780b273ee9993418f210a74b6b39",
+    "945bb704fe1bc0076c279e58de5f1958d0a4aefebdfef37cc8b419164624481d"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.HighDecompLadic": [
+    "efebf8fb4243a7c6e7a1d4883e30f787faef95eab1e43d59e539ef6f45a5e423",
+    "9eadade16bfc6de8b74d6b693a243b26847001ff803b0a2e3f708ebe42ba926b"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.HighDecomp": [
+    "8d22babf5b99d1e1630347cdfcec2f1424fce4080954ef3f5416faff3091f622",
+    "22178bec624eed623f77b228a709a372fdf910e8153d5b83d52460181828cb9a"
+  ],
+  "GroundTheory.ProfiniteCohomology.RestrictedRamification.HighProcyclic": [
+    "4fd0a89f4bb98d23e7b183893536b5a7a0fe0af6115769b5bb5c988e4a255aa3",
+    "33a0788aaec547dcbf2d584b4576473a0d545764ced66cd2a87b7544aae53f34"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.Vanishing": [
+    "8f6e0f5511bb49aecb1ce3c22af3399776f5c4dd8b4bc6a1d7aa7a271987575a",
+    "b27ee47b60e1ea9d29f0b1219f650cb984bd5f448578ac9d4471f787538ca591"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.VanishingPrimes": [
+    "1a37f5ae09e0b618bf15658cc654fd76e27f0960aa5c8b4bbd50cb611b1bca6e",
+    "f9277e5788fe41249cc79553dad70f253d9580df22a70006328af3b96e8b7627"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.VanishingIndex": [
+    "58c6948762fd85b8a38ba6cc4bcba96616edd3305c7105285c5ba8c1d0d7f1e0",
+    "f1bbb2d0d7937e4d487d3e355cede264322aee4ad6791b373d61111a1bd8f1af"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.VanishingMackeyTransfer": [
+    "32e2f06c18c1c119cac938bea6a09ba8f43fc8af535a3f08b349efd7d5fb9f7a",
+    "8da9d0d51953a887e61818abfe189a3b03e34603b8e2b56a86a46b01009cbcc8"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.VanishingMackeyPlaces": [
+    "3e0f25100eaba0b74736f06c4fed303a200112e8491ef909f3de6f413a3b9ceb",
+    "1f215115023a603b2f7541d6becd1ae2f9e05ad69d98e508a3366578e871d027"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.VanishingMackey": [
+    "4f18edbf95a22b1ffdf3cf1e6dcff8bc21d4ac058ee1db55a73a6d44e56bc129",
+    "7d71caae81b4b4b3d7cb6d247c4d05cc7a76a424c931483491f28dd480dbd514"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.VanishingUnitsTwo": [
+    "059869b1b56d607c6fa1104f3b487e70306c4f89d8c2e6eb78434a1bb7089ec6",
+    "cdf553fac2602a4fe4341b48b1a7e7fb122ec90bf96aae60f40f56798e840b86"
+  ],
+  "GroundTheory.ProfiniteCohomology.RealPlaces.Devissage": [
+    "ef7ad94fabc90c520f96e2fd14a2d10c31aa2d5c88a25f7e7ce30e4fa599ba25",
+    "e13de4e2728d22525c2fe5287f109c8906166e77cb2fbab82be4d43cc32aaa76"
+  ]
+}

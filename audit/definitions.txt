@@ -1,0 +1,280 @@
+def Challenge.Vanishes : ℕ → (G : Type) → [Group G] → [TopologicalSpace G] → Prop :=
+fun p G [Group G] [TopologicalSpace G] =>
+  ∀ (n : ℕ),
+    3 ≤ n →
+      ∀ (χ : Fin n → G → ZMod p),
+        Nonempty (TauCeti.ContCohomology.DefiningSystem G (ZMod p) n χ) →
+          ∃ D f, Continuous f ∧ ∀ (g h : G), D.value (g, h) = f h - f (g * h) + f g
+def Challenge.Absolute : Prop :=
+∀ (K : Type) [inst : Field K] [NumberField K] (p : ℕ) [Fact (Nat.Prime p)],
+  Challenge.Vanishes p (TauCeti.AbsoluteGaloisGroup K)
+def Challenge.Restricted : (K : Type) → [inst : Field K] → [NumberField K] → (p : ℕ) → [Fact (Nat.Prime p)] → Prop :=
+fun K [Field K] [NumberField K] p [Fact (Nat.Prime p)] =>
+  MasseyResearch.hasRoots K p →
+    ∀
+      (τ :
+        (v : MasseyResearch.Places K) →
+          SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+      (S : Set (MasseyResearch.Places K)),
+      ↑(MasseyResearch.primesOverP K p) ⊆ S →
+        MasseyResearch.rankTwoConditions τ S → Challenge.Vanishes p (MasseyResearch.GalS K S)
+def Challenge.Uniform : (K : Type) →
+  [inst : Field K] →
+    [NumberField K] → [DecidableEq (MasseyResearch.Places K)] → (p : ℕ) → [Fact (Nat.Prime p)] → Prop :=
+fun K [Field K] [NumberField K] [DecidableEq (MasseyResearch.Places K)] p [Fact (Nat.Prime p)] =>
+  MasseyResearch.hasRoots K p →
+    ∀ (B : Finset (MasseyResearch.Places K)),
+      MasseyResearch.primesOverP K p ⊆ B →
+        MasseyResearch.uniformConclusion B Set.univ ∧ PhaseSixteen.boundedCommon p B Set.univ
+def Challenge.Quantitative : (K : Type) →
+  [inst : Field K] →
+    [NumberField K] → [DecidableEq (MasseyResearch.Places K)] → (p : ℕ) → [Fact (Nat.Prime p)] → Prop :=
+fun K [Field K] [NumberField K] [DecidableEq (MasseyResearch.Places K)] p [Fact (Nat.Prime p)] =>
+  MasseyResearch.hasRoots K p →
+    ∀
+      (τ :
+        (v : MasseyResearch.Places K) →
+          SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+      (S : Set (MasseyResearch.Places K)),
+      ↑(MasseyResearch.primesOverP K p) ⊆ S →
+        MasseyResearch.rankTwoConditions τ S →
+          ∀ (B : Finset (MasseyResearch.Places K)),
+            MasseyResearch.primesOverP K p ⊆ B →
+              ↑B ⊆ S →
+                MasseyResearch.uniformConclusion B S ∧ PhaseSixteen.fixedBound p B S ∧ PhaseSixteen.boundedCommon p B S
+structure TauCeti.ContCohomology.DefiningSystem.{u_1, u_2} (Γ : Type u_1) [Mul Γ] [TopologicalSpace Γ] (R : Type u_2)
+  [Ring R] [TopologicalSpace R] (n : ℕ) (χ : Fin n → Γ → R) : Type (max u_1 u_2)
+number of parameters: 8
+fields:
+  TauCeti.ContCohomology.DefiningSystem.entry : Fin (n + 1) → Fin (n + 1) → Γ → R
+  TauCeti.ContCohomology.DefiningSystem.continuous_entry : ∀ (i j : Fin (n + 1)), Continuous (self.entry i j)
+  TauCeti.ContCohomology.DefiningSystem.entry_castSucc_succ : ∀ (i : Fin n), self.entry i.castSucc i.succ = χ i
+  TauCeti.ContCohomology.DefiningSystem.entry_mul : ∀ (i j : Fin (n + 1)),
+      i < j →
+        ¬(i = 0 ∧ j = Fin.last n) →
+          ∀ (g h : Γ),
+            self.entry i j (g * h) =
+              self.entry i j g + self.entry i j h + ∑ m ∈ Finset.Ioo i j, self.entry i m g * self.entry m j h
+  TauCeti.ContCohomology.DefiningSystem.entry_eq_zero : ∀ (i j : Fin (n + 1)),
+      j ≤ i ∨ i = 0 ∧ j = Fin.last n ∧ 2 ≤ n → self.entry i j = 0
+constructor:
+  TauCeti.ContCohomology.DefiningSystem.mk.{u_1, u_2} {Γ : Type u_1} [Mul Γ] [TopologicalSpace Γ] {R : Type u_2}
+    [Ring R] [TopologicalSpace R] {n : ℕ} {χ : Fin n → Γ → R} (entry : Fin (n + 1) → Fin (n + 1) → Γ → R)
+    (continuous_entry : ∀ (i j : Fin (n + 1)), Continuous (entry i j))
+    (entry_castSucc_succ : ∀ (i : Fin n), entry i.castSucc i.succ = χ i)
+    (entry_mul :
+      ∀ (i j : Fin (n + 1)),
+        i < j →
+          ¬(i = 0 ∧ j = Fin.last n) →
+            ∀ (g h : Γ),
+              entry i j (g * h) = entry i j g + entry i j h + ∑ m ∈ Finset.Ioo i j, entry i m g * entry m j h)
+    (entry_eq_zero : ∀ (i j : Fin (n + 1)), j ≤ i ∨ i = 0 ∧ j = Fin.last n ∧ 2 ≤ n → entry i j = 0) :
+    TauCeti.ContCohomology.DefiningSystem Γ R n χ
+def TauCeti.ContCohomology.DefiningSystem.value.{u_1, u_2} : {Γ : Type u_1} →
+  [inst : Mul Γ] →
+    [inst_1 : TopologicalSpace Γ] →
+      {R : Type u_2} →
+        [inst_2 : Ring R] →
+          [inst_3 : TopologicalSpace R] →
+            {n : ℕ} → {χ : Fin n → Γ → R} → TauCeti.ContCohomology.DefiningSystem Γ R n χ → Γ × Γ → R :=
+fun {Γ} [Mul Γ] [TopologicalSpace Γ] {R} [Ring R] [TopologicalSpace R] {n} {χ} D x =>
+  -∑ m ∈ Finset.Ioo 0 (Fin.last n), D.entry 0 m x.1 * D.entry m (Fin.last n) x.2
+def TauCeti.ContCohomology.MasseyDefined.{u_1, u_2} : {Γ : Type u_1} →
+  [Mul Γ] →
+    [TopologicalSpace Γ] → {R : Type u_2} → [Ring R] → [TopologicalSpace R] → {n : ℕ} → (Fin n → Γ → R) → Prop :=
+fun {Γ} [Mul Γ] [TopologicalSpace Γ] {R} [Ring R] [TopologicalSpace R] {n} χ =>
+  Nonempty (TauCeti.ContCohomology.DefiningSystem Γ R n χ)
+def TauCeti.ContCohomology.MasseyContainsZero.{u_1, u_2} : {Γ : Type u_1} →
+  [Mul Γ] →
+    [TopologicalSpace Γ] → {R : Type u_2} → [Ring R] → [TopologicalSpace R] → {n : ℕ} → (Fin n → Γ → R) → Prop :=
+fun {Γ} [Mul Γ] [TopologicalSpace Γ] {R} [Ring R] [TopologicalSpace R] {n} χ =>
+  ∃ D f, Continuous f ∧ ∀ (g h : Γ), D.value (g, h) = f h - f (g * h) + f g
+@[reducible] def TauCeti.AbsoluteGaloisGroup : (K : Type) → [Field K] → Type :=
+fun K [Field K] => Gal(SeparableClosure K/K)
+@[reducible] def MasseyResearch.GalS : (K : Type) → [inst : Field K] → Set (MasseyResearch.Places K) → Type :=
+fun K [Field K] S => TauCeti.RestrictedRamification.galoisGroupS K (SeparableClosure K) S
+@[reducible] def MasseyResearch.globalChars : (p : ℕ) →
+  [Fact (Nat.Prime p)] → (K : Type) → [inst : Field K] → [NumberField K] → Set (MasseyResearch.Places K) → Type :=
+fun p [Fact (Nat.Prime p)] K [Field K] [NumberField K] S => ↥(MasseyResearch.scalarChars p (MasseyResearch.GalS K S))
+def MasseyResearch.frobeniusValue : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      {p : ℕ} →
+        [inst_2 : Fact (Nat.Prime p)] →
+          ((v : MasseyResearch.Places K) →
+              SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) →
+            (B : Set (MasseyResearch.Places K)) → MasseyResearch.Places K → MasseyResearch.globalChars p K B → ZMod p :=
+fun {K} [Field K] [NumberField K] {p} [Fact (Nat.Prime p)] τ B v a =>
+  ↑((MasseyResearch.charLoc τ B v) a) (PhaseSeventeen.frob (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+def MasseyResearch.conditionDOne : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      {p : ℕ} →
+        [Fact (Nat.Prime p)] →
+          ((v : MasseyResearch.Places K) →
+              SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) →
+            Set (MasseyResearch.Places K) → Finset (MasseyResearch.Places K) → Prop :=
+fun {K} [Field K] [NumberField K] {p} [Fact (Nat.Prime p)] τ S B =>
+  ∀ (a b : MasseyResearch.globalChars p K ↑B),
+    a ≠ 0 →
+      b ≠ 0 →
+        {v |
+            v ∈ S ∧
+              v ∉ B ∧
+                MasseyResearch.frobeniusValue τ (↑B) v a ≠ 0 ∧ MasseyResearch.frobeniusValue τ (↑B) v b ≠ 0}.Infinite
+def MasseyResearch.conditionDTwo : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      {p : ℕ} →
+        [Fact (Nat.Prime p)] →
+          ((v : MasseyResearch.Places K) →
+              SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) →
+            Set (MasseyResearch.Places K) → Finset (MasseyResearch.Places K) → Prop :=
+fun {K} [Field K] [NumberField K] {p} [Fact (Nat.Prime p)] τ S B =>
+  ∀ (a x : MasseyResearch.globalChars p K ↑B),
+    a ≠ 0 →
+      x ∉ ZMod p ∙ a →
+        {v |
+            v ∈ S ∧
+              v ∉ B ∧
+                MasseyResearch.frobeniusValue τ (↑B) v a = 0 ∧ MasseyResearch.frobeniusValue τ (↑B) v x ≠ 0}.Infinite
+def MasseyResearch.rankTwoConditions : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      {p : ℕ} →
+        [Fact (Nat.Prime p)] →
+          ((v : MasseyResearch.Places K) →
+              SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) →
+            Set (MasseyResearch.Places K) → Prop :=
+fun {K} [Field K] [NumberField K] {p} [Fact (Nat.Prime p)] τ S =>
+  ∀ (B : Finset (MasseyResearch.Places K)),
+    MasseyResearch.primesOverP K p ⊆ B →
+      ↑B ⊆ S → MasseyResearch.conditionDOne τ S B ∧ MasseyResearch.conditionDTwo τ S B
+@[reducible] def MasseyResearch.dimChars : (p : ℕ) →
+  [Fact (Nat.Prime p)] → (K : Type) → [inst : Field K] → [NumberField K] → Finset (MasseyResearch.Places K) → ℕ :=
+fun p [Fact (Nat.Prime p)] K [Field K] [NumberField K] B => Module.finrank (ZMod p) (MasseyResearch.globalChars p K ↑B)
+def MasseyResearch.stagesWork : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      {p : ℕ} →
+        [inst_2 : Fact (Nat.Prime p)] →
+          (B : Finset (MasseyResearch.Places K)) →
+            Finset (MasseyResearch.Places K) → {n : ℕ} → (Fin n → MasseyResearch.globalChars p K ↑B) → Prop :=
+fun {K} [Field K] [NumberField K] {p} [Fact (Nat.Prime p)] B U {n} xs =>
+  ∃ (h : ↑B ⊆ ↑U),
+    (TauCeti.ContCohomology.MasseyDefined fun i => ↑(xs i)) →
+      TauCeti.ContCohomology.MasseyContainsZero fun i g => ↑(xs i) ((MasseyResearch.transition K h) g)
+def MasseyResearch.uniformConclusion : {K : Type} →
+  [inst : Field K] →
+    [NumberField K] →
+      {p : ℕ} →
+        [Fact (Nat.Prime p)] →
+          [DecidableEq (MasseyResearch.Places K)] →
+            Finset (MasseyResearch.Places K) → Set (MasseyResearch.Places K) → Prop :=
+fun {K} [Field K] [NumberField K] {p} [Fact (Nat.Prime p)] [DecidableEq (MasseyResearch.Places K)] B S =>
+  ∃ U,
+    (∀ (a : MasseyResearch.globalChars p K ↑B),
+        B ⊆ U a ∧
+          ↑(U a) ⊆ S ∧
+            (U a \ B).card ≤ 3 * MasseyResearch.dimChars p K B ∧
+              ∀ (n : ℕ) (hn : 3 ≤ n) (xs : Fin n → MasseyResearch.globalChars p K ↑B),
+                xs ⟨0, ⋯⟩ = a → MasseyResearch.stagesWork B (U a) xs) ∧
+      ∃ T,
+        B ⊆ T ∧
+          ↑T ⊆ S ∧
+            ∀ (n : ℕ), 3 ≤ n → ∀ (xs : Fin n → MasseyResearch.globalChars p K ↑B), MasseyResearch.stagesWork B T xs
+def PhaseSixteen.fixedBound : {K : Type} →
+  [inst : Field K] →
+    [NumberField K] →
+      [DecidableEq (MasseyResearch.Places K)] →
+        (p : ℕ) → [Fact (Nat.Prime p)] → Finset (MasseyResearch.Places K) → Set (MasseyResearch.Places K) → Prop :=
+fun {K} [Field K] [NumberField K] [DecidableEq (MasseyResearch.Places K)] p [Fact (Nat.Prime p)] B S =>
+  ∀ (a : MasseyResearch.globalChars p K ↑B),
+    ∃ U,
+      B ⊆ U ∧
+        ↑U ⊆ S ∧
+          (U \ B).card ≤ 3 * MasseyResearch.dimChars p K B ∧
+            ∀ (n : ℕ) (hn : 3 ≤ n) (xs : Fin n → MasseyResearch.globalChars p K ↑B),
+              xs ⟨0, ⋯⟩ = a → MasseyResearch.stagesWork B U xs
+def PhaseSixteen.boundedCommon : {K : Type} →
+  [inst : Field K] →
+    [NumberField K] →
+      [DecidableEq (MasseyResearch.Places K)] →
+        (p : ℕ) → [Fact (Nat.Prime p)] → Finset (MasseyResearch.Places K) → Set (MasseyResearch.Places K) → Prop :=
+fun {K} [Field K] [NumberField K] [DecidableEq (MasseyResearch.Places K)] p [Fact (Nat.Prime p)] B S =>
+  ∃ T,
+    B ⊆ T ∧
+      ↑T ⊆ S ∧
+        (T \ B).card ≤ PhaseSixteen.lineBound p (MasseyResearch.dimChars p K B) ∧
+          ∀ (n : ℕ), 3 ≤ n → ∀ (xs : Fin n → MasseyResearch.globalChars p K ↑B), MasseyResearch.stagesWork B T xs
+def PhaseSixteen.lineBound : ℕ → ℕ → ℕ :=
+fun p d => 3 * d * ((p ^ d - 1) / (p - 1))
+def MasseyResearch.quantitativeStatement : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      {p : ℕ} →
+        [Fact (Nat.Prime p)] →
+          [DecidableEq (MasseyResearch.Places K)] →
+            ((v : MasseyResearch.Places K) →
+                SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) →
+              Set (MasseyResearch.Places K) → Prop :=
+fun {K} [Field K] [NumberField K] {p} [Fact (Nat.Prime p)] [DecidableEq (MasseyResearch.Places K)] τ S =>
+  MasseyResearch.hasRoots K p →
+    ↑(MasseyResearch.primesOverP K p) ⊆ S →
+      MasseyResearch.rankTwoConditions τ S →
+        ∀ (B : Finset (MasseyResearch.Places K)),
+          MasseyResearch.primesOverP K p ⊆ B → ↑B ⊆ S → MasseyResearch.uniformConclusion B S
+def MasseyProducts.rankLE : ℕ → (H : Type) → [Group H] → Prop :=
+fun p H [Group H] => ∃ j, Function.Injective ⇑j
+def MasseyProducts.frobAbs : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      ((v : MasseyResearch.Places K) →
+          SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) →
+        MasseyResearch.Places K → TauCeti.AbsoluteGaloisGroup K :=
+fun {K} [Field K] [NumberField K] τ v =>
+  (TauCeti.absoluteGaloisGroupMap (τ v)) (PhaseSeventeen.frob (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+def MasseyProducts.atPrime : {K : Type} →
+  [inst : Field K] → MasseyResearch.fieldStage K → MasseyResearch.Places K → Prop :=
+fun {K} [Field K] E v => GroundTheory.ProfCoh.IsUnramifiedOutside {v}ᶜ E.toIntermediateField
+def MasseyProducts.property13 : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      ((v : MasseyResearch.Places K) →
+          SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) →
+        ℕ → Set (MasseyResearch.Places K) → Prop :=
+fun {K} [Field K] [NumberField K] τ p S =>
+  ∀ (E : MasseyResearch.fieldStage K),
+    MasseyProducts.rankLE p Gal(↥E.toIntermediateField/K) →
+      (∃ B, ↑B ⊆ S ∧ GroundTheory.ProfCoh.IsUnramifiedOutside (↑B) E.toIntermediateField) →
+        ∀ (C : Subgroup Gal(↥E.toIntermediateField/K)),
+          Nat.card ↥C = p →
+            {v |
+                v ∈ S ∧
+                  MasseyProducts.atPrime E v ∧
+                    Subgroup.zpowers ((MasseyResearch.finiteProj E) (MasseyProducts.frobAbs τ v)) = C}.Infinite
+def MasseyProducts.fullFrob : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      ((v : MasseyResearch.Places K) →
+          SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) →
+        ℕ → Set (MasseyResearch.Places K) → Prop :=
+fun {K} [Field K] [NumberField K] τ p S =>
+  ∀ (E : MasseyResearch.fieldStage K),
+    IsPGroup p Gal(↥E.toIntermediateField/K) →
+      ∀ (x : Gal(↥E.toIntermediateField/K)),
+        {v |
+            v ∈ S ∧
+              MasseyProducts.atPrime E v ∧
+                IsConj ((MasseyResearch.finiteProj E) (MasseyProducts.frobAbs τ v)) x}.Infinite
+def PhaseSeventeen.maximalPExtension : (K : Type) → [inst : Field K] → ℕ → IntermediateField K (SeparableClosure K) :=
+fun K [Field K] p => ⨆ F, (↑F).toIntermediateField
+def MasseyResearch.hasRoots : (K : Type) → [Field K] → ℕ → Prop :=
+fun K [Field K] p => ∃ ζ, IsPrimitiveRoot ζ p
+def MasseyResearch.primesOverP : (K : Type) →
+  [inst : Field K] → [NumberField K] → (p : ℕ) → [Fact (Nat.Prime p)] → Finset (MasseyResearch.Places K) :=
+fun K [Field K] [NumberField K] p [Fact (Nat.Prime p)] => ⋯.toFinset
+def MasseyResearch.scalarChars : (p : ℕ) →
+  [inst : Fact (Nat.Prime p)] → (G : Type) → [Group G] → [TopologicalSpace G] → Submodule (ZMod p) (G → ZMod p) :=
+fun p [Fact (Nat.Prime p)] G [Group G] [TopologicalSpace G] =>
+  { carrier := {x | Continuous x ∧ ∀ (g h : G), x (g * h) = x g + x h}, add_mem' := ⋯, zero_mem' := ⋯, smul_mem' := ⋯ }

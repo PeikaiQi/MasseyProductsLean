@@ -1,0 +1,36 @@
+project: MasseyProductsLean
+version: "1.0.0"
+license: Apache-2.0
+status: principal-results-verified
+paper: "https://arxiv.org/abs/2612.24443v1"
+numbering: author-draft
+version_map: VERSIONS.md
+hosted_arithmetic_compilation: false
+lean: "4.33.1"
+mathlib: "0df444a360eaa60ab8c11dca51a86af692955474"
+author_draft_sha256: "24a397dc73e9949b7b1ac139d109ea290c0b1d4df8029fdc9ee8d3bde4b4087b"
+challenge: Challenge.lean
+solution: Solution.lean
+catalogue: audit/index.json
+checker: scripts/audit.py
+verification: verification.json
+results: audit/results.json
+scope: principal_conclusions
+line_by_line_complete: false
+allowed_axioms: [propext, Classical.choice, Quot.sound]
+declarations:
+  "1.1": PhaseTwenty.theorem_1_1
+  "A": PhaseEighteen.theoremA
+  "B": PhaseEighteen.theoremB
+  "1.3": MasseyProducts.property13_iff
+  "1.4": PhaseEighteen.theorem14
+  "1.4-field": MasseyProducts.propertyVanishing
+  "1.5": MasseyProducts.theorem1_5
+  "1.6": MasseyProducts.corollary10_3
+  "9.3": MasseyProducts.corollary9_3
+  "9.4": PhaseEighteen.theorem94
+  "9.5": Solution.theorem9_4_and_remark9_5
+  "10.1": MasseyProducts.proposition10_1
+  "10.1-prime-to-p": MasseyProducts.primeToP
+  "10.2": MasseyProducts.sparseFull
+  "10.3": MasseyProducts.corollary10_3

@@ -1,0 +1,21 @@
+{
+  "local_modules": 134,
+  "external_modules": 822,
+  "independent_replays": 134,
+  "principal_modules": 21,
+  "declarations": 69,
+  "peak_rss_kib": 8307528,
+  "project_seconds": 4318.79,
+  "initial_port_checks_seconds": 264.39,
+  "external_module_seconds": 11642.52,
+  "external_wall_seconds": 3746.68,
+  "replay_seconds": 568.79,
+  "target_replay_seconds": 77.62,
+  "signature_audit_wall_seconds": 656.42,
+  "mathlib_cache_files": 43460,
+  "toolchain_bytes": 3259493783,
+  "packages_bytes": 7038128673,
+  "external_src_bytes": 7660036,
+  "local_and_external_build_bytes": 688107072,
+  "raw_audit_bytes": 100129404
+}

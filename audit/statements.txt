@@ -1,0 +1,628 @@
+@PhaseEighteen.theoremA : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ} [inst_2 : Fact (Nat.Prime p)]
+  [inst_3 : DecidableEq (MasseyResearch.Places K)],
+  MasseyResearch.hasRoots K p →
+    ∀ (B : Finset (MasseyResearch.Places K)),
+      MasseyResearch.primesOverP K p ⊆ B →
+        MasseyResearch.uniformConclusion B Set.univ ∧ PhaseSixteen.boundedCommon p B Set.univ
+'PhaseEighteen.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseEighteen.theorem94 : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ} [inst_2 : Fact (Nat.Prime p)]
+  [inst_3 : DecidableEq (MasseyResearch.Places K)]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  (S : Set (MasseyResearch.Places K)), MasseyResearch.quantitativeStatement τ S
+'PhaseEighteen.theorem94' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseEighteen.bounds : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ} [inst_2 : Fact (Nat.Prime p)]
+  [inst_3 : DecidableEq (MasseyResearch.Places K)],
+  MasseyResearch.hasRoots K p →
+    ∀
+      (τ :
+        (v : MasseyResearch.Places K) →
+          SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+      (S : Set (MasseyResearch.Places K)),
+      MasseyResearch.rankTwoConditions τ S →
+        ∀ (X : Finset (MasseyResearch.Places K)),
+          MasseyResearch.primesOverP K p ⊆ X → ↑X ⊆ S → PhaseSixteen.fixedBound p X S ∧ PhaseSixteen.boundedCommon p X S
+'PhaseEighteen.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseEighteen.theorem14 : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ} [inst_2 : Fact (Nat.Prime p)]
+  [DecidableEq (MasseyResearch.Places K)],
+  MasseyResearch.hasRoots K p →
+    ∀
+      (τ :
+        (v : MasseyResearch.Places K) →
+          SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+      (S : Set (MasseyResearch.Places K)),
+      ↑(MasseyResearch.primesOverP K p) ⊆ S →
+        MasseyResearch.rankTwoConditions τ S →
+          ∀ (n : ℕ),
+            3 ≤ n →
+              ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'PhaseEighteen.theorem14' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseEighteen.absoluteWithRoots : ∀ {K : Type} [inst : Field K] [NumberField K] {p : ℕ} [inst_2 : Fact (Nat.Prime p)]
+  [DecidableEq (MasseyResearch.Places K)],
+  MasseyResearch.hasRoots K p →
+    ∀ (n : ℕ),
+      3 ≤ n →
+        ∀ (χ : Fin n → TauCeti.AbsoluteGaloisGroup K → ZMod p),
+          TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'PhaseEighteen.absoluteWithRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseEighteen.manuscriptDensity : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ}
+  [inst_2 : Fact (Nat.Prime p)] [DecidableEq (MasseyResearch.Places K)],
+  MasseyResearch.hasRoots K p →
+    ∀ (S : Set (MasseyResearch.Places K)),
+      ↑(MasseyResearch.primesOverP K p) ⊆ S →
+        ∀ {δ : ℝ},
+          NumberField.Set.HasDirichletDensity S δ →
+            1 - (↑p - 1) / ↑p ^ 2 < δ →
+              ∀ (n : ℕ),
+                3 ≤ n →
+                  ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                    TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'PhaseEighteen.manuscriptDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseEighteen.splittingVanishing : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ}
+  [inst_2 : Fact (Nat.Prime p)] (L : PhaseSeventeen.fieldStage K),
+  L.toIntermediateField ⊓ PhaseSeventeen.maximalPExtension K p = ⊥ →
+    ∀ [DecidableEq (MasseyResearch.Places K)],
+      MasseyResearch.hasRoots K p →
+        ∀ (S : Set (MasseyResearch.Places K)),
+          ↑(MasseyResearch.primesOverP K p) ⊆ S →
+            {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v} ⊆ S →
+              NumberField.Set.HasDirichletDensity {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v}
+                  (1 / ↑(Module.finrank K ↥L.toIntermediateField)) ∧
+                ∀ (n : ℕ),
+                  3 ≤ n →
+                    ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                      TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'PhaseEighteen.splittingVanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseEighteen.primeToPSplitting : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ}
+  [inst_2 : Fact (Nat.Prime p)] [DecidableEq (MasseyResearch.Places K)],
+  MasseyResearch.hasRoots K p →
+    ∀ (L : PhaseSeventeen.fieldStage K),
+      ¬p ∣ Module.finrank K ↥L.toIntermediateField →
+        ∀ (S : Set (MasseyResearch.Places K)),
+          ↑(MasseyResearch.primesOverP K p) ⊆ S →
+            {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v} ⊆ S →
+              MasseyResearch.logDirichletDensity {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v}
+                  (1 / ↑(Module.finrank K ↥L.toIntermediateField)) ∧
+                ∀ (n : ℕ),
+                  3 ≤ n →
+                    ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                      TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'PhaseEighteen.primeToPSplitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseEighteen.sparseVanishing : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ}
+  [inst_2 : Fact (Nat.Prime p)] [DecidableEq (MasseyResearch.Places K)],
+  MasseyResearch.hasRoots K p →
+    ∀ (T : Finset (MasseyResearch.Places K)),
+      ∃ S,
+        ↑T ⊆ S ∧
+          ↑(MasseyResearch.primesOverP K p) ⊆ S ∧
+            NumberField.Set.HasDirichletDensity S 0 ∧
+              ∀ (n : ℕ),
+                3 ≤ n →
+                  ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                    TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'PhaseEighteen.sparseVanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseEighteen.theoremB : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] [DecidableEq (MasseyResearch.Places K)]
+  {p : ℕ} [inst_3 : Fact (Nat.Prime p)],
+  MasseyResearch.hasRoots K p →
+    (∀ (S : Set (MasseyResearch.Places K)),
+        ↑(MasseyResearch.primesOverP K p) ⊆ S →
+          ∀ (δ : ℝ),
+            NumberField.Set.HasDirichletDensity S δ →
+              1 - (↑p - 1) / ↑p ^ 2 < δ →
+                ∀ (n : ℕ),
+                  3 ≤ n →
+                    ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                      TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ) ∧
+      ∀ (T : Finset (MasseyResearch.Places K)),
+        ∃ S,
+          ↑T ⊆ S ∧
+            ↑(MasseyResearch.primesOverP K p) ⊆ S ∧
+              NumberField.Set.HasDirichletDensity S 0 ∧
+                ∀ (n : ℕ),
+                  3 ≤ n →
+                    ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                      TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'PhaseEighteen.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PhaseTwenty.absoluteNoRoots : ∀ {K : Type} [inst : Field K] [NumberField K] {p : ℕ} [inst_2 : Fact (Nat.Prime p)],
+  ¬MasseyResearch.hasRoots K p →
+    ∀ (n : ℕ),
+      3 ≤ n →
+        ∀ (χ : Fin n → TauCeti.AbsoluteGaloisGroup K → ZMod p),
+          TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'PhaseTwenty.absoluteNoRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseTwenty.theorem_1_1 : ∀ (K : Type) [inst : Field K] [NumberField K] (p : ℕ) [inst_2 : Fact (Nat.Prime p)] (n : ℕ),
+  3 ≤ n →
+    ∀ (χ : Fin n → TauCeti.AbsoluteGaloisGroup K → ZMod p),
+      TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'PhaseTwenty.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+MasseyProducts.rankLE : ℕ → (H : Type) → [Group H] → Prop
+'MasseyProducts.rankLE' depends on axioms: [propext, Quot.sound]
+@MasseyProducts.exponent : ∀ {p : ℕ} [Fact (Nat.Prime p)] {H : Type} [inst : Group H],
+  MasseyProducts.rankLE p H → ∀ (g : H), g ^ p = 1
+'MasseyProducts.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.lineCard : ∀ {p : ℕ} [Fact (Nat.Prime p)] {H : Type} [inst : Group H],
+  MasseyProducts.rankLE p H → ∀ {g : H}, g ≠ 1 → Nat.card ↥(Subgroup.zpowers g) = p
+'MasseyProducts.lineCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.generates : ∀ {p : ℕ} [Fact (Nat.Prime p)] {H : Type} [inst : Group H],
+  MasseyProducts.rankLE p H →
+    ∀ [Finite H] (C : Subgroup H), Nat.card ↥C = p → ∀ {g : H}, g ∈ C → g ≠ 1 → Subgroup.zpowers g = C
+'MasseyProducts.generates' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.coordinateLine : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {H : Type} [inst_1 : Group H]
+  {a b : H →* Multiplicative (ZMod p)},
+  (∀ (g h : H), a g = a h → b g = b h → g = h) →
+    ∀ (u : H),
+      b u ≠ 1 →
+        ∀ (v : H),
+          Multiplicative.toAdd (a v) * Multiplicative.toAdd (b u) =
+              Multiplicative.toAdd (a u) * Multiplicative.toAdd (b v) →
+            v ∈ Subgroup.zpowers u
+'MasseyProducts.coordinateLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.frobB : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      ((v : MasseyResearch.Places K) →
+          SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) →
+        (B : Finset (MasseyResearch.Places K)) → MasseyResearch.Places K → MasseyResearch.GalS K ↑B
+'MasseyProducts.frobB' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.lineTest : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K] [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  {H : Type} [inst_3 : Group H] [Finite H] {B : Finset (MasseyResearch.Places K)} (S : Set (MasseyResearch.Places K)),
+  MasseyResearch.conditionDOne τ S B ∧ MasseyResearch.conditionDTwo τ S B →
+    ∀ (r : MasseyResearch.GalS K ↑B →* H),
+      Function.Surjective ⇑r →
+        ∀ (a b : H →* Multiplicative (ZMod p)),
+          Continuous (⇑a ∘ ⇑r) →
+            Continuous (⇑b ∘ ⇑r) →
+              (∀ (g h : H), a g = a h → b g = b h → g = h) →
+                ∀ (u : H),
+                  b u ≠ 1 →
+                    {v |
+                        v ∈ S ∧
+                          v ∉ B ∧
+                            r (MasseyProducts.frobB τ B v) ≠ 1 ∧
+                              r (MasseyProducts.frobB τ B v) ∈ Subgroup.zpowers u}.Infinite
+'MasseyProducts.lineTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.allLines : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K] [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  {H : Type} [inst_3 : Group H] [Finite H] {B : Finset (MasseyResearch.Places K)} (S : Set (MasseyResearch.Places K)),
+  MasseyResearch.conditionDOne τ S B ∧ MasseyResearch.conditionDTwo τ S B →
+    ∀ [inst : TopologicalSpace H] [DiscreteTopology H] (r : MasseyResearch.GalS K ↑B →ₜ* H),
+      Function.Surjective ⇑r →
+        MasseyProducts.rankLE p H →
+          ∀ (C : Subgroup H),
+            Nat.card ↥C = p → {v | v ∈ S ∧ v ∉ B ∧ Subgroup.zpowers (r (MasseyProducts.frobB τ B v)) = C}.Infinite
+'MasseyProducts.allLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.frobAbs : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      ((v : MasseyResearch.Places K) →
+          SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) →
+        MasseyResearch.Places K → TauCeti.AbsoluteGaloisGroup K
+'MasseyProducts.frobAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.atPrime : {K : Type} → [inst : Field K] → MasseyResearch.fieldStage K → MasseyResearch.Places K → Prop
+'MasseyProducts.atPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.property13 : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      ((v : MasseyResearch.Places K) →
+          SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) →
+        ℕ → Set (MasseyResearch.Places K) → Prop
+'MasseyProducts.property13' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.supportIff : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] (E : MasseyResearch.fieldStage K)
+  (B : Finset (MasseyResearch.Places K)),
+  GroundTheory.ProfCoh.IsUnramifiedOutside (↑B) E.toIntermediateField ↔
+    ∀ (g h : Gal(SeparableClosure K/K)),
+      (MasseyResearch.stageProj B) g = (MasseyResearch.stageProj B) h →
+        (MasseyResearch.finiteProj E) g = (MasseyResearch.finiteProj E) h
+'MasseyProducts.supportIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.fieldRestriction : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K]
+  (E : MasseyResearch.fieldStage K) (B : Finset (MasseyResearch.Places K)),
+  GroundTheory.ProfCoh.IsUnramifiedOutside (↑B) E.toIntermediateField →
+    ∃ r,
+      Function.Surjective ⇑r ∧
+        ∀ (g : Gal(SeparableClosure K/K)), r ((MasseyResearch.stageProj B) g) = (MasseyResearch.finiteProj E) g
+'MasseyProducts.fieldRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.fieldHit : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K] [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  {S : Set (MasseyResearch.Places K)} (B : Finset (MasseyResearch.Places K)),
+  MasseyResearch.conditionDOne τ S B ∧ MasseyResearch.conditionDTwo τ S B →
+    ∀ (E : MasseyResearch.fieldStage K),
+      MasseyProducts.rankLE p Gal(↥E.toIntermediateField/K) →
+        GroundTheory.ProfCoh.IsUnramifiedOutside (↑B) E.toIntermediateField →
+          ∀ (C : Subgroup Gal(↥E.toIntermediateField/K)),
+            Nat.card ↥C = p →
+              {v |
+                  v ∈ S ∧
+                    MasseyProducts.atPrime E v ∧
+                      Subgroup.zpowers ((MasseyResearch.finiteProj E) (MasseyProducts.frobAbs τ v)) = C}.Infinite
+'MasseyProducts.fieldHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.sameZero : ∀ {G : Type} [inst : Group G] {a b : G},
+  Subgroup.zpowers a = Subgroup.zpowers b → ∀ {Y : Type} [inst_1 : Group Y] (l : G →* Y), l a = 1 ↔ l b = 1
+'MasseyProducts.sameZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.pairField : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K] [inst_2 : NumberField K]
+  {B : Finset (MasseyResearch.Places K)} (a b : MasseyResearch.globalChars p K ↑B),
+  ∃ E j,
+    Function.Injective ⇑j ∧
+      GroundTheory.ProfCoh.IsUnramifiedOutside (↑B) E.toIntermediateField ∧
+        ∀ (g : TauCeti.AbsoluteGaloisGroup K),
+          j ((MasseyResearch.finiteProj E) g) =
+            (Multiplicative.ofAdd (↑a ((MasseyResearch.stageProj B) g)),
+              Multiplicative.ofAdd (↑b ((MasseyResearch.stageProj B) g)))
+'MasseyProducts.pairField' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.prescribed : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K]
+  [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  {S : Set (MasseyResearch.Places K)} {B : Finset (MasseyResearch.Places K)},
+  MasseyProducts.property13 τ p S →
+    ↑B ⊆ S →
+      ∀ (a b : MasseyResearch.globalChars p K ↑B) (g : MasseyResearch.GalS K ↑B),
+        ↑b g ≠ 0 →
+          {v |
+              v ∈ S ∧
+                v ∉ B ∧
+                  (MasseyResearch.frobeniusValue τ (↑B) v a = 0 ↔ ↑a g = 0) ∧
+                    MasseyResearch.frobeniusValue τ (↑B) v b ≠ 0}.Infinite
+'MasseyProducts.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.tests : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K] [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  {S : Set (MasseyResearch.Places K)}, MasseyProducts.property13 τ p S → MasseyResearch.rankTwoConditions τ S
+'MasseyProducts.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.property13_iff : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K]
+  [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  {S : Set (MasseyResearch.Places K)},
+  ↑(MasseyResearch.primesOverP K p) ⊆ S → (MasseyProducts.property13 τ p S ↔ MasseyResearch.rankTwoConditions τ S)
+'MasseyProducts.property13_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.fullFrob : {K : Type} →
+  [inst : Field K] →
+    [inst_1 : NumberField K] →
+      ((v : MasseyResearch.Places K) →
+          SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) →
+        ℕ → Set (MasseyResearch.Places K) → Prop
+'MasseyProducts.fullFrob' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.fullProperty : ∀ {p : ℕ} [Fact (Nat.Prime p)] {K : Type} [inst : Field K] [inst_1 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  {S : Set (MasseyResearch.Places K)}, MasseyProducts.fullFrob τ p S → MasseyProducts.property13 τ p S
+'MasseyProducts.fullProperty' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.corollary9_3 : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K]
+  [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)),
+  MasseyResearch.hasRoots K p →
+    ∀ (S : Set (MasseyResearch.Places K)),
+      ↑(MasseyResearch.primesOverP K p) ⊆ S →
+        MasseyProducts.fullFrob τ p S →
+          ∀ (n : ℕ),
+            3 ≤ n →
+              ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'MasseyProducts.corollary9_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.propertyVanishing : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K]
+  [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)),
+  MasseyResearch.hasRoots K p →
+    ∀ (S : Set (MasseyResearch.Places K)),
+      ↑(MasseyResearch.primesOverP K p) ⊆ S →
+        MasseyProducts.property13 τ p S →
+          ∀ (n : ℕ),
+            3 ≤ n →
+              ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'MasseyProducts.propertyVanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.splitProperty : ∀ {p : ℕ} [Fact (Nat.Prime p)] {K : Type} [inst : Field K] [inst_1 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  (L : PhaseSeventeen.fieldStage K),
+  L.toIntermediateField ⊓ PhaseSeventeen.maximalPExtension K p = ⊥ →
+    MasseyProducts.property13 τ p {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v}
+'MasseyProducts.splitProperty' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.splitConjunction : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K]
+  [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  (L : PhaseSeventeen.fieldStage K),
+  L.toIntermediateField ⊓ PhaseSeventeen.maximalPExtension K p = ⊥ →
+    MasseyProducts.property13 τ p {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v} ∧
+      NumberField.Set.HasDirichletDensity {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v}
+          (1 / ↑(Module.finrank K ↥L.toIntermediateField)) ∧
+        (MasseyResearch.hasRoots K p →
+          ∀ (S : Set (MasseyResearch.Places K)),
+            ↑(MasseyResearch.primesOverP K p) ⊆ S →
+              {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v} ⊆ S →
+                ∀ (n : ℕ),
+                  3 ≤ n →
+                    ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                      TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ)
+'MasseyProducts.splitConjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.abCharSpec : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ} [NeZero p]
+  {B : Set (MasseyResearch.Places K)} (a : MasseyResearch.GalS K B →ₜ* Multiplicative (ZMod p))
+  (g : TauCeti.AbsoluteGaloisGroup K),
+  (MasseyProducts.abChar a)
+      ((AlgEquiv.restrictNormalHom ↥(GroundTheory.LocalField.maximalAbelianExtension K (SeparableClosure K))) g) =
+    a ((TauCeti.RestrictedRamification.restrictionS K (SeparableClosure K) B) g)
+'MasseyProducts.abCharSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.abCharContinuous : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ} [NeZero p]
+  {B : Set (MasseyResearch.Places K)} (a : MasseyResearch.GalS K B →ₜ* Multiplicative (ZMod p)),
+  Continuous ⇑(MasseyProducts.abChar a)
+'MasseyProducts.abCharContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.continuousIdele : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ} [NeZero p]
+  {B : Set (MasseyResearch.Places K)} (a : MasseyResearch.GalS K B →ₜ* Multiplicative (ZMod p)),
+  Continuous ⇑(MasseyProducts.ideleChar a)
+'MasseyProducts.continuousIdele' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.uniformizerComparison : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ} [NeZero p]
+  {B : Set (MasseyResearch.Places K)} (a : MasseyResearch.GalS K B →ₜ* Multiplicative (ZMod p)),
+  ∀ v ∉ B,
+    ∀
+      (τ :
+        (v : MasseyResearch.Places K) →
+          SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)),
+      (MasseyProducts.ideleChar a)
+          ((GroundTheory.Global.IdeleGroup.finiteEmbedding v) (GroundTheory.ProfCoh.localUniformizer v)) =
+        a
+          ((TauCeti.RestrictedRamification.localToGaloisGroupS K B v (τ v))
+            (PhaseSeventeen.frob (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)))
+'MasseyProducts.uniformizerComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.cyclicHits : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {p : ℕ} [NeZero p] {F : Type}
+  [inst_3 : Field F] [NumberField F] [inst_5 : Algebra F K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  (q : TauCeti.AbsoluteGaloisGroup K →ₜ* Multiplicative (ZMod p)) (g : TauCeti.AbsoluteGaloisGroup K),
+  {v | v ∈ GroundTheory.Global.degreeOnePrimes F K ∧ q (MasseyProducts.frobAbs τ v) = q g}.Infinite
+'MasseyProducts.cyclicHits' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.liftFix : ∀ {K : Type} [inst : Field K] [NumberField K] (L E : MasseyResearch.fieldStage K),
+  L.toIntermediateField ⊓ E.toIntermediateField = ⊥ →
+    ∀ (x : Gal(↥E.toIntermediateField/K)), ∃ g ∈ L.fixingSubgroup, (MasseyResearch.finiteProj E) g = x
+'MasseyProducts.liftFix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.arbitraryRestriction : ∀ {K : Type} [inst : Field K] [NumberField K]
+  (E : IntermediateField K (SeparableClosure K)),
+  ∃ τ, ∀ (g : TauCeti.AbsoluteGaloisGroup K), (∃ u, (TauCeti.absoluteGaloisGroupMap τ) u = g) ↔ g ∈ E.fixingSubgroup
+'MasseyProducts.arbitraryRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.intermediateCyclic : ∀ {K : Type} [inst : Field K] [NumberField K] (L E : MasseyResearch.fieldStage K),
+  L.toIntermediateField ⊓ E.toIntermediateField = ⊥ →
+    ∀ (x : Gal(↥E.toIntermediateField/K)),
+      ∃ M,
+        FiniteDimensional K ↥M ∧
+          L.toIntermediateField ≤ M ∧
+            ∃ i,
+              (∀ (g : TauCeti.AbsoluteGaloisGroup ↥M),
+                  (MasseyResearch.finiteProj E) ((TauCeti.absoluteGaloisGroupMap i) g) ∈ Subgroup.zpowers x) ∧
+                ∃ g, (MasseyResearch.finiteProj E) ((TauCeti.absoluteGaloisGroupMap i) g) = x
+'MasseyProducts.intermediateCyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.towerDegree : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] {L : Type} [inst_2 : Field L]
+  [inst_3 : NumberField L] [inst_4 : Algebra K L] (τ : SeparableClosure K →ₐ[K] SeparableClosure L)
+  (w : MasseyResearch.Places L) (v : MasseyResearch.Places K) [w.asIdeal.LiesOver v.asIdeal],
+  w.asIdeal.inertiaDeg (NumberField.RingOfIntegers K) = 1 →
+    ∀ (i : SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+      (j : SeparableClosure L →ₐ[L] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion L w)),
+      ∃ r,
+        ∀ (g : TauCeti.AbsoluteGaloisGroup (IsDedekindDomain.HeightOneSpectrum.adicCompletion L w)),
+          ∃ h,
+            ((PhaseSeventeen.degreeMap (IsDedekindDomain.HeightOneSpectrum.adicCompletion L w)) g =
+                  Multiplicative.ofAdd 1 →
+                (PhaseSeventeen.degreeMap (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) h =
+                  Multiplicative.ofAdd 1) ∧
+              (TauCeti.absoluteGaloisGroupMap τ) ((TauCeti.absoluteGaloisGroupMap j) g) =
+                r⁻¹ * (TauCeti.absoluteGaloisGroupMap i) h * r
+'MasseyProducts.towerDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.localProjection : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  (E : MasseyResearch.fieldStage K) {B : Finset (MasseyResearch.Places K)},
+  GroundTheory.ProfCoh.IsUnramifiedOutside (↑B) E.toIntermediateField →
+    ∀ v ∉ B,
+      ∀ (z : TauCeti.AbsoluteGaloisGroup (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)),
+        (PhaseSeventeen.degreeMap (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) z = Multiplicative.ofAdd 1 →
+          (MasseyResearch.finiteProj E) ((TauCeti.absoluteGaloisGroupMap (τ v)) z) =
+            (MasseyResearch.finiteProj E) (MasseyProducts.frobAbs τ v)
+'MasseyProducts.localProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.underSplit : ∀ {K : Type} [inst : Field K] [NumberField K] (L : MasseyResearch.fieldStage K)
+  {M : IntermediateField K (SeparableClosure K)} [FiniteDimensional K ↥M] [NumberField ↥M],
+  L.toIntermediateField ≤ M →
+    ∀ {B : Finset (MasseyResearch.Places K)},
+      GroundTheory.ProfCoh.IsUnramifiedOutside (↑B) L.toIntermediateField →
+        ∀ (w : MasseyResearch.Places ↥M) (v : MasseyResearch.Places K) [w.asIdeal.LiesOver v.asIdeal],
+          w.asIdeal.inertiaDeg (NumberField.RingOfIntegers K) = 1 →
+            v ∉ B → GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v
+'MasseyProducts.underSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.hitsInTower : ∀ {K : Type} [inst : Field K] [NumberField K] (E : MasseyResearch.fieldStage K)
+  (x : Gal(↥E.toIntermediateField/K)) {M : IntermediateField K (SeparableClosure K)} [inst_2 : NumberField ↥M]
+  (i : SeparableClosure K →ₐ[K] SeparableClosure ↥M),
+  (∀ (g : TauCeti.AbsoluteGaloisGroup ↥M),
+      (MasseyResearch.finiteProj E) ((TauCeti.absoluteGaloisGroupMap i) g) ∈ Subgroup.zpowers x) →
+    (∃ g, (MasseyResearch.finiteProj E) ((TauCeti.absoluteGaloisGroupMap i) g) = x) →
+      ∀
+        (j :
+          (w : MasseyResearch.Places ↥M) →
+            SeparableClosure ↥M →ₐ[↥M] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion (↥M) w)),
+        {w |
+            w ∈ GroundTheory.Global.degreeOnePrimes K ↥M ∧
+              (MasseyResearch.finiteProj E) ((TauCeti.absoluteGaloisGroupMap i) (MasseyProducts.frobAbs j w)) =
+                x}.Infinite
+'MasseyProducts.hitsInTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.splitFull : ∀ {p : ℕ} [Fact (Nat.Prime p)] {K : Type} [inst : Field K] [inst_1 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  (L : PhaseSeventeen.fieldStage K),
+  L.toIntermediateField ⊓ PhaseSeventeen.maximalPExtension K p = ⊥ →
+    MasseyProducts.fullFrob τ p {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v}
+'MasseyProducts.splitFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.proposition10_1 : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K]
+  [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  (L : PhaseSeventeen.fieldStage K),
+  L.toIntermediateField ⊓ PhaseSeventeen.maximalPExtension K p = ⊥ →
+    MasseyProducts.fullFrob τ p {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v} ∧
+      NumberField.Set.HasDirichletDensity {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v}
+          (1 / ↑(Module.finrank K ↥L.toIntermediateField)) ∧
+        (MasseyResearch.hasRoots K p →
+          ∀ (S : Set (MasseyResearch.Places K)),
+            ↑(MasseyResearch.primesOverP K p) ⊆ S →
+              {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v} ⊆ S →
+                ∀ (n : ℕ),
+                  3 ≤ n →
+                    ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                      TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ)
+'MasseyProducts.proposition10_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.ranks : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] (H : Type) [inst_1 : Group H] [Finite H],
+  MasseyProducts.rankLE p H →
+    Nat.card H = 1 ∨
+      Nonempty (H ≃* Multiplicative (ZMod p)) ∨ Nonempty (H ≃* Multiplicative (ZMod p) × Multiplicative (ZMod p))
+'MasseyProducts.ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.binary : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  {S : Set (MasseyResearch.Places K)},
+  ↑(MasseyResearch.primesOverP K 2) ⊆ S → (MasseyProducts.property13 τ 2 S ↔ MasseyResearch.rankTwoConditions τ S)
+'MasseyProducts.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+MasseyProducts.stagesCountable : ∀ (K : Type) [inst : Field K] [NumberField K], Countable (MasseyResearch.fieldStage K)
+'MasseyProducts.stagesCountable' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.sparseFull : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  (p : ℕ) [Fact (Nat.Prime p)],
+  ∃ S,
+    ∀ (T : Finset (MasseyResearch.Places K)),
+      NumberField.Set.HasDirichletDensity (S ∪ ↑T) 0 ∧ MasseyProducts.fullFrob τ p (S ∪ ↑T)
+'MasseyProducts.sparseFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.theorem1_5 : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K]
+  [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)),
+  MasseyResearch.hasRoots K p →
+    ∀ (S : Set (MasseyResearch.Places K)),
+      ↑(MasseyResearch.primesOverP K p) ⊆ S →
+        ∀ {δ : ℝ},
+          NumberField.Set.HasDirichletDensity S δ →
+            1 - (↑p - 1) / ↑p ^ 2 < δ →
+              MasseyProducts.property13 τ p S ∧
+                ∀ (n : ℕ),
+                  3 ≤ n →
+                    ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                      TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'MasseyProducts.theorem1_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.corollary10_3 : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K]
+  [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)),
+  MasseyResearch.hasRoots K p →
+    ∀ (T : Finset (MasseyResearch.Places K)),
+      ∃ S,
+        ↑T ⊆ S ∧
+          ↑(MasseyResearch.primesOverP K p) ⊆ S ∧
+            NumberField.Set.HasDirichletDensity S 0 ∧
+              MasseyProducts.fullFrob τ p S ∧
+                ∀ (n : ℕ),
+                  3 ≤ n →
+                    ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                      TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ
+'MasseyProducts.corollary10_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.primeToP : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K] [inst_2 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  (L : MasseyResearch.fieldStage K),
+  ¬p ∣ Module.finrank K ↥L.toIntermediateField →
+    MasseyProducts.fullFrob τ p {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v} ∧
+      NumberField.Set.HasDirichletDensity {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v}
+          (1 / ↑(Module.finrank K ↥L.toIntermediateField)) ∧
+        (MasseyResearch.hasRoots K p →
+          ∀ (S : Set (MasseyResearch.Places K)),
+            ↑(MasseyResearch.primesOverP K p) ⊆ S →
+              {v | GroundTheory.Global.SplitsCompletely (↥L.toIntermediateField) v} ⊆ S →
+                ∀ (n : ℕ),
+                  3 ≤ n →
+                    ∀ (χ : Fin n → MasseyResearch.GalS K S → ZMod p),
+                      TauCeti.ContCohomology.MasseyDefined χ → TauCeti.ContCohomology.MasseyContainsZero χ)
+'MasseyProducts.primeToP' depends on axioms: [propext, Classical.choice, Quot.sound]
+Challenge.Absolute : Prop
+'Challenge.Absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+Challenge.Restricted : (K : Type) → [inst : Field K] → [NumberField K] → (p : ℕ) → [Fact (Nat.Prime p)] → Prop
+'Challenge.Restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Challenge.Uniform : (K : Type) →
+  [inst : Field K] → [NumberField K] → [DecidableEq (MasseyResearch.Places K)] → (p : ℕ) → [Fact (Nat.Prime p)] → Prop
+'Challenge.Uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Challenge.Quantitative : (K : Type) →
+  [inst : Field K] → [NumberField K] → [DecidableEq (MasseyResearch.Places K)] → (p : ℕ) → [Fact (Nat.Prime p)] → Prop
+'Challenge.Quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Solution.unrestricted : Challenge.Absolute
+'Solution.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Solution.theoremA : ∀ (K : Type) [inst : Field K] [inst_1 : NumberField K]
+  [inst_2 : DecidableEq (MasseyResearch.Places K)] (p : ℕ) [inst_3 : Fact (Nat.Prime p)], Challenge.Uniform K p
+'Solution.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+Solution.theorem1_4 : ∀ (K : Type) [inst : Field K] [inst_1 : NumberField K] [DecidableEq (MasseyResearch.Places K)]
+  (p : ℕ) [inst_3 : Fact (Nat.Prime p)], Challenge.Restricted K p
+'Solution.theorem1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Solution.theorem9_4_and_remark9_5 : ∀ (K : Type) [inst : Field K] [inst_1 : NumberField K]
+  [inst_2 : DecidableEq (MasseyResearch.Places K)] (p : ℕ) [inst_3 : Fact (Nat.Prime p)], Challenge.Quantitative K p
+'Solution.theorem9_4_and_remark9_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Solution.theoremB : ∀ (K : Type) [inst : Field K] [inst_1 : NumberField K] [DecidableEq (MasseyResearch.Places K)]
+  (p : ℕ) [inst_3 : Fact (Nat.Prime p)],
+  MasseyResearch.hasRoots K p →
+    (∀ (S : Set (MasseyResearch.Places K)),
+        ↑(MasseyResearch.primesOverP K p) ⊆ S →
+          ∀ (δ : ℝ),
+            NumberField.Set.HasDirichletDensity S δ →
+              1 - (↑p - 1) / ↑p ^ 2 < δ → Challenge.Vanishes p (MasseyResearch.GalS K S)) ∧
+      ∀ (T : Finset (MasseyResearch.Places K)),
+        ∃ S,
+          ↑T ⊆ S ∧
+            ↑(MasseyResearch.primesOverP K p) ⊆ S ∧
+              NumberField.Set.HasDirichletDensity S 0 ∧ Challenge.Vanishes p (MasseyResearch.GalS K S)
+'Solution.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.canonicalClass : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  (E : MasseyResearch.fieldStage K) (v : MasseyResearch.Places K),
+  MasseyProducts.atPrime E v →
+    ∀ (i : SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+      (g : TauCeti.AbsoluteGaloisGroup (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)),
+      (PhaseSeventeen.degreeMap (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) g = Multiplicative.ofAdd 1 →
+        IsConj ((MasseyResearch.finiteProj E) (MasseyProducts.frobAbs τ v))
+          ((MasseyResearch.finiteProj E) ((TauCeti.absoluteGaloisGroupMap i) g))
+'MasseyProducts.canonicalClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MasseyProducts.canonicalValue : ∀ {p : ℕ} [Fact (Nat.Prime p)] {K : Type} [inst : Field K] [inst_1 : NumberField K]
+  (τ :
+    (v : MasseyResearch.Places K) →
+      SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+  (E : MasseyResearch.fieldStage K),
+  MasseyProducts.rankLE p Gal(↥E.toIntermediateField/K) →
+    ∀ (v : MasseyResearch.Places K),
+      MasseyProducts.atPrime E v →
+        ∀ (i : SeparableClosure K →ₐ[K] SeparableClosure (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v))
+          (g : TauCeti.AbsoluteGaloisGroup (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)),
+          (PhaseSeventeen.degreeMap (IsDedekindDomain.HeightOneSpectrum.adicCompletion K v)) g =
+              Multiplicative.ofAdd 1 →
+            (MasseyResearch.finiteProj E) (MasseyProducts.frobAbs τ v) =
+              (MasseyResearch.finiteProj E) ((TauCeti.absoluteGaloisGroupMap i) g)
+'MasseyProducts.canonicalValue' depends on axioms: [propext, Classical.choice, Quot.sound]

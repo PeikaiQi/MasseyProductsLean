@@ -1,0 +1,538 @@
+{
+  "Orthogonality": [
+    "25d7527bf640f301df0c905da7f82cdea457dd0c3598ce68e56477e3d5ff6b19",
+    46.37
+  ],
+  "GSComparison": [
+    "b5d0f35677cbd1d44d767ea6281b34416177e18f9f77e4d6047caa94f7c7acc8",
+    27.97
+  ],
+  "RealComparison": [
+    "8fd4782608e96b0a1ad8f57fc19c91059938f0120c623119a363805367b3ca89",
+    26.362
+  ],
+  "ShaAdjoint": [
+    "a5285adc54d486add5ebf3699f4e111c638a084a0f1742b69066b875a199ce67",
+    25.008
+  ],
+  "RealAdjoint": [
+    "dca480797bd35e75743f963c471c81feee05f0138a5a4584eb3f243162b8efc5",
+    25.764
+  ],
+  "ArithmeticImages": [
+    "45905e70aa88fe95b5ec96eef9fac006656ee9c219d7f14a433972d2d39b89b3",
+    26.934
+  ],
+  "ArithmeticSha": [
+    "0326239896b97bb742307b46434b9196ee2ed6aaa78e649457df6df427301635",
+    3.922
+  ],
+  "RealPerfect": [
+    "6a326c06c89a38523bacf937e92d0fcbb766612d93525b7b699c09ef5d0d066b",
+    3.387
+  ],
+  "Characters14": [
+    "fb1d9d5c476ea6fe945c95629519336ae526cff41a2d4daec925d0caaeac28e7",
+    3.52
+  ],
+  "OrdinaryCharacters": [
+    "2fad49cecfc54bd2cc231900266c9cccc9584fa432881f2ebc66535907f63cf6",
+    3.35
+  ],
+  "ReverseStage": [
+    "fe2f8578dea37fd43bec73eb0b1417cd22c837800a9b7251e7df31e2b458e4ea",
+    3.268
+  ],
+  "Change14": [
+    "aa8a3948de3e5ebc5aef252a333e4eeaf994d187ebe228277adb44c03885f47d",
+    3.224
+  ],
+  "Selected14": [
+    "b1b046f8a6a53cc255708aaab356f0b868ef80e8d2e51ace21a9946d058b66bd",
+    4.423
+  ],
+  "Orthogonality14": [
+    "d71b0d437ed17e76b353a0fbf7d0421fb21245be62c012586f9d2727ef3a3b82",
+    3.778
+  ],
+  "Low15": [
+    "d5c117eada7d8ad0f560cb151124eeec7bd468863d7a7fd3107ad9c550720f4a",
+    3.465
+  ],
+  "Maps15": [
+    "b40f15de127008457ec36839dc444fec8d6b988ac5186a7aa41a5457d12abc67",
+    4.052
+  ],
+  "Dual15": [
+    "fe5ec308a521f6e22e496bc68f554dd2eb64d849b9ec2bbb6797c4a8d7c50558",
+    3.636
+  ],
+  "Infinity15": [
+    "0b631dbeeddb21ff78cee9bd4cdac16f5a8493dcd8aa20fe26750def56684304",
+    3.617
+  ],
+  "Blocks15": [
+    "ddd114f727c5f02643c6be8f54ca48b128aac405f6671d0716ca158c2ac6dba1",
+    3.406
+  ],
+  "Pull15": [
+    "80ea2356152d16dbfb0297afc874178b07645f92f259a7dbc32400dd2152adc9",
+    3.387
+  ],
+  "Prefix15": [
+    "bca905dfae307c2c69291ad767340fc476fcb7ceb21cc405f969f0448e558349",
+    3.842
+  ],
+  "Stage15": [
+    "921fec51f8c30e7f42f1cc47e5e8b90a16e7515494a60bec4ee15a0408df82f5",
+    3.514
+  ],
+  "Retag15": [
+    "7811adf70bf7b6308ff0d828f09108bdd3e4924f787286576819165a729d1af7",
+    3.215
+  ],
+  "Pair15": [
+    "6aeba346c5945c2ed5f74f5b032d7ad76aeca20ab226892fe5abf9deaae55b64",
+    3.516
+  ],
+  "End15": [
+    "9a70eefe6c26dc439cd2503116c96138bbe6baae3a9a6d7215dcefc46b4c9476",
+    3.547
+  ],
+  "Scalar15": [
+    "fe85b997e3cf1cbecc7dab940208191f65aa776a9874f54c113bc0202667a004",
+    3.595
+  ],
+  "Cycles16": [
+    "37f0c3796f0937b97a251659881e690df53fdc5441a5382118002da7b00a8925",
+    3.238
+  ],
+  "Cup16": [
+    "c1ae594a66d535a94140f6ad6db257063b59de9b83e9f8068d3e609e62e4a4a7",
+    3.177
+  ],
+  "Field16": [
+    "26c1e5b64e336e9f62bea4348bff7fdbb64421ed4435e78b2ad048af19d80700",
+    3.438
+  ],
+  "Classical16": [
+    "4ccef725420ed82ab72c5be15def05b802b978835c93f45c2009c132e9a02d9a",
+    3.19
+  ],
+  "Vanishing16": [
+    "760c8c33626ce0bd79aab58c6724b5acb6a6f81fe9e46d02487fdf560b9b61d9",
+    3.329
+  ],
+  "Columns16": [
+    "a29901bf309fb9e88ab14e035908bec5e99e14d3ff7a9c1080818a7c3ff2cdd4",
+    3.864
+  ],
+  "Visible16": [
+    "02f4cf2a84fa07caf4bcdedf14982b0b201e2c486b017a2dac734aeb0603ae51",
+    3.995
+  ],
+  "Detect16": [
+    "6d2f195ca31456ea1efaa66502deb5fc95c1dafe18c3db024489218f81b1cad6",
+    3.424
+  ],
+  "Uniform16": [
+    "3e5a2ab4a37f0360fcbd62768c8585ae5c2bccc4812d57adbec63cda3422103b",
+    3.556
+  ],
+  "Rank17": [
+    "29c7f345d57e55b864cf9d8d3df712181eb77548c5aa822df506bb1fd7110d0a",
+    3.932
+  ],
+  "Stage17": [
+    "3a632f2c3720631ebe8c6d4c172505c370e9bda6b6defd39d57402a083042a23",
+    3.669
+  ],
+  "Exact17": [
+    "77e27455d1dd734ece71247d68fb51fcc0a3bc83e8d59aa8d8d24119633ad692",
+    3.676
+  ],
+  "Lift17": [
+    "9e5abcc018f72e0c44b16cce451791c69404869e746b3a5ff65b5fb2044df11a",
+    3.707
+  ],
+  "Row17": [
+    "55a36e5b06f7bfb2a6991fcbdf98d5d7678a1a96511409d24634379ffa1ffb74",
+    4.38
+  ],
+  "Local17": [
+    "a1c0a96745147f82525c4439ea528e5d94a062c69592810a8c8048b6d70b1966",
+    4.52
+  ],
+  "Prepare17": [
+    "7f6f911c9ba84c3a8980b37faddd12d52df013efb8fe7f3eb48efb5ff89e5939",
+    5.418
+  ],
+  "Tame17": [
+    "829031b9daaca5e8f00221aad2a65e2b3c1fe2d2ae04a6bc0b5bd0384a09e8a9",
+    3.326
+  ],
+  "Scale17": [
+    "9ae2e63e6d8b304cd4cc0f1088b1f46fbc0ddada67e70cf9ad31b4387429aa0c",
+    3.458
+  ],
+  "Common17": [
+    "752fff3827686b5a6c3fe62fb0b236d4abd958a98b4b7a7c09392b43328a20d7",
+    3.455
+  ],
+  "Frobenius17": [
+    "1cc1da9202ee5eeefce91050ef55c420e96f28ac60f055b00ce2f4d685424942",
+    3.553
+  ],
+  "Quantitative17": [
+    "b452d9f0e89d86d6df7bdf4203e3c979dcbaa884fb3213847b96fb02c8dd52bc",
+    3.576
+  ],
+  "Idele17": [
+    "ff843963e10391c2344d0f1e14e6487f519b0ed9b0136f9b189faa0b58194f16",
+    3.806
+  ],
+  "Full17": [
+    "09bf5e354d45f8a911d4b1779caeae02d9523e528bf598e5ab5d3865e248716b",
+    3.316
+  ],
+  "Descent17": [
+    "5d0f7cdf70bd2b8dc90bb732bac928f96c81d705c7d5fff410c75aa80db21463",
+    3.293
+  ],
+  "Change17": [
+    "d5ae021e9dcbe5d45668600384e7113e205dd07b1c74dd02b7a2b9e86db5f2ed",
+    3.458
+  ],
+  "Tower17": [
+    "543fc02c1c92d520812982b1cc40c8c685cc031acef34ecec5ec57b635aa2439",
+    3.593
+  ],
+  "Transport17": [
+    "f5c15fff881752144fbe17989239b245822c00075a56e1155356cf9051f81fbf",
+    3.493
+  ],
+  "Ordinary17": [
+    "b9482722a0a234f27785459aa5e7dd2afa423f4a302e0c792de28d566a5cb186",
+    3.209
+  ],
+  "Density17": [
+    "3ad9f6a897bf08229078c1b7dbaff40c6f1f48b4b1a457d65767c9378a40a47a",
+    3.244
+  ],
+  "Sparse17": [
+    "136974584990608eb6596dad95a992eb444250921921d921a1a6316bc1cfd45d",
+    3.314
+  ],
+  "Norm17": [
+    "9d9ca1c44f14adc1ad940f1ff42786f8b2bf9ea8aee7683d840718c4e2828f3f",
+    3.206
+  ],
+  "Split17": [
+    "e20df222c2437c9083d544e20661080318a8b6ab4736892ac48b54e58fe55251",
+    3.293
+  ],
+  "Applications17": [
+    "eda15971368fcbb4065e146b2b8460170b9dedab46328e26d5c536df928ce787",
+    3.543
+  ],
+  "Cokernel17": [
+    "12e7baaedab0a60511697be77de0641b527a9f8c179c8119c1eb5dd575660ab8",
+    3.296
+  ],
+  "Modified15": [
+    "02b74ce3fd1787add7ea237d78feef0187939ccdb757667ce68fed647e72d686",
+    3.612
+  ],
+  "Coords15": [
+    "cd4c15838043cb86b343576c04d95ebade384573ae388bc72f938322e5dd0872",
+    3.349
+  ],
+  "Real15": [
+    "d736d9d573f1f486ffa194b03c83788e461251d4e8d39594544ff14ab6adfce1",
+    3.177
+  ],
+  "ArithmeticAdjoints": [
+    "98c6cbb5751c4cddee3bc5aeaa7677b1176994e4e9a41053ad31533e545df54e",
+    3.418
+  ],
+  "Arch18": [
+    "260fe698cc22cb71bd42c797a69ee3d4ab97acc5b7130928ace493f9e1752948",
+    3.674
+  ],
+  "Mixed18": [
+    "0ee622db0a0819f94f27b0d28ef45a5e09988761f6e50859827ef38676ba5b29",
+    4.134
+  ],
+  "EvenPair18": [
+    "f13c1b44abc7ea9880636fc7e0f8a4c3a9d8367c4a2206b1d28f9fa257720611",
+    3.738
+  ],
+  "Actual18": [
+    "86cd255bcf9920f14fd9fd539a2b897aee88a79b3b1a8a8263c0d53a0227320f",
+    3.274
+  ],
+  "CharGen18": [
+    "f40182be9874771f536e898c73ac60c1f16e07f42b332f66712c9bb048b99864",
+    3.523
+  ],
+  "Chars18": [
+    "2cbb10538b02b3bc6d2875523fcd379921b6bdc313c036a6e82ef42bd5c95b73",
+    3.277
+  ],
+  "Selected18": [
+    "2f0ceeedd4b6714b5cffb9b5f4eb33c6b52c81efa74d5d59a071b137abb15a03",
+    3.724
+  ],
+  "Orth18": [
+    "21b8548aaaeb12d5f5e6c35c577619f6ee4eb07b561882a6285d5e6ac727304f",
+    4.052
+  ],
+  "Stages18": [
+    "4c9f86b250675f5bb5dafa9272206b4a0196068d49964ca1174b754c584e9f94",
+    3.305
+  ],
+  "Prepare18": [
+    "ca39910d60915be110a62822d418b5664c3b4b6ffc696a5406f673f45ea97a68",
+    3.552
+  ],
+  "Main18": [
+    "e1ade636132789a953b21749220b6d51e735889ce05a1ce680a66263e9cdfab9",
+    3.234
+  ],
+  "Applications18": [
+    "1565a41a3f80c093c5667442db94b57e0e46586e89f60f7ff21ee66f6ce88262",
+    3.386
+  ],
+  "Cartier18": [
+    "b9e0b79376a345087046a2fab3a2e3a1391e6943bb6e671af0eeb4984a8cfc91",
+    3.613
+  ],
+  "Interface18": [
+    "6946ce9e9a86326b9f5d5cd7ef9b3c9e0958fd1b7405be6b67951ebaf3d7f851",
+    3.113
+  ],
+  "DualSide18": [
+    "2d8c174453fa7471f360d39745b5c0ca388f56081393a8f01831caae9e111641",
+    3.884
+  ],
+  "RootImage18": [
+    "d36ca7d1bfa3c550a9934efc7a6062c48edd6db0777d4999725a40fa6d88dd5e",
+    3.555
+  ],
+  "Interfaces19": [
+    "cf873af27cd6b5fac4e899356d6a0812f74dd477da5bfc63e7316ea9fb5e677e",
+    3.324
+  ],
+  "Transport19": [
+    "0f8269a2d6944abaed6e54f7aca5b068bd9f28206e1d66c6021eb22d2e526a20",
+    3.515
+  ],
+  "Closure19": [
+    "47f5ef048fe0f17f5fada257c9eaaefcf762b09b11b58379fe1c5471302d0d31",
+    3.305
+  ],
+  "Twist19": [
+    "9699eaf0799e58594e5670a4294b457613dd5b5b113123530592505071db75c7",
+    3.648
+  ],
+  "Compare19": [
+    "406f4ff5a7f1359bfe8d6feb5c7d6a6ed9f2956ee5edce123c1646f1ea86f7a5",
+    3.328
+  ],
+  "Local19": [
+    "af39ac1db330ef7c09f7af5b54289ff79a8e0adc4e4df8bf4299488bee5cef98",
+    3.229
+  ],
+  "RootCoeff19": [
+    "b6a0aaec137020ee249a98c04dd11b7bc732e8386828eab7e384510834cca370",
+    3.217
+  ],
+  "Finite19": [
+    "2b1655090a71b1d729cebcfa4c7bf780a33017eab855bdf5d75879002730fb9c",
+    4.382
+  ],
+  "Split19": [
+    "85aee95f28a1af9aef499d1d3d25d3eb849156fd7d8c119fabcd11c3e61fa5e7",
+    3.407
+  ],
+  "Roots19": [
+    "59287d5d861913869d20a1482805dd7a22ba209b8ca7f5fc046f61908929bff2",
+    3.157
+  ],
+  "Copy19": [
+    "3f9c218846495420021b4efeda07f575afa3c6f30397d07af8b92863c36b608d",
+    3.342
+  ],
+  "Stage20": [
+    "ab347e3ff5f9f30722748e61f4999280eeee531c000824b52c5fbd63f38ff77e",
+    3.271
+  ],
+  "Cycle20": [
+    "8ce6857b39f8e4ac0fed62e7bb54d72319e6ef91c487185c7af2580835eb402c",
+    3.364
+  ],
+  "Inertia20": [
+    "8f3221419258a39a839a444d7de7e2cdc75166b4c5c30963d43b493483b03679",
+    3.361
+  ],
+  "Stable20": [
+    "fa695215b940fc2613fb15d46ebf41269611c7d429c515b2febe6d4c59ab481c",
+    3.759
+  ],
+  "Cofinal20": [
+    "90fa10626fe5f2d0290686b0a3862a80e04cc756a73c442b456e6e655aec480b",
+    3.231
+  ],
+  "Central20": [
+    "89164e25d3fa36de9c7aaf2f3f3d7ca03ec6b0a802447cc30e11dde19aa6547a",
+    3.829
+  ],
+  "Cyclo20": [
+    "ff3f5d59e9b6e7b4af367bdcf76c2714f19237fb5e92c7ddde8c782ab926cd10",
+    3.308
+  ],
+  "Tower20": [
+    "250b6a0a5cf005c1ce05a8cee3de34952c39f8e7a1c8ecdb645c6a78a21f0aa7",
+    3.274
+  ],
+  "Scalar20": [
+    "43bbdf748c649df74d653e4647ab4f3e211fb0528f938d6708acad32bc5bb9b7",
+    3.207
+  ],
+  "Restrict20": [
+    "995f1426430ce600e2ab421b1e446cf9ddf90f6ae477b4e9cb1f37bf52b4ab9d",
+    3.288
+  ],
+  "Split20": [
+    "e3a706d3eb781ab56d7ce449aae47be7e2cd1013bf2e2204df5242b584d9dac8",
+    3.17
+  ],
+  "Sha20": [
+    "6fb218bf6f7e8b448e47827aed5849e8444dc5add7686aeeed908b3bc7e885b0",
+    4.108
+  ],
+  "Zero20": [
+    "25a902673aa9e4522bce8546c6873efa1167dddcce1c876de9cd6f2e5d8c6b09",
+    3.247
+  ],
+  "Power20": [
+    "ee3f87e2f21ce9f8e092964993dd862e0cd681f851cead8899c62540ebf57304",
+    3.397
+  ],
+  "Quot20": [
+    "51222691812bae56ed46a9859c9448ac44a5df39de8fad3f1df961e86356ac8e",
+    3.268
+  ],
+  "Eventual20": [
+    "4293cc04ea57875ea85e0aa15155415cfaeecd281315c399b95a33df73b8a524",
+    3.351
+  ],
+  "Witness20": [
+    "abaf0356f41b57e3db010f5f48d4660a9f2c07c37f7892fffd96a65c57e3428e",
+    3.228
+  ],
+  "Pair20": [
+    "273ae2373a392cbf986f93f56e8436184c244098e6ab1bfd834557e8e23613f4",
+    3.138
+  ],
+  "Detect20": [
+    "ebfb10922e7b8ebd75d51c813f1ad7b5f2840e7858db91abcd6ab3586803bee0",
+    3.655
+  ],
+  "Root20": [
+    "5d4c55a79653b429a580414102cdfb11d5f516046147ed068b972abc196a9391",
+    3.092
+  ],
+  "Mixed20": [
+    "4b2a342e186ae9c3adfc6c94784c9d3685ce9cee4615ea4a370c7773dade8688",
+    3.936
+  ],
+  "Approx20": [
+    "a58f262e2bcec8ea2232bfd0378ee57b97c2be47de564f1e38d216d1b9d32a42",
+    3.315
+  ],
+  "System20": [
+    "f91d1b69b5e936c89e1a3e46f9fe0e4dc7694f8f0ee7a1255f4855d4268221dc",
+    3.258
+  ],
+  "Column20": [
+    "1f977ee1abf60a24bcd6a936e718aaf0c8fda178ce03247b817ff8bcf2ec70f0",
+    3.203
+  ],
+  "Assembly20": [
+    "855d5d4525f6f589392e80a4c88eccf14644eecde9743c6f76edd7a7d73c0699",
+    3.512
+  ],
+  "Final20": [
+    "7261a2c65ce206ad031cc31f0098694fd05bd538ed7f87580a3ec9001210fe5e",
+    3.275
+  ],
+  "Lines21": [
+    "3d576899d8e4cc92c22d517a06b584b7212d0252112dbc72a74566ba4c239cc2",
+    3.103
+  ],
+  "Coord21": [
+    "da8fd33d27bfa09843d9896934c280cdd24110318bc6f35b6f5e75b0796f2e95",
+    3.289
+  ],
+  "Fields21": [
+    "7beed77fd345b3b62a45f175e8d3b76b4d3dc57314730feb69e9f82adfc5019a",
+    3.25
+  ],
+  "Property21": [
+    "c9270935670d23fee692087d52a85651e411d7c7656c50dd5001ea8607f922c7",
+    3.382
+  ],
+  "Results21": [
+    "021ce74e454188a5a2bc663f14af17bfe120ca6458d16735a073b1bf00cb7a16",
+    3.176
+  ],
+  "Fixed21": [
+    "98c85a62d3df7adafe0671245f78a3d285bfe385651f89afbb3cfe9479e23478",
+    3.198
+  ],
+  "Cyclic21": [
+    "3e88e88fe78f7ca099494032491391d4b4523ada6c5db25ddf4c1b956fe1f4e5",
+    3.337
+  ],
+  "Hits21": [
+    "6c5ba55dff0ac811b5d13f3001452770b6bc147dfa3bd86ec045d3c34374a576",
+    3.2
+  ],
+  "Degree21": [
+    "b27358a42363961f19ba8606b60e2bf61aea328b429bc7d34fb64e4ee30e01d3",
+    3.439
+  ],
+  "Projection21": [
+    "ea6e1bbdb38db2fbb83eb6972fba14af47b09454655aa9c7731151785f88903b",
+    3.868
+  ],
+  "Splitting21": [
+    "f1e1d91849b5711188cf3b230ab7674936beb311bbd491b2b6c01f82a2e942ad",
+    3.439
+  ],
+  "Sparse21": [
+    "8671bb4b4996b185ce278e860bd97901d7a79167cb629ffa4bb058eeeaa89845",
+    3.235
+  ],
+  "Rank21": [
+    "1df8d58c856ae9b94b79bc2c1bf1030b2b29ea371949a7c27da2cb336458f139",
+    3.291
+  ],
+  "Consequences21": [
+    "446ad31627e0332796565667ab844dbaa8772af43971c28099ecd978a2baffcb",
+    4.026
+  ],
+  "Canonical21": [
+    "ced61b10c816419142ee22aa747f169249fe37126368e31e3bedb36aa4dd76ca",
+    3.244
+  ],
+  "Challenge": [
+    "c7d658fc19461b50b7a85d592dea8350ba80079cf9de8cec700e10b762b79a5e",
+    3.228
+  ],
+  "Solution": [
+    "7c662bee055b854da108aa731f7ad9f2817e519b473e7b873115e2a13f48dfbc",
+    3.358
+  ]
+}

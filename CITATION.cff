@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the paper and identify the exact formalization revision used."
+title: MasseyProductsLean
+type: software
+authors:
+  - family-names: Qi
+    given-names: Peikai
+    orcid: "https://orcid.org/0009-0004-4319-4359"
+version: "1.0.0"
+license: Apache-2.0
+repository-code: "https://github.com/PeikaiQi/MasseyProductsLean"
+url: "https://peikaiqi.github.io/"
+preferred-citation:
+  type: unpublished
+  title: "Massey products with restricted ramification over number fields"
+  authors:
+    - family-names: Qi
+      given-names: Peikai
+      orcid: "https://orcid.org/0009-0004-4319-4359"
+  year: 2026
+  month: 12
+  version: "v1"
+  url: "https://arxiv.org/abs/2612.24443v1"

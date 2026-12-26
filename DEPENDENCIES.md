@@ -1,0 +1,36 @@
+# Dependencies and permission inventory
+
+All principal results use one kernel. No Lake package is vendored. [provenance.json](provenance.json) records each local Lean file, pre-notice hashes, the comparison paths and the inspected license hashes. [ground.lock.json](ground.lock.json) records the upstream module names with pairs of SHA-256 values for source and historical object, respectively.
+
+## Runtime and Lake graph
+
+[Lean v4.33.1](https://github.com/leanprover/lean4/tree/819816b2e0a3bf405af45ae5c7af2491d8f5bee6) includes Lake and leanchecker. The native distribution has an Apache 2.0 LICENSE and a separate LICENSES file for bundled components. No compiler binaries are included. The following table uses the actual Git revisions in the manifest. Each checkout's LICENSE blob was compared with that revision. The build needs Python 3.10+ with its standard library, Git and Lean. The optional historical mount layout uses Linux Bubblewrap.
+
+| Package | Locked commit | License |
+|---|---|---|
+| [mathlib](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474) | 0df444a360eaa60ab8c11dca51a86af692955474 | [Apache-2.0](https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/LICENSE) |
+| [plausible](https://github.com/leanprover-community/plausible/tree/b7eb3304aeae834b12dda98993a37f6a41f6f0bb) | b7eb3304aeae834b12dda98993a37f6a41f6f0bb | [Apache-2.0](https://github.com/leanprover-community/plausible/blob/b7eb3304aeae834b12dda98993a37f6a41f6f0bb/LICENSE) |
+| [LeanSearchClient](https://github.com/leanprover-community/LeanSearchClient/tree/5f4d51b81cbd3f6b32b156bfad9056621a040404) | 5f4d51b81cbd3f6b32b156bfad9056621a040404 | [Apache-2.0](https://github.com/leanprover-community/LeanSearchClient/blob/5f4d51b81cbd3f6b32b156bfad9056621a040404/LICENSE) |
+| [importGraph](https://github.com/leanprover-community/import-graph/tree/16f02aa7642864af59f1ff0e384a015994db9118) | 16f02aa7642864af59f1ff0e384a015994db9118 | [Apache-2.0](https://github.com/leanprover-community/import-graph/blob/16f02aa7642864af59f1ff0e384a015994db9118/LICENSE) |
+| [proofwidgets](https://github.com/leanprover-community/ProofWidgets4/tree/4be2e3d5087eeb272cf5a8853b8f9dd025ef5957) | 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957 | [Apache-2.0](https://github.com/leanprover-community/ProofWidgets4/blob/4be2e3d5087eeb272cf5a8853b8f9dd025ef5957/LICENSE) |
+| [aesop](https://github.com/leanprover-community/aesop/tree/3448c0bcc5ce01b2d1546e483ec3620e32df3d0e) | 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e | [Apache-2.0](https://github.com/leanprover-community/aesop/blob/3448c0bcc5ce01b2d1546e483ec3620e32df3d0e/LICENSE) |
+| [Qq](https://github.com/leanprover-community/quote4/tree/92c15be17b7caf78c2ad767ec40f89052d908d81) | 92c15be17b7caf78c2ad767ec40f89052d908d81 | [Apache-2.0](https://github.com/leanprover-community/quote4/blob/92c15be17b7caf78c2ad767ec40f89052d908d81/LICENSE) |
+| [batteries](https://github.com/leanprover-community/batteries/tree/4488d40d070b9700d4d5a6aa342f0d40c31b2a2d) | 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d | [Apache-2.0](https://github.com/leanprover-community/batteries/blob/4488d40d070b9700d4d5a6aa342f0d40c31b2a2d/LICENSE) |
+| [Cli](https://github.com/leanprover/lean4-cli/tree/6130a47896ce867c6a4a55373441e59e565bad0f) | 6130a47896ce867c6a4a55373441e59e565bad0f | [MIT](https://github.com/leanprover/lean4-cli/blob/6130a47896ce867c6a4a55373441e59e565bad0f/LICENSE) |
+
+## Arithmetic and adapted source
+
+* **External import.** [Historical Alpöge–Claude archive](https://github.com/leanprover-community/riemann-hypothesis/tree/40e56bab026552e089d7afcfeff08d2defb9c005), revision `40e56bab026552e089d7afcfeff08d2defb9c005`. Only the 822 locked modules under GroundTheory and Development are needed beyond the Lake graph. The [root tree](https://api.github.com/repos/leanprover-community/riemann-hypothesis/git/trees/40e56bab026552e089d7afcfeff08d2defb9c005) contains the manifest, Lake file, toolchain and src. No explicit root license or notice was present. Later Apache-licensed rewrites do not establish permission for this revision. No original source, vendor patch bundle or compiled cache from it is included. The fetch command reads the public upstream archive or a lawful local snapshot and verifies each selected file. It makes no edits to those files.
+* **Adapted excerpts.** [Tau Ceti](https://github.com/TauCetiProject/TauCeti/tree/de90b9f049eeed48e9df3e674da3180b10db207b), revision `de90b9f049eeed48e9df3e674da3180b10db207b`, [Apache 2.0](https://github.com/TauCetiProject/TauCeti/blob/de90b9f049eeed48e9df3e674da3180b10db207b/LICENSE). The root lists no NOTICE. All 14 source paths identified in the comparison were checked by Git blob or direct byte comparison with the pinned revision. See [NOTICE](NOTICE) for the affected modules and [the retained license](LICENSES/TauCeti-Apache-2.0.txt). Modules are compiled locally. No Tau Ceti object or complete upstream file is copied into this project.
+* **Earlier research only.** [NYLL](https://github.com/n-yamaguchi-0729/NYLL/tree/62bbd45d58434d117905b0afd54fd487db8dd101), revision `62bbd45d58434d117905b0afd54fd487db8dd101`, [Apache 2.0](https://github.com/n-yamaguchi-0729/NYLL/blob/62bbd45d58434d117905b0afd54fd487db8dd101/LICENSE) plus [source-specific NOTICE](https://github.com/n-yamaguchi-0729/NYLL/blob/62bbd45d58434d117905b0afd54fd487db8dd101/NOTICE). Neither the Nyll library nor its transitive code is imported or packaged. Earlier statement records are documentary. The old application build used Lean 4.37.0-rc1 and Mathlib 9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52. Those objects are excluded.
+* **Original project work.** The assembly, character and field comparisons, preparation, correction, and principal proof terms are project files. The inventory flags mixed modules separately. Origin names identify development phases, without creating path dependencies. No third-party Lean source file is included verbatim as a whole.
+
+## Publication scope
+
+The [file-by-file source assessment](INTERFACES.md) covers the four previously flagged interfaces. Their revised forms use imported definitions with independently expressed contexts. No permission to redistribute the historical arithmetic archive is claimed. Historical source, derivatives of its implementation and compiled caches are excluded. Any new excerpts require fresh review. The original reproducibility work used private build directories. Neither those directories nor their paths are build inputs here.
+
+The project's original contributions are licensed under the [Apache License 2.0](LICENSE). Each upstream component retains its own terms. Preserve the Tau Ceti notices, license text and file-specific change notices. Revisit NYLL's nested notices before importing any of that code.
+
+## Design references
+
+[OpenAI ten-proofs](https://github.com/openai/ten-proofs) informed the statement and verification catalogue. [OpenAI math](https://github.com/openai/math) informed the status and pin inventory. [Anthropic formal-math](https://github.com/anthropics/formal-math) informed the standalone Lake and Challenge/Solution layout. No code, license grant or certification from these design references is claimed.

@@ -1,0 +1,450 @@
+{
+  "recompiled": [
+    "Orthogonality",
+    "GSComparison",
+    "ShaAdjoint",
+    "RealAdjoint"
+  ],
+  "review": {
+    "verified": 822,
+    "notices": [],
+    "revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "tree_paths": []
+  },
+  "screen": {
+    "before": {
+      "Orthogonality": {
+        "GroundTheory/ProfiniteCohomology/PoitouTate/Abstract.lean": [
+          [
+            [
+              9,
+              12
+            ],
+            [
+              71,
+              74
+            ]
+          ],
+          [
+            [
+              10,
+              13
+            ],
+            [
+              72,
+              75
+            ]
+          ],
+          [
+            [
+              11,
+              14
+            ],
+            [
+              73,
+              76
+            ]
+          ]
+        ]
+      },
+      "ShaAdjoint": {
+        "GroundTheory/ProfiniteCohomology/PoitouTate/Abstract.lean": [
+          [
+            [
+              9,
+              12
+            ],
+            [
+              71,
+              74
+            ]
+          ],
+          [
+            [
+              10,
+              13
+            ],
+            [
+              72,
+              75
+            ]
+          ],
+          [
+            [
+              11,
+              14
+            ],
+            [
+              73,
+              76
+            ]
+          ]
+        ]
+      },
+      "GSComparison": {
+        "GroundTheory/ProfiniteCohomology/PoitouTate/General.lean": [
+          [
+            [
+              8,
+              13
+            ],
+            [
+              13,
+              17
+            ]
+          ],
+          [
+            [
+              11,
+              14
+            ],
+            [
+              15,
+              18
+            ]
+          ],
+          [
+            [
+              12,
+              15
+            ],
+            [
+              16,
+              19
+            ]
+          ],
+          [
+            [
+              13,
+              16
+            ],
+            [
+              17,
+              20
+            ]
+          ]
+        ]
+      },
+      "RealAdjoint": {
+        "GroundTheory/ProfiniteCohomology/PoitouTate/RealEvenFree.lean": [
+          [
+            [
+              9,
+              12
+            ],
+            [
+              34,
+              37
+            ]
+          ],
+          [
+            [
+              10,
+              13
+            ],
+            [
+              35,
+              38
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/PoitouTate/RealAbstract.lean": [
+          [
+            [
+              9,
+              12
+            ],
+            [
+              41,
+              44
+            ]
+          ],
+          [
+            [
+              10,
+              13
+            ],
+            [
+              42,
+              45
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/PoitouTate/RealDefs.lean": [
+          [
+            [
+              9,
+              12
+            ],
+            [
+              209,
+              212
+            ]
+          ],
+          [
+            [
+              10,
+              13
+            ],
+            [
+              210,
+              213
+            ]
+          ]
+        ]
+      }
+    },
+    "after": {},
+    "pairs": {
+      "GSComparison": {
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseLocal.lean": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              14,
+              16
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseLocalDual.lean": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              11,
+              13
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseTransportGS.lean": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseCores.lean": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/PoitouTate/RealEvenLevel.lean": [
+          [
+            [
+              5,
+              8
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        ]
+      },
+      "RealAdjoint": {
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseLocal.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              14,
+              16
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseLocalDual.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              11,
+              13
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseTransportGS.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseCores.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/PoitouTate/RealEvenLevel.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        ]
+      },
+      "Orthogonality": {
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseLocal.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              14,
+              16
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseLocalDual.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              11,
+              13
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseTransportGS.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseCores.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/PoitouTate/RealEvenLevel.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        ]
+      },
+      "ShaAdjoint": {
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseLocal.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              14,
+              16
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseLocalDual.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              11,
+              13
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseTransportGS.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/RestrictedRamification/BaseCores.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        ],
+        "GroundTheory/ProfiniteCohomology/PoitouTate/RealEvenLevel.lean": [
+          [
+            [
+              4,
+              7
+            ],
+            [
+              13,
+              15
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "prior_compiled_modules_reused": 130
+}
